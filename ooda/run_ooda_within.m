@@ -28,6 +28,8 @@ default_sleep_table = fullfile(arousal_dir, 'QC', 'sleep_table_adjudicated.csv')
 default_group_table = fullfile('/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/QC', ...
     'PM_DemogClinInfo_Deidentified_06022026.csv');
 
+% cluster_paths is a helper function that I do not have.
+
 if isempty(opts.sleepTable)
     opts.sleepTable = cluster_path(default_sleep_table);
 end
