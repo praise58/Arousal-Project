@@ -11,6 +11,8 @@ adj_mat/within_nsleepy_corrmats_Seitzman300/
 .DS_Store
 adj_mat/larger_sample_adj-mat/within_sleepy_corrmats_Seitzman300
 adj_mat/larger_sample_adj-mat/nsleepy_corrmats_Seitzman300
+adj_mat/larger_sample_adj-mat/nsleepy_corrmats_Seitzman300*
+adj_mat/larger_sample_adj-mat/sleepy_corrmats_Seitzman300*
 adj_mat/.DS_Store
 ~$*
 adj_mat/.DS_Store
