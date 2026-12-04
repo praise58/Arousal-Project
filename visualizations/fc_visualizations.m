@@ -138,12 +138,6 @@ h7 = corr_mat_subplot(avr_S_avr, atlas_params, subplot(1, 3, 1), "FC Low Arousal
 h8 = corr_mat_subplot(avr_A_avr, atlas_params, subplot(1, 3, 2), "FC High Arousal", -.4, .4);
 h9 = corr_mat_subplot(avr_SA_avr, atlas_params, subplot(1, 3, 3), "FC Low - High", -.2, .2);
 
-% Re-apply colormap to each axes explicitly after all subplots are drawn
-load("C:\Users\tempu\Downloads\research\labs\gratton\Arousal-Project\visualizations\better_jet_colormap.mat")
-colormap(h7, better_jet_colormap_diff);
-colormap(h8, better_jet_colormap_diff);
-colormap(h9, better_jet_colormap_diff);
-
 drawnow;
 exportgraphics(gcf, fullfile(main_root, 'visualizations\larger_sample_vis\full_fc_matrices_unavr.tiff'), 'Resolution', 1000);
 
