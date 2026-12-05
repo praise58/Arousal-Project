@@ -21,15 +21,21 @@ function run_ooda_within(varargin)
 
 opts = parse_inputs(varargin{:});
 
-script_dir = fileparts(mfilename('fullpath'));
-utilities_dir = fullfile(script_dir, 'utilities');
+script_dir = fileparts(mfilename('fullpath')); %  gets current file path
+
+%% There is a folder named utilities?
+utilities_dir = fullfile(script_dir, 'utilities'); 
+
 arousal_dir = fileparts(fileparts(script_dir));
+
+%% I need format of sleep table csv
 default_sleep_table = fullfile(arousal_dir, 'QC', 'sleep_table_adjudicated.csv');
+
+%% I need demographics table?? What is this?
 default_group_table = fullfile('/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/QC', ...
     'PM_DemogClinInfo_Deidentified_06022026.csv');
 
-% cluster_paths is a helper function that I do not have.
-
+%% cluster_paths is a helper function that I do not have.
 if isempty(opts.sleepTable)
     opts.sleepTable = cluster_path(default_sleep_table);
 end
@@ -39,14 +45,17 @@ end
 if isempty(opts.outRoot)
     opts.outRoot = cluster_path(script_dir);
 end
+
 if isempty(opts.treeFunctionsFile)
     opts.treeFunctionsFile = '/projects/illinois/las/psych/cgratton/Scripts/Scripts_general/OODA/Tree Functions.R';
 end
+
 opts.sleepTable = cluster_path(opts.sleepTable);
 opts.groupTable = cluster_path(opts.groupTable);
 opts.outRoot = cluster_path(opts.outRoot);
 opts.treeFunctionsFile = cluster_path(opts.treeFunctionsFile);
 
+%% Where do I get config path?
 setup_config_path(opts.getConfigPath);
 addpath(fileparts(script_dir));
 addpath(script_dir);
@@ -59,9 +68,12 @@ if ~isfile(opts.groupTable)
     error('Missing group table: %s', opts.groupTable);
 end
 
+% replace with my atlas_params
 atlas_params = atlas_parameters_GrattonLab('Seitzman300', opts.atlasDir);
 
 sleep_table = readtable(opts.sleepTable, 'TextType', 'string');
+
+%% I need these helper functions
 sleep_table = normalize_sleep_table(sleep_table);
 sleep_table = filter_tp1_rows(sleep_table);
 sleep_table = add_group_labels(sleep_table, opts.groupTable);
@@ -89,6 +101,7 @@ groups_to_run = ["PD", "Control"];
 for g = 1:numel(groups_to_run)
     group_table = sleep_table(sleep_table.diagnosis_group == groups_to_run(g), :);
     for r = 1:numel(rules)
+        %% I need run_rule() and groups_to_run()
         run_rule(group_table, rules{r}, opts, atlas_params, groups_to_run(g));
     end
 end
