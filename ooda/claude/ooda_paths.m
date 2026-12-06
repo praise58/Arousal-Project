@@ -7,6 +7,11 @@ function P = ooda_paths(location)
 % Everything is built from P.root, so changing location changes every path.
 % The other ooda_* functions get their paths from this one (via the runner).
 
+% load necessary data!
+
+% ooda paths
+addpath(genpath("C:\Users\tempu\Arousal-Project\ooda"))
+
 if nargin < 1 || isempty(location)
     location = 'lab';
 end
@@ -16,10 +21,19 @@ switch lower(char(location))
         P.root     = '/Volumes/illinois-las-psych-gratton/member_directories/praisek2/Arousal-Project';
         P.rscript  = '/usr/local/bin/Rscript';
         P.treeFile = '/Volumes/illinois-las-psych-gratton/Scripts/Scripts_general/OODA/Tree Functions.R';
+        atlas_params = load("/Volumes/illinois-las-psych-gratton/member_directories/praisek2/Arousal-Project/brain_masks/atlas_params_v3.mat");
+        P.atlas_params = atlas_params.atlas_params;
+        roi_data = load("/Volumes/illinois-las-psych-gratton/member_directories/praisek2/Arousal-Project/brain_masks/group_mask_v3.mat"); %vox by 1
+        P.roi_data = roi_data.group_mask;
+
     case 'home'
         P.root     = 'C:\Users\tempu\Arousal-Project';
         P.rscript  = 'C:\Program Files (x86)\R\R-4.6.2\bin\Rscript.exe';
         P.treeFile = fullfile(P.root, 'toolbox', 'ooda_scripts', 'Tree Functions.R');
+        atlas_params = load("C:\Users\tempu\Arousal-Project\brain_masks\atlas_params_v3.mat");
+        P.atlas_params = atlas_params.atlas_params;
+        roi_data = load("C:\Users\tempu\Arousal-Project\brain_masks\group_mask_v3.mat"); %vox by 1
+        P.roi_data = roi_data.group_mask;
     otherwise
         error('location must be ''lab'' or ''home''.');
 end
