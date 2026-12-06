@@ -42,8 +42,8 @@ load better_jet_colormap.mat; % assume this is in the same folder
 colormap(better_jet_colormap_diff);
 
 % put lines between the networks
-vline_new(atlas_params.transitions,'k',3);
-hline_new(atlas_params.transitions,'k',3);
+vline(atlas_params.transitions,'k');
+hline(atlas_params.transitions,'k');
 tickpos = atlas_params.centers;
 ax = axis;
 
@@ -65,7 +65,7 @@ set(gca,'FontWeight','bold','FontSize',10);
 
 
 ty= text(-1*ones(1,length(tickpos)),tickpos-5,networks);
-set(ty,'HorizontalAlignment','right','VerticalAlignment','top')
+set(ty,'HorizontalAlignment','right','VerticalAlignment','top');
 
 for i = 1:length(ty)
     set(ty(i),'Color',[colors_new(i,1) colors_new(i,2) colors_new(i,3)],'FontName','Helvetica','FontSize',10,'FontWeight','bold');   
