@@ -18,15 +18,25 @@ switch lower(char(location))
         P.treeFile = '/Volumes/illinois-las-psych-gratton/Scripts/Scripts_general/OODA/Tree Functions.R';
     case 'home'
         P.root     = 'C:\Users\tempu\Arousal-Project';
-        P.rscript  = 'C:\Program Files (x86)\R\R-4.6.2\bin\Rscript.exe';   % must be on the Windows PATH; otherwise give the full path
+        P.rscript  = 'C:\Program Files (x86)\R\R-4.6.2\bin\Rscript.exe';
         P.treeFile = fullfile(P.root, 'toolbox', 'ooda_scripts', 'Tree Functions.R');
     otherwise
         error('location must be ''lab'' or ''home''.');
 end
 
 P.adjRoot     = fullfile(P.root, 'adj_mat', 'larger_sample_adj-mat');
-P.nsleepyDir = fullfile(P.adjRoot, 'within_nsleepy_corrmats_Seitzman300_allruns');
-P.sleepyDir  = fullfile(P.adjRoot, 'within_sleepy_corrmats_Seitzman300_allruns');
+
+% ORIGINAL folders: they hold each subject's run-level timeseries and masks.
+% Used by the rebuild script and by the per-participant (run-level) scripts.
+P.nsleepyRunDir = fullfile(P.adjRoot, 'within_nsleepy_corrmats_Seitzman300');
+P.sleepyRunDir  = fullfile(P.adjRoot, 'within_sleepy_corrmats_Seitzman300');
+
+% Whole-subject matrices used by the GROUP analysis (run_ooda_within_286).
+% corrSuffix = '_allruns' -> the rebuilt matrices (run ooda_rebuild_corrmats first)
+% corrSuffix = ''         -> the original matrices (only 5 minutes of data each)
+P.corrSuffix  = '_allruns';
+P.nsleepyDir  = [P.nsleepyRunDir P.corrSuffix];
+P.sleepyDir   = [P.sleepyRunDir P.corrSuffix];
 P.atlasFile   = fullfile(P.root, 'brain_masks', 'atlas_params_v3.mat');
 P.oodaRFile   = fullfile(P.root, 'ooda', 'ooda_weighted_paired_permutation.R');
 P.outDir      = fullfile(P.root, 'ooda', 'results_within_sleepy_vs_nsleepy');

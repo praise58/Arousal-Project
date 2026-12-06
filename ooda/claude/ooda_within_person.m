@@ -61,8 +61,8 @@ skipped = strings(0, 1);
 %% ----- Build per-run matrices and one R input file per participant -----
 for s = 1:nsub
     sub = subjects(s);
-    f_ns = find_corrmat_file(P.nsleepyDir, sub);
-    f_sl = find_corrmat_file(P.sleepyDir, sub);
+    f_ns = find_corrmat_file(P.nsleepyRunDir, sub);
+    f_sl = find_corrmat_file(P.sleepyRunDir, sub);
     [M_ns, i_ns] = ooda_load_runs(f_ns, n_nodes, o.minFramesPerRun);
     [M_sl, i_sl] = ooda_load_runs(f_sl, n_nodes, o.minFramesPerRun);
 

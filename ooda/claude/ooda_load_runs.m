@@ -27,10 +27,11 @@ masks = m.tmask(:)';
 widths = cellfun(@(c) size(c, 2), cells);
 K = find(cumsum(widths) == size(m.roi_timeseries_concat, 2), 1);
 if isempty(K)
-    error('%s: run timeseries do not add up to roi_timeseries_concat; cannot tell which runs belong to this subject.', mat_file);
+    error('%s: run timeseries widths (total %d over %d cells) never add up to roi_timeseries_concat (%d columns).', ...
+        mat_file, sum(widths), numel(widths), size(m.roi_timeseries_concat, 2));
 end
-if ~isequal(horzcat(cells{1:K}), m.roi_timeseries_concat)
-    error('%s: first %d run timeseries do not match roi_timeseries_concat.', mat_file, K);
+if ~isequaln(horzcat(cells{1:K}), m.roi_timeseries_concat)
+    error('%s: first %d run timeseries have the right width but different values from roi_timeseries_concat.', mat_file, K);
 end
 
 n_good = zeros(K, 1);

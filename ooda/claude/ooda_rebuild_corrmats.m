@@ -18,8 +18,14 @@ function M = ooda_rebuild_corrmats(varargin)
 %   ooda_rebuild_corrmats('loc', 'home')    % ALL good frames from ALL runs (default)
 %   ooda_rebuild_corrmats('loc', 'lab', 'minutes', 20, 'suffix', '_20min')   % cap at 20 min
 %
-% Afterwards, point ooda_paths.m at the new folders (see the P.nsleepyDir and
-% P.sleepyDir lines).
+% Afterwards the group analysis reads the new folders automatically
+% (P.corrSuffix in ooda_paths.m must match 'suffix' used here).
+
+% load necessary paths!
+atlas_params = load("/Volumes/illinois-las-psych-gratton/member_directories/praisek2/Arousal-Project/brain_masks/atlas_params_v3.mat");
+atlas_params = atlas_params.atlas_params;
+roi_data = load("/Volumes/illinois-las-psych-gratton/member_directories/praisek2/Arousal-Project/brain_masks/group_mask_v3.mat"); %vox by 1
+roi_data = roi_data.group_mask;
 
 p = inputParser;
 addParameter(p, 'loc', 'lab', @(x) any(strcmpi(string(x), ["home", "lab"])));
@@ -36,73 +42,36 @@ if isempty(subjects)
     subjects = ooda_subjects();
 end
 
-conds = {'nsleepy', P.nsleepyDir; 'sleepy', P.sleepyDir};
+conds = {'nsleepy', P.nsleepyRunDir; 'sleepy', P.sleepyRunDir};   % always read the ORIGINAL folders
 M = table();
 
-% for both sleepy and nsleepy conditions:
 for c = 1:2
     cond = conds{c, 1};
     src_root = conds{c, 2};
     dst_root = [src_root suffix];
     for s = 1:numel(subjects)
- 
         sub = subjects(s);
         hits = dir(fullfile(src_root, ['sub-' char(sub)], '*_corrmat_Seitzman300.mat'));
-
         if numel(hits) ~= 1
             error('%s %s: expected exactly 1 corrmat .mat file, found %d.', cond, sub, numel(hits));
         end
-
         src_file = fullfile(hits(1).folder, hits(1).name);
 
         m = load(src_file, 'file_roi_timeseries', 'tmask', 'roi_timeseries_concat');
         cells = m.file_roi_timeseries(:)';
         widths = cellfun(@(x) size(x, 2), cells);
-        
-        if sub == "PM01":
-            
-        K = find(cumsum(widths) == size(m.roi_timeseries_concat,2), 1);
-
+        K = find(cumsum(widths) == size(m.roi_timeseries_concat, 2), 1);
         if isempty(K)
-            error('No matching K found.\n');
+            error('%s %s: run timeseries widths (total %d over %d cells) never add up to roi_timeseries_concat (%d columns). File: %s', ...
+                cond, sub, sum(widths), numel(widths), size(m.roi_timeseries_concat, 2), src_file);
         end
-
-
-        A = horzcat(cells{1:K});
-        B = m.roi_timeseries_concat;
-
-        fprintf('K=%d\n', K);
-        fprintf('isequal=%d\n', isequal(A,B));
-
-        if ~isequal(A,B)
-            keyboard
+        if ~isequaln(horzcat(cells{1:K}), m.roi_timeseries_concat)
+            error('%s %s: the first %d run cells have the right width but different values from roi_timeseries_concat. File: %s', ...
+                cond, sub, K, src_file);
         end
-
-        %{ 
-        if isempty(K) || ~isequal(horzcat(cells{1:K}), m.roi_timeseries_concat)
-            error('%s %s: cannot match run timeseries to roi_timeseries_concat.', cond, sub);
-        end 
-        %}
-
-        %{ 
-        delete when ready
-
-        if isempty(K) || ~isequal(A, B)
-            fprintf('\nFAILED: %s %s\n', cond, sub);
-
-            fprintf('K = ');
-            disp(K);
-
-            fprintf('isequal = %d\n', isequal(A, B));
-
-            keyboard
-        end
-
-        %}
-
         masks = cellfun(@(x) logical(x(:)), m.tmask(1:K), 'UniformOutput', false);
         mask = vertcat(masks{:});
-        if numel(mask) ~= size(B, 2)
+        if numel(mask) ~= size(m.roi_timeseries_concat, 2)
             error('%s %s: tmask length does not match the timeseries.', cond, sub);
         end
 
@@ -139,6 +108,11 @@ for c = 1:2
         end
         save(fullfile(out_dir, hits(1).name), 'corrmat', 'tmask_concat', 'minutes_included', 'source_file');
 
+        % untested
+        figure_corrmat_GrattonLab(corrmat,atlas_params,-1,1);
+        saveas(gcf,[fout_str '.tiff'],'tiff');
+        close(gcf);
+
         M = [M; table(sub, string(cond), K, TR, n_total_good, nnz(mask), nnz(mask) * TR / 60, reached_cap, ...
             'VariableNames', {'subject', 'condition', 'n_runs', 'TR', 'good_frames_total', ...
             'good_frames_used', 'minutes_used', 'reached_cap'})]; %#ok<AGROW>
@@ -147,9 +121,11 @@ for c = 1:2
     end
 end
 
+
 writetable(M, fullfile(P.adjRoot, ['rebuild_manifest' suffix '.csv']));
 fprintf('\nDone. New folders end in "%s". Manifest: rebuild_manifest%s.csv\n', suffix, suffix);
 if any(~M.reached_cap)
     fprintf('WARNING: %d subject/condition(s) had less than %g minutes of good data.\n', nnz(~M.reached_cap), o.minutes);
 end
 end
+

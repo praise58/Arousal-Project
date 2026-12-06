@@ -58,8 +58,8 @@ use_nets = setdiff(1:numel(net_names), find(strcmpi(net_names, "unassigned")));
 nU = numel(use_nets);
 
 % Node -> network labels, checked against the existing group-level matrices.
-[r_ns, ~] = ooda_load_matrices(P.nsleepyDir, subjects, 'nsleepy', n_nodes);
-[r_sl, ~] = ooda_load_matrices(P.sleepyDir, subjects, 'sleepy', n_nodes);
+[r_ns, ~] = ooda_load_matrices(P.nsleepyRunDir, subjects, 'nsleepy', n_nodes);
+[r_sl, ~] = ooda_load_matrices(P.sleepyRunDir, subjects, 'sleepy', n_nodes);
 net_idx = ooda_node_networks(atlas_params, mean(cat(3, r_ns, r_sl), 3));
 clear r_ns r_sl
 
@@ -90,8 +90,8 @@ all_rows = table();
 summary = table();
 for s = 1:numel(subjects)
     sub = subjects(s);
-    [M_ns, i_ns] = ooda_load_runs(find_corrmat_file(P.nsleepyDir, sub), n_nodes, o.minFramesPerRun);
-    [M_sl, i_sl] = ooda_load_runs(find_corrmat_file(P.sleepyDir, sub), n_nodes, o.minFramesPerRun);
+    [M_ns, i_ns] = ooda_load_runs(find_corrmat_file(P.nsleepyRunDir, sub), n_nodes, o.minFramesPerRun);
+    [M_sl, i_sl] = ooda_load_runs(find_corrmat_file(P.sleepyRunDir, sub), n_nodes, o.minFramesPerRun);
     n1 = size(M_ns, 3);
     n2 = size(M_sl, 3);
     fprintf('%s: nsleepy %d/%d runs kept, sleepy %d/%d runs kept\n', ...
