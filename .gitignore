@@ -15,9 +15,11 @@ adj_mat/larger_sample_adj-mat/within_sleepy_corrmats_Seitzman300
 adj_mat/larger_sample_adj-mat/nsleepy_corrmats_Seitzman300
 adj_mat/larger_sample_adj-mat/nsleepy_corrmats_Seitzman300*
 adj_mat/larger_sample_adj-mat/sleepy_corrmats_Seitzman300*
+adj_mat/larger_sample_adj-mat/within_sleepy_corrmats_Seitzman300/sub-PM01/sub-PM01_task-resting_corrmat_Seitzman300_old.mat
 adj_mat/.DS_Store
 ~$*
 adj_mat/.DS_Store
 adj_mat/._*
 visualizations/larger_sample_vis/*.tiff
 *.png
+*.nii.gz
