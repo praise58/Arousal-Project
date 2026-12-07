@@ -1,4 +1,5 @@
-main_root = '/Volumes/illinois-las-psych-gratton/';
+main_root = '\\smb.researchdata.illinois.edu\illinois-las-psych-gratton\';
+
 
 addpath(fullfile(main_root, 'member_directories/croman/NIfTI_20140122/'))
 addpath(fullfile(main_root, 'member_directories/croman/GrattonLab-General-Repo-master/FCProcess/'))
@@ -14,6 +15,7 @@ outDir = [topDir 'ooda/OODA_SSS_BOLD_PERMUTE/'];
 % some variables
 group_names = {'sleepy','nsleepy'};
 thresholds = [0.02:0.01:.30]; % What are these thresholds for?
+
 % Load subject information file
 data = readtable(fullfile(main_root, 'member_directories/praisek2/Arousal-Project/ooda/ooda_within_file_list.csv'),'Delimiter','\t','ReadVariableNames', true);
 sub_fname = extractBefore(data.subject_condition,',');

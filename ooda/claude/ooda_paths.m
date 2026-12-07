@@ -7,10 +7,6 @@ function P = ooda_paths(location)
 % Everything is built from P.root, so changing location changes every path.
 % The other ooda_* functions get their paths from this one (via the runner).
 
-% load necessary data!
-
-% ooda paths
-addpath(genpath("C:\Users\tempu\Arousal-Project\ooda"))
 
 if nargin < 1 || isempty(location)
     location = 'lab';
@@ -54,4 +50,5 @@ P.sleepyDir   = [P.sleepyRunDir P.corrSuffix];
 P.atlasFile   = fullfile(P.root, 'brain_masks', 'atlas_params_v3.mat');
 P.oodaRFile   = fullfile(P.root, 'ooda', 'ooda_weighted_paired_permutation.R');
 P.outDir      = fullfile(P.root, 'ooda', 'results_within_sleepy_vs_nsleepy');
+
 end

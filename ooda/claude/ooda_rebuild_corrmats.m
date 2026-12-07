@@ -21,11 +21,6 @@ function M = ooda_rebuild_corrmats(varargin)
 % Afterwards the group analysis reads the new folders automatically
 % (P.corrSuffix in ooda_paths.m must match 'suffix' used here).
 
-% load necessary paths!
-atlas_params = load("/Volumes/illinois-las-psych-gratton/member_directories/praisek2/Arousal-Project/brain_masks/atlas_params_v3.mat");
-atlas_params = atlas_params.atlas_params;
-roi_data = load("/Volumes/illinois-las-psych-gratton/member_directories/praisek2/Arousal-Project/brain_masks/group_mask_v3.mat"); %vox by 1
-roi_data = roi_data.group_mask;
 
 p = inputParser;
 addParameter(p, 'loc', 'lab', @(x) any(strcmpi(string(x), ["home", "lab"])));
