@@ -1,6 +1,9 @@
 # Arousal-Project
 
-This project uses the INET dataset from the Gratton Lab, as well as data from Triana et al. (2014)
+This project uses the INET dataset from the Gratton Lab, as well as data from Triana et al. (2014).
+
+A lot of the code in this project is not yet runnable across computing environments, but the logic is the same.
+
 Analyses generally went in this order:
 
 <ins>**Sample Splitting**</ins>
