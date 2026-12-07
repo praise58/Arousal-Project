@@ -45,12 +45,15 @@ if length(x)>1  % vector input
             end
             label='';
         case 3
+            
             if ~iscell(in1)
                 in1={in1};
             end
+
             if ~iscell(in2)
                 in2={in2};
             end
+
             if I>length(in1)
                 linetype=in1{end};
             else
