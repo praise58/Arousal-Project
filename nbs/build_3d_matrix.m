@@ -1,4 +1,4 @@
-function group_matrix = build_3d_matrix(condition, location, dataset)
+function group_matrix = build_3d_matrix(condition, location)
 
 % condition = "sleepy"
 % condition = "nsleepy"
@@ -28,31 +28,22 @@ save_folder = fullfile(main_root, 'nbs', 'larger_sample_nbs');
 %  Where is the data?
 if condition == "sleepy"
     root = fullfile(main_root, 'adj_mat', ...
-            'larger_sample', 'within_nsleepy_corrmats_Seitzman300');
+            'larger_sample_adj-mat', 'within_sleepy_corrmats_Seitzman300_allruns');
 
 elseif condition == "nsleepy"
     root = fullfile(main_root, 'adj_mat', ...
-            'larger_sample', 'nsleepy_corrmats_Seitzman300');
+            'larger_sample_adj-mat', 'within_nsleepy_corrmats_Seitzman300_allruns');
 end
         
-    
-    subjects = dir(fullfile(root, 'sub-*')); % only keep files starting with sub-
-    subjects = subjects([subjects.isdir]); % only keep files that are folders
+subjects = dir(fullfile(root, 'sub-*')); % only keep files starting with sub-
+subjects = subjects([subjects.isdir]); % only keep files that are folders
 
-if dataset == "inet"
-
-    file_end = '_task-rest_corrmat_Seitzman300.mat';
-    file_name = [subjects(1).name file_end];
-    first_path = fullfile(root, subjects(1).name, file_name);
-    mat_file = load(first_path, 'corrmat');
-    mat = mat_file.corrmat;
-
-
-elseif dataset == "pm"
-    disp("you didnt write any code for this dataset")
-    return
-    %file_end = '_task-resting_corrmat_Seitzman300.mat';
-end
+% This block is just to initialize the 3d matrix stack.
+file_end = '_task-rest_corrmat_Seitzman300.mat'; % base file_end for INET
+file_name = [subjects(1).name file_end];
+first_path = fullfile(root, subjects(1).name, file_name);
+mat_file = load(first_path, 'corrmat');
+mat = mat_file.corrmat;
 
 % Get the size of the 3D matrix.
 [r, c] = size(mat);
@@ -62,18 +53,18 @@ n = numel(subjects);
 stack = zeros(r, c, n, 'like', mat);
     
     % Populate the matrix.
-  
-    for i = 1 : n
-        if length(subjects(i).name) < 11
-            file_name = [subjects(i).name file_end_pm];
-    
-        else
+    for i = 1:n
+        if startsWith(subjects(i).name, 'sub-PM')
+            file_end = '_task-rest_corrmat_Seitzman300.mat';
+        end       
             file_name = [subjects(i).name file_end];
-        end 
-    
+    end
+
         corrmat_path = fullfile(root, subjects(i).name, file_name);
         mat_file = load(corrmat_path, 'corrmat');
         mat = mat_file.corrmat;
+
+        % Check if size of current mat is equal to template mat.
         if ~isequal(size(mat), [r,c])
             error('Size mismatch in %s', corrmat_path)
         end
@@ -81,7 +72,7 @@ stack = zeros(r, c, n, 'like', mat);
     end
     
     % save the variable to the nested folder
-    save_file = fullfile(save_folder, 'within_3d_corrmat_sleepy.mat');
+    save_file = fullfile(save_folder, 'within_3d_corrmat_sleepy_allruns.mat');
     save(save_file, 'stack')
     
     %% Awake subjects
