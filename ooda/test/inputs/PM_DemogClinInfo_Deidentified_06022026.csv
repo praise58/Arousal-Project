@@ -1,0 +1,69 @@
+participant_ID,MARS ID,Parent ID,Parent Vyr,neurological diagnosis,diagnosis,sex,handedness,TP1_AgeCalc,TP1_AgeEstimate,education,Yr_Pdonset,PD duration TP1sess1,TP1_UPDRS_Eid,TP2_UPDRSIII_OFF_tot,,TP1,ses0-ses1,ses1-ses2,ses2-ses3,ses3-ses4,sess4-5,TP1 Total Time (mo),Mean interval (mo),,TP2,ses1-ses2,ses2-ses3,ses3-ses4,ses4-ses5,TP2 Total Time (mo),,Status (directly from RedCap),Status (based on notes),Notes about study participation status,2-year follow-up completed? (copied directly from RedCap)
+PM20-001,21518,PIB13-208,6,PD,PD,Male,Right,62,63,16,2010,9,24.5,N/A,,,3.2,0.27,0.2,,,3.67,1.22,,,,,,,,,Complete,Complete,Pt completed last MRI for the pilot version on 1/30/2020,
+PM20-002,12958,PIB13-201,6,PD,IPD,Female,Right,57,58,18,2002,17,23.5,N/A,,,3.53,0.23,0.17,,,3.93,1.31,,,,,,,,,Complete,Complete,Pt completed Pilot version on 3/3/2020,
+PM21-003,20834,PIB12-125,9,PD,PD,Male,Right,69,68,18,2002,19,18,19,,,2.53,0.97,1.1,,,4.6,1.53,,,,,,,,,Complete,Complete,,yes
+PM22-004,29063,PAND19-127,2,PD,PD,Male,Right,66,66,16,2014,7,26.4,21.5,,,6.3,0.17,0.47,,,6.93,2.31,,,,,,,,,Complete,Complete,Pt completed pilot version on 2/10/2022,
+PM22-005,19415,PIB13-166,9,PD,IPD,Male,Left,77,77,18,2010,12,14.7,16,,,0.93,0.47,0.53,,,1.93,0.64,,,,,,,,,Complete,Complete,,yes
+PM22-006,23968,PAND18-085,4,PD,IPD,Male,Right,68,68,16,2003,19,24.5,29,,,1.83,0.23,0.2,,,2.27,0.76,,,,,,,,,Complete,Complete,,yes
+PM22-007,27006,PAND18-083,4,PD,IPD,Female,Right,70,70,16,2016,6,12,,,,1.93,0.23,0.13,,,2.3,0.77,,,,,,,,,Complete,Complete,,yes
+PM23-008,21299,PIB12-149,10,Control,Control,Female,Right,65,65,13,NA,#VALUE!,3,1.5,,,3.77,0.67,0.03,,,4.47,1.49,,,,,,,,,Complete,Complete,,yes
+PM23-009,19152,PIB10-081,12,Control,Control,Female,Right,67,67,16,NA,#VALUE!,3.5,3,,,2.13,0.17,0.23,,,2.53,0.84,,,0.53,0.13,0.04,,1.2,,Active,Active,Pt signed MRI TP2 extension and completed scans on 9/18/2025,yes
+PM23-010,28878,PIB20-299,3,PD,PD,Female,Right,75,76,13,2018,5,27,24,,,2.03,0.7,0.93,,,3.67,1.22,,,0.33,0.13,0.14,,2.13,,Active,Active,,yes
+PM23-011,23149,PIB14-232,9,Control,Control,Male,Right,77,78,18,NA,#VALUE!,3.7,,,,1.37,0.37,0.2,,,1.93,0.64,,,,,,,,,Active,Active,Pt was unresponsive to contact at the 2 yr f/u but contact was made for the 3 yr PIB f/u. An IRB exception was approved to complete the f/u scans at 3 yrs after the initial visit. TP3 should be attempted at 4 years after the initial visit,yes
+PM23-012,31194,PIB23-305,0,PD,IPD,Female,Right,62,63,18,2020,3,27,34.5,,,2.1,0.4,0.3,,,2.8,0.93,,,,,,,,,Active,Discontinued,"Pt not willing to do TP2 scans due to discomfort being off meds, upcoming DBS surgery and recovering from a broken arm",yes
+PM23-013,31167,PIB23-302,0,PD,PD,Female,Right,66,67,16,2014,9,34,24,,,0.83,1.2,0.2,0.3,,2.53,0.63,,,,,,,,,Active,Ineligible,Ineligible for MRI due to DBS is 2024,yes
+PM23-014,32154,PIB23-309,0,PD,PD,Female,Right,69,70,16,2018,5,30.5,27,,,1.27,1.03,0.9,0.6,,3.8,0.95,,,1.53,0.33,0.08,,2.77,,Active,Active,,yes
+PM23-015,19933,PIB11-093,12,Control,Control,Male,Right,85,85,16,NA,#VALUE!,5,2,,,2.5,0.47,0.23,,,3.2,1.07,,,0.37,0.1,0.05,,1.03,,Active,Active,,yes
+PM23-016,30986,PIB23-308,0,PD,IPD,Female,Right,68,68,18,2019,4,40,,,,1.27,1.13,0.13,,,2.53,0.84,,,0.2,0.53,0.03,,1.1,,Active,Active,,yes
+PM23-017,25256,PAND17-040,6,PD,IPD,Female,Right,62,62,18,2013,10,14,21,,,0.93,1.37,0.43,,,2.73,0.91,,,,,,,,,Active,Discontinued,Declined F/u MRI due to not wanting to travel 2.5 hours in the snow even when offered hotel,yes
+PM24-018,23556,PIB14-250,9,Control,Control,Female,Right,74,74,18,NA,#VALUE!,8,9,,,1.63,1.13,0.97,,,3.73,1.24,,,,,,,,,Active,Discontinued,Consented to NIHv2 6 yr f/u at TP2. Declined f/u scans Pt did not wish to repeat TP2 MRI scans due to scheduling and being busy,yes
+PM24-019,25025,PIB17-283,6,PD,PD,Female,Right,72,73,14,2014,9,27,41,,,1.93,1.1,0.9,,,3.93,1.31,,,4.2,0.03,126.1,,4.23,,Active,Active,,yes
+PM24-020,26627,PIB23-311,0,PD,PD,Female,Right,66,67,12,2013,10,39,25,,,1.73,0.9,0.97,,,3.6,1.2,,,0.23,0.1,0.02,,0.57,,Active,Active,,yes
+PM24-021,21718,PAND17-026,6,PD,PD,Male,Left,61,62,18,2012,11,40,43,,,2.47,0.27,0.67,0.6,,4.03,1,,,1.6,0.17,0.09,,2.87,,Active,Active,,yes
+PM24-022,19769,PIB11-106,12,Control,Ctrl,Female,Right,69,70,16,NA,#VALUE!,4,6,,,1.03,0.97,1.4,,,3.4,1.13,,,0.1,0.13,0.05,,0.87,,Active,Active,,yes
+PM24-023,32494,PIB23-310,0,PD,PD,Female,Right,76,77,18,2021,3,28,,,,2.13,0.37,1,0.17,,3.67,0.92,,,,,,,,,Active,Discontinued,Pt did not agree to f/u MRI due to increasing medical needs,yes
+PM24-024,24266,PAND17-044,6,PD,IPD,Male,Right,64,64,12,2014,10,31.5,36,,,3.03,0.03,0.23,,,3.3,1.1,,,,,,,,,Active,Active - will do TP3?,Signed 6 year extension and declined TP2 scans (due to being unable to tolerate MRI scans well) at VY8 PAND visit on 2/5/2026,yes
+PM24-025,32815,PAND24-146,0,PD,PD,Female,Right,81,82,14,2020,4,29,,,,0.5,0.27,0.23,,,1,0.33,,,,,,,,,Active,Discontinued,Consented to 6 yr f/u and signed MRI extension but later cancelled due to a new medical diagnosis and not having time,yes
+PM24-026,31737,PAND24-147,0,PD,IPD,Male,Right,67,67,16,2017,7,26.5,,,,2.87,0.53,,,,3.4,1.7,,,,,,,,,Active,Discontinued,Declined TP2 scans due to living in Lake St. Louis,yes
+PM24-027,31218,PAND24-153,0,PD,IPD,Male,Right,56,56,16,2021,3,15.5,,,,0.93,0.33,0.37,,,1.63,0.54,,,,,,,,,Active,Active,needs to be asked at TP2 if they consent to NIHv2,yes
+PM24-028,13958,PAND24-151,0,PD,IPD,Female,Right,61,62,18,2005,19,35.5,,,,1.33,0.47,0.53,,,2.33,0.78,,,,,,,,,Active,Active,needs to be asked at TP2 if they consent to NIHv2,yes
+PM24-029,32476,PAND24-149,0,PD,IPD,Female,Right,67,68,16,2016,8,19.5,,,,2.4,0.37,0.3,,,3.07,1.02,,,,,,,,,Active,Active,needs to be asked at TP2 if they consent to NIHv2,not due for follow-up yet
+PM24-030,31238,PAND24-154,0,PD,PD,Female,Right,57,57,14,2020,4,5,,,,0.9,1.83,0.77,,,3.5,1.17,,,,,,,,,Active,Active,needs to be asked at TP2 if they consent to NIHv2,not due for follow-up yet
+PM24-031,31337,PAND24-156,0,PD,PD,Male,Right,72,72,18,2016,8,18.5,,,,4.23,4,0.13,,,8.37,2.79,,,,,,,,,Active,Active,need to ask at TP2 if they consent to NIHv1,not due for follow-up yet
+PM24-032,20008,PIB12-122,12,Control,Control,Female,Right,75,75,12,NA,#VALUE!,5,,,,1.13,0.57,0.67,,,2.37,0.79,,,,,,,,,Active,Active,needs to be asked at TP2 if they consent to NIHv2,not due for follow-up yet
+PM24-033,22598,PAND24-158,0,PD,PD,Female,Right,70,70,18,2010,14,33,,,,1.63,0.2,0.5,,,2.33,0.78,,,,,,,,,Active,Active,need to ask at TP2 if they consent to NIHv2,not due for follow-up yet
+PM24-034,33284,PAND24-160,0,Control,Control,Male,Left,70,70,18,NA,#VALUE!,5,,,,1.97,0.93,0.03,,,2.93,0.98,,,,,,,,,Active,Active,need to ask at TP2 if they consent to NIHv2,not due for follow-up yet
+PM25-035,33249,PAND24-159,0,PD,PD,Male,Right,68,68,16,2018,6,39,,,,1.97,0.03,,,,2,1,,,,,,,,,Active,Active,need to ask at TP2 if they consent to NIHv2,not due for follow-up yet
+PM25-036,33345,PAND24-164,0,PD,PD,Male,Left,61,61,16,2020,4,20.5,,,,1.4,0.2,0.23,,,1.83,0.61,,,,,,,,,Active,Active,need to ask at TP2 if they consent to NIHv2,not due for follow-up yet
+PM25-037,16004,PIB09-053,15,Control,Control,Female,Right,75,76,12,NA,#VALUE!,14,,,,0.97,0.03,0.03,,,1.03,0.34,,,,,,,,,Active,Active,need to ask at TP2 if they consent to NIHv2,not due for follow-up yet
+PM25-038,33582,N/A,,PD,PD,Male,Right,67,68,18,2018,7,missing; not done,,,,,0.1,1.23,0.6,0.67,2.6,0.65,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-039,25030,PAND24-162,0,PD,PD,Male,Right,70,71,16,2012,13,17,,,,0.23,0.37,0.43,,,1,0.34,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-040,29953,PAND25-169,0,PD,PD,Male,Right,76,77,18,2016,9,45,,,,0.63,0.23,0.47,,,1.33,0.44,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-041,31602,PAND25-166,0,PD,PD,Female,Right,77,78,18,2021,4,22.5,,,,1.4,0.6,,,,2,1,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-042,33350,PAND24-165,0,PD,IPD,Female,Right,72,73,18,2014,11,27,,,,2.37,0.03,1.1,,,3.5,1.17,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-043,21380,PIB12-153,12,Control,Control,Male,Right,63,63,14,NA,#VALUE!,4,,,,0.03,0.03,,,,0.07,0.03,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-044,33861,PAND25-170,0,Control,Control,Male,Right,73,74,18,NA,#VALUE!,missing; not done,,,,0.03,1.1,0.57,0.5,,2.2,0.55,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-045,32006,PIB25-314,0,PD,PD,Female,Right,82,83,14,2016,9,43,,,,1.47,0.5,0.67,,,2.63,0.88,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-046,33186,PIB25-316,0,PD,PD,Male,Right,69,69,18,2023,2,11,,,,0.93,0.43,0.93,,,2.3,0.77,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-047,34188,PIB25-317,0,PD,PD,Male,Left,70,71,16,2020,5,23,,,,0.57,0.57,,,,1.13,0.57,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-048,33090,PAND25-176,0,PD,PD,Male,Left,83,84,18,2022,3,19,,,,0.47,0.93,,,,1.4,0.7,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-049,32510,PAND25-174,0,Control,Control,Male,Left,55,55,18,NA,#VALUE!,1,,,,0.4,0.27,0.33,,,1,0.33,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-050,34280,PIB25-320,0,PD,PD,Male,Right,65,65,12,2020,5,45,,,,1.43,0.03,0.33,,,1.77,0.6,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-051,32222,PAND25-175,0,PD,PD,Female,Right,77,77,18,2022,3,,,,,2.77,0.67,0.47,,,3.9,1.3,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-052,33074,NA,NA,PD,PD,Male,right,70,70,,2020,5,19,,,,2.03,0.37,0.73,0.23,,3.37,0.84,,,,,,,,,Active,Active - will do TP3?,Pt did not want to commit to MRI TP2 followup this year and wishes to be asked at TP2,not due for follow-up yet
+PM25-053,34250,PIB25-318,0,PD,PD,Male,Right,,60,18,2023,2,19,,,,2,0.03,0.93,,,2.97,0.99,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-054,34268,PIB25-319,0,PD,PD,male,left,,69,18,2023,2,35,,,,0.5,0.57,0.13,,,1.2,0.4,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-055,29133,PAND19-124,6,Control,Control,female,right,,64,16,NA,,6,,,,1.13,0.8,0.2,,,2.13,0.71,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-056,34392,PAND25-178,0,PD,PD,male,left,,72,16,2019,6,25,,,,1.37,0.47,1.13,,,2.97,0.99,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-057,33338,PAND25-179,0,PD,PD,male,left,71,71,16,2023,2,29,,,,1.6,0.23,0.23,,,2.07,0.69,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-058,27007,PIB25-324,0,PD,PD,male,right,61,62,16,2015,10,36,,,,1.3,,0,,,1.27,0.65,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-059,22214,PIB13-195,12,Control,Control,male,right,78,78,18,NA,,9,,,,1.83,0.23,0.23,,,2.3,0.77,,,,,,,,,Active,Active,,not due for follow-up yet
+PM25-060,34532,PAND25-182,0,PD,PD,male,left,76,76,18,2010,15,14,,,,1.47,0.57,0.57,,,2.6,0.87,,,,,,,,,Active,Active,,not due for follow-up yet
+PM26-061,34476,PIB25-337,0,Control,Control,male,right,69,68,16,NA,,2,,,,0,0.63,0.5,,,3.03,0.38,,,,,,,,,Active,Active,,not due for follow-up yet
+PM26-062,34582,PAND25-185,0,PD,PD,male,right,71,71,16,2023,2,22,,,,2.37,0.03,0.03,,,2.43,0.81,,,,,,,,,Active,Active,,not due for follow-up yet
+PM26-063,34833,PIB25-325,0,Control,Control,female,right,70,70,17,NA,,2,,,,2,0.1,0.4,,,2.5,0.83,,,,,,,,,Active,Active,,not due for follow-up yet
+PM26-064,34467,PIB25-333,0,PD,PD,male,right,67,66,16,,,47,,,,3.03,0.03,0.2,,,3.27,1.09,,,,,,,,,Active,Active,,not due for follow-up yet
+PM26-065,25073,PIB25-327,0,PD,PD,male,right,68,67,20,2022,3,40,,,,1.13,0.23,0.23,,,1.6,0.53,,,,,,,,,Active,Active,,not due for follow-up yet
+PM26-066,34567,NA,NA,PD,PD,male,right,71,71,16,,,32,,,,,,,,,,,,,,,,,,,,,,
+PM26-067,22608,PIB14-216,12,Control,Control,male,right,65,65,18,NA,NA,5,,,,,,,,,,,,,,,,,,,,,,
+PM26-068,35448,PAND26-188,0,PD,PD,male,right,70,70,16,2025,2,39,,,,,,,,,,,,,,,,,,,,,,

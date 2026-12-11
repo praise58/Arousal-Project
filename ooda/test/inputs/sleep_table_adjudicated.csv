@@ -1,0 +1,1456 @@
+subject,ses,run,bold_sleep,pt_sss,obs_sss,sleep_rating,sleep_rating_source,sss_override,useable,notes
+PM20001,1,1,no,,,,,0,yes,images look
+PM20001,1,2,no,,,,,0,yes,images look look
+PM20001,1,3,no,,,,,0,yes,images look good | sleeep questionable due to (less than 10% of) frames noted for potential sleepiness. Pt reports being awake
+PM20001,1,4,no,,,,,0,yes,Images look good. No signs of drowsiness. | questionable sleep due fo (about 10% of) frames noted for potential sleepiness. Pt reports being awake
+PM20001,1,5,no,,,,,0,yes,images look good
+PM20001,1,6,no,,,,,0,yes,
+PM20001,2,1,no,,,,,0,yes,Some possible movement in scan. Barely noticeable. No observed drowsiness.
+PM20001,2,2,no,,,,,0,yes,"Some possible movement in scan. Barely noticeable. No observed drowsiness. | ""Some possible movement"" referring to head movement"
+PM20001,2,3,no,,,,,0,yes,"Some possible movement in scan. Barely noticeable. No observed drowsiness. | ""Some possible movement"" most likely referring to head movement"
+PM20001,2,4,no,,,,,0,yes,"Some possible movement in scan. Barely noticeable. No observed drowsiness. | ""some possible movement"" most likely referring to head movement"
+PM20001,2,5,no,,,,,0,yes,"Some movement in scan. Jump around 319-320, otherwise barely noticeable. No observed drowsiness."
+PM20001,2,6,questionable,,,,,0,yes,"Drowsiness around 280-300. 325-335. Some slight movement in scan. | ""slight movement"" likely referring to head movement. Sleep questionable due to some drowsiness (noted in less than 10% of frames), pt reports being awake"
+PM20001,2,7,no,,,,,0,yes,Long blink around frame 100.
+PM20001,3,1,no,,,,,0,yes,
+PM20001,3,2,no,,,,,0,yes,No drowsiness during scan. Images look good.
+PM20001,3,3,no,,,,,0,yes,No signs of drowsiness during scan. Possible slight movement during scan.
+PM20001,3,4,no,,,,,0,yes,Images look good. No signs of drowsiness.
+PM20001,3,5,no,,,,,0,yes,Images look good. No visible drowsiness.
+PM20001,3,6,no,,,,,0,yes,No apparent drowsiness.
+PM20001,4,1,no,,,,,0,yes,
+PM20001,4,2,no,,,,,0,yes,Images look good.
+PM20001,4,3,no,,,,,0,yes,"Possible minor movement throughout scan, difficult to see on monitor. | ""Possible movement"" most likely referring to head movement"
+PM20001,4,4,no,,,,,0,yes,Several slight jumps during scan.
+PM20001,4,5,no,,,,,0,yes,"Possible slight movement at various points. | ""Possible slight movement"" referring to body movements"
+PM20001,4,6,no,,,,,0,yes,"Some possible very slight movement. | ""some possible movement"" likely referring to head movement"
+PM20001,4,7,no,,,,,0,yes,
+PM20002,1,1,questionable,,,,,0,yes,"Participant appeared drowsy at: 304-309,334-336,348-351, | questionable sleep due to potential sleep noted in less than 10% of frames"
+PM20002,1,2,questionable,,,,,0,yes,"Participant appeared drowsy at:220-222,236-240,307-309,393-395, | questionable sleep due to noted frames with potential sleepiness (less than 10% of frames). Pt reported being awake"
+PM20002,1,3,questionable,,,,,0,questionable,"Participant appeared drowsy at: 64-68, 96-100, 126-133, 154-158, 185-191, 222-224, 259-260, 278-280,299-309, 322-325,353-355,363-365,381-389,405-411 | questionable due to potential sleepiness reported in about 15% of frames. Pt reports being awake"
+PM20002,1,4,questionable,,,,,0,yes,"Participant appeared drowsy at:114-128, 231-239, 382-388 | questionable sleepiness due to potential sleep noted in less than 10% of frames. Pt reports being awake"
+PM20002,1,5,questionable,,,,,0,yes,"Participant appeared drowsy at:120-136, 278-282, 291-293,371-373, | questionable sleep due to less than 10% of frames noted for potential sleepiness. Pt reports being awake"
+PM20002,1,6,questionable,,,,,0,questionable,"Participant appeared drowsy at:120-122, 126-129,170-184, 238-242,272-277,290-298,316-318,322-327,391-396 | questionable due to about 15% of frames noted for potential sleepiness. Pt reports being awake"
+PM20002,2,1,yes,,,,,0,no,She was drifting in and out of sleep throughout scan; no more than 10 consecutive frames without dozing. Images look good. | unusable due to sleepiness
+PM20002,2,2,yes,,,,,0,no,Dozing throughout. No more than 10 consecutive frames with alertness. | unusable due to sleepiness
+PM20002,2,3,yes,,,,,0,no,Dozing throughout scan. | unusable due to sleep
+PM20002,3,1,yes,,,,,0,no,"Drowsiness starting at 120-124, 130-155, 180-208, 216-296, 308-320, 338-360, 375-end. | unusable due to sleepiness"
+PM20002,3,2,yes,,,,,0,no,"Drowsiness starting at 60, continued throughout. No more than 10 consecutive frames of alertness. | unusable due to sleepiness"
+PM20002,3,3,yes,,,,,0,no,"Drowsiness starting at 42, continued throughout. No more than 10 consecutive frames of alertness during scan. | unusable due to sleep starting at frame 47"
+PM20002,3,4,yes,,,,,0,no,"Drowsiness starting at frame 40, continued throughout. No more than 10 consecutive frames with alertness. | unusable due to sleepiness starting at frame 40"
+PM20002,4,1,questionable,,,,,0,questionable,"Images look good  appeared drowsy at: 137-142,153,201-208,234-242,256-261,277-284,306-312,354-366, 371-388,402-403,410-416 | questionable due to sleep onset at frame 137"
+PM20002,4,2,yes,,,,,0,questionable,"Images look good  appeared drowsy at: 34-56,64-68,98-102,111,120,126-129,140-142,152-155,177,182-184,200-202,231-236,242-248,275-284,295,303-305,317,328-343,357,368-378,398-405, | questionable due to observed drowsiness. Pt reports being awake. Greater than 10% frames are noted for sleepiness"
+PM20002,4,3,yes,,,,,0,questionable,"Images look good  appeared drowsy at: 70-82,90-95,105-118,133,158-169,185-202,219-225,228-238,245-253,307-311,318-321,335-337,341,403-410,415, | quesionable due to sleep starting at frame 70. more than 10% but less than 50% frames noted for sleepiness"
+PM20002,4,4,yes,,,,,0,questionable,"Images look good  appeared drowsy at: 66-71,175-177,202-218,271-274,300-301,314-318,324-328,342-351,381-390,404-413 | questionable due to off and on sleepiness starting at frame 67. about 15% of frames noted for potential sleepiness. Neither pt no examiner rated as asleep"
+PM20002,4,5,yes,,,,,0,questionable,"Images look good  appeared drowsy at: 74-75,148-157,160-167,179-192,204-206,214-216,262-273,280-282,308-325,339-341,386-391, 398-410,415-416 | questionable due to sleepiness starting at frame 74. pt reports being awake. About 19% of frames noted for potential sleep"
+PM21003,1,1,yes,,,,,0,no,55-63 sleepy; 90-95 sleep/long blink; 121 long blink; 137-147 eyes closed; 164- 175 struggling to stay awake; 200-210 sleeping; 227 long blink; 270-290 sleeping; 330 sleeping; 385-416 asleep | unusable due to sleepiness noted in about 25% of frames
+PM21003,1,2,no,,,,,0,yes,"Somewhat sleepy, much better"
+PM21003,1,3,questionable,,,,,0,yes,Sleepy around 290-335 | questionable sleep due to observed sleepiness noted in about 10% of frames. pt reports being awake
+PM21003,1,4,questionable,,,,,0,yes,"Sleeping toward end of scan, last few frames | questionable sleep due to sleepiness at end of scan. pt reports being awake"
+PM21003,2,1,no,,,,,0,yes,
+PM21003,2,2,no,,,,,0,yes,"Mildly sleepy-looking, but no dozing."
+PM21003,2,3,no,,,,,0,no,"Slow, repetitive foot shuffling frames 100-205,250-end. | unusable due to repetitive foot movements"
+PM21003,2,4,questionable,,,,,0,questionable,"Eyes narrowing around 330, dozed around 345-355, 395-405. | questionable due to observed periods of sleepiness"
+PM21003,2,5,no,,,,,0,yes,
+PM21003,3,1,no,,,,,0,yes,Images look good. Pt was awake throughout scan.
+PM21003,3,2,no,,,,,0,yes,"Some rapid blinking near end of scan, but no dozing. Images look good."
+PM21003,3,3,no,,,,,0,yes,Pt was awake throughout. Images look good.
+PM21003,3,4,no,,,,,0,yes,
+PM21003,4,1,no,,,,,0,yes,"370, a little sleepily, 382 long blinks"
+PM21003,4,2,questionable,,,,,0,questionable,"270-290 sleepy; 250-253 some movement in images | pt reports being awake, but signs of sleepiness noted in the control room"
+PM21003,4,3,questionable,,,,,0,questionable,"177 sleeping with eyes open, eyes moving side to side; 260 sleepy | questionable due to sleepiness. Pt reports feeling sleepy"
+PM21003,4,4,questionable,,,,,0,yes,"220 sleepy, 332 sleepy, 373 sleepy | questionable sleep due to brief observations of sleepiness"
+PM21003,4,5,no,,,,,0,yes,
+PM22004,1,1,no,,,,,0,yes,
+PM22004,1,2,no,,,,,0,yes,participant denies drowsiness; blinking rapidly
+PM22004,1,3,no,,,,,0,yes,Rapid blinking around frame 400.
+PM22004,1,4,yes,,,,,0,questionable,"Long blinks, apparent dozing between 190 and 235; dozing at 300-325; 355-370 | questionable due to about 20% of frames noted for potential sleepiness. pt reports being awake"
+PM22004,1,5,yes,,,,,0,no,Fell asleep b/w frame 48-95; 340-360 long blinks; | unusable due to pt being asleep.
+PM22004,2,1,no,,,,,0,yes,Images look good..
+PM22004,2,2,no,,,,,0,yes,Images look good.
+PM22004,2,3,no,,,,,0,yes,Images look good.
+PM22004,2,4,no,,,,,0,yes,Images look good.
+PM22004,2,5,no,,,,,0,yes,
+PM22004,3,1,no,,,,,0,yes,Images look good.
+PM22004,3,2,no,,,,,0,yes,Images look good.
+PM22004,3,3,no,,,,,0,yes,Images look good.
+PM22004,3,4,no,,,,,0,yes,Images look good.
+PM22004,3,5,no,,,,,0,yes,
+PM22004,4,1,no,,,,,0,yes,Images look good.
+PM22004,4,2,no,,,,,0,yes,
+PM22004,4,3,no,,,,,0,yes,Pt complained of shoulder pain following scan. Linda pulled him out to stretch shoulder. Relocalized before BOLD 4.
+PM22005,1,1,no,,,,,0,yes,Foot movement | questionable foot movement noted
+PM22005,1,2,no,,,,,0,yes,
+PM22005,1,3,no,,,,,0,yes,
+PM22005,1,4,no,,,,,0,yes,
+PM22005,1,5,no,,,,,0,yes,
+PM22005,2,1,no,,,,,0,yes,Images look good.
+PM22005,2,2,no,,,,,0,yes,Images look good.
+PM22005,2,3,no,,,,,0,yes,Images look good.
+PM22005,2,4,no,,,,,0,yes,Images look good.
+PM22005,2,5,no,,,,,0,yes,Images look good.
+PM22005,2,6,no,,,,,0,yes,
+PM22005,3,1,questionable,,,,,0,yes,"Eyes closed 260-282. | questionable due to 20 frame long eye closure observed in control room - below 10% threshold, so okay to use"
+PM22005,3,2,no,,,,,0,yes,
+PM22005,3,3,no,,,,,0,yes,
+PM22005,3,4,no,,,,,0,yes,
+PM22005,3,5,no,,,,,0,yes,
+PM22005,3,6,no,,,,,0,yes,
+PM22005,4,1,no,,,,,0,yes,
+PM22005,4,2,questionable,,,,,0,questionable,Dozing at frame 400 to end. | questionable due to sleepiness starting at frame 400
+PM22005,4,3,questionable,,,,,0,questionable,"Eyes narrowing around 200-220. Sleep 310-350, 385-end. | questionable due to periods of sleepiness throughout"
+PM22005,4,4,questionable,,,,,0,yes,Sleep 209-217. | sleepiness questionable due to brief period of sleepiness observed
+PM22005,4,5,questionable,,,,,0,yes,Sleeping after 395. | sleepiness questionable due to sleep starting at frame 395
+PM22005,4,6,no,,,,,0,yes,
+PM22006,1,1,no,,,,,0,yes,"245-255 pt had different stimuli as fixation cross sign disappeared d/t screensaver popup, 389 long blink, 405-415 sleepy"
+PM22006,1,2,no,,,,,0,yes,sleepy 300-310
+PM22006,1,3,no,,,,,0,yes,"201-207 long blink, 230-8 long blink, 361 long blink, 399-408 slow blinks looked sleepy | some sleepiness noted, but less than 10% of frames"
+PM22006,1,4,no,,,,,0,yes,"199-202 long blink, 300 long blink, | some sleepiness noted, but less than 10%"
+PM22006,1,5,no,,,,,0,yes,"323-330 sleepy, 381-4 long blink, | some potential sleepiness noted, but less than 10%"
+PM22006,2,1,questionable,,,,,0,yes,"201-211 eyes closed, 361 sleepy, 355-369 sleepy, 390-404 sleepy. MRI tech said images look pretty good. | questionable due to sleepiness throughout scan. Pt reports being awake. Less than 10% of frames were sleepy"
+PM22006,2,2,questionable,,,,,0,questionable,"101-106 sleepy, 116-128 sleepy, 161-178 sleepy, 193 sleepy, 198-213 sleepy, 236-249 sleepy, 258-314 sleepy, 334-342 sleepy, 354-363 sleepy, 372-416 sleepy. Very sleepy throughout scan. | questionable due to sleepiness throughout scan (though pt reports being awake)"
+PM22006,2,3,questionable,,,,,0,questionable,"23-51 eyes closed, 63-79 eyes closed, 93-115 sleepy, 133-140 sleepy, 221 long blink, 244-254 long blink, 275-280 sleepy, 286-309 sleepy, 317-332 sleepy, 345-365 sleepy, 385 long blink, 396-401 sleepy, 405-410 long blink | questionable due to many periods of sleepiness, though pt reports being awake"
+PM22006,2,4,questionable,,,,,0,questionable,"73 long blink, 88 long blink, 94 long blink, 99-104 sleepy, 138-144 long blinks, 144-152 sleepy, 160-170 sleepy, 189-201 sleepy, 206-227 sleepy, 245-281 asleep, 304 long blink, 313 long blink, 319 long blink, 324-356 sleepy, 362-373 sleepy, 384-402 sleepy | questionable due to sleepiness throughout scan, though pt reports being awake"
+PM22006,2,5,questionable,,,,,0,questionable,"41 long blink, 98-100 long blinks, 110-114 sleepy, 122 long blink, 130-134 long blinks, 147-151 sleepy, 154-160 sleepy, 166-169 long blinks, 180-201 asleep, 211-225 sleepy, 234-248 sleepy, 260-265 sleepy, 270-284 sleepy, 296-304 eyes closed, 313-333 sleepy, 338-373 sleepy,415 sleepy | questionable due to sleepiness throughout scan, though pt reports being awake"
+PM22006,3,1,questionable,,,,,0,questionable,"112-135 eyes closed, 160-5 long blink, 206-221 long blink, 240-258 long blink, 277-303 eyes closed, 319-344 eyes closed, Linda reminded pt to open eyes at 350, | questionable due to sleepiness throughout scan. Pt reports being awake. greater than 10% of frames were sleepy"
+PM22006,3,2,questionable,,,,,0,questionable,"64-69 frequent blinking, 162 long blink, 248-253 long blink, 291-301 frequent blinking, 329-336 eyes closed. 365-370 long blink, 385-403 eyes closed, 415-16 eyes closed. | questionable due to sleepiness throughout scan (though pt reports being awake)"
+PM22006,3,3,questionable,,,,,0,questionable,"414 long blink, 98-109 eyes closed, 116-122 sleepy, 130-136 sleepy, 145-151 sleepy, 159-161 sleepy, 203 long blink, 209-212 sleepy, 226 long blink, 230-235 long blink, 242-269 asleep, 284-345 asleep, 390 long blink, 396 long blink, 405-409 eyes closed | questionable due to many periods of sleepiness, though pt reports being awake"
+PM22006,3,4,questionable,,,,,0,questionable,"63 long blink, 83-107 eyes closed, 127-164 eyes closed, 181-191 eyes closed, 205-229 eyes closed, 256-268 eyes closed, 275-8 long blink, 284-329 asleep, 353-383 eyes closed, 399-416 eyes closed | questionable due to sleepiness throughout scan, though pt reports being awake"
+PM22006,3,5,questionable,,,,,0,questionable,"29-51 eyes closed, 94-130 eyes closed, 153-178 eyes closed, 188-243 asleep, 266-273 sleepy, 280 long blink, 288-316 asleep, 330-416 asleep | questionable due to sleepiness throughout scan, though pt reports being awake"
+PM22006,4,1,no,,,,,0,yes,
+PM22006,4,2,no,,,,,0,yes,
+PM22006,4,3,questionable,,,,,0,questionable,"159 long blink, 2228-28 sleepy blinks, 297-300 sleepy blink | questionable due to many periods of sleepiness, though pt reports being awake"
+PM22006,4,4,questionable,,,,,0,yes,"256 long blink, 278 long blink, | sleep questionable due to brief period of sleepiness in the middle of the scan. Pt reports being awake"
+PM22006,4,5,questionable,,,,,0,questionable,"116 sleepy, 225 sleepy blink, 302 sleepy blink, 374-5 sleepy, | questionable due to sleepiness throughout scan, though pt reports being awake"
+PM22007,1,1,no,,,,,0,yes,Awake for entire scan.
+PM22007,1,2,no,,,,,0,yes,"pt was awake for the entire scan. asked to ""shift her weight a bit"" at the end of the scan."
+PM22007,1,3,no,,,,,0,yes,Awake for entire scan.
+PM22007,1,4,no,,,,,0,yes,Awake for entire scan.
+PM22007,1,5,no,,,,,0,yes,Awake for entire scan.
+PM22007,2,1,no,,,,,0,yes,pt awake throughout entire scan. no sleepiness observed. no visible movement.
+PM22007,2,2,no,,,,,0,yes,"no sleepiness, no visible movement."
+PM22007,2,3,no,,,,,0,yes,"no sleepiness, no visible movement"
+PM22007,2,4,no,,,,,0,yes,"no sleepiness, no visible movement"
+PM22007,2,5,no,,,,,0,yes,no visible sleepiness/movement
+PM22007,3,1,no,,,,,0,yes,"no sleepiness, no visible movement."
+PM22007,3,2,no,,,,,0,yes,
+PM22007,3,3,no,,,,,0,yes,
+PM22007,3,4,no,,,,,0,yes,
+PM22007,3,5,no,,,,,0,yes,
+PM22007,3,6,no,,,,,0,yes,
+PM22007,3,7,no,,,,,0,yes,
+PM22007,4,1,no,,,,,0,yes,no visible sleepiness
+PM22007,4,2,no,,,,,0,yes,no sleepiness
+PM22007,4,3,no,,,,,0,yes,no sleepiness
+PM22007,4,4,no,,,,,0,yes,
+PM23008,1,1,no,,,,,0,yes,
+PM23008,1,2,no,,,,,0,yes,
+PM23008,1,3,no,,,,,0,yes,
+PM23008,1,4,no,,,,,0,yes,
+PM23008,1,5,no,,,,,0,yes,
+PM23008,2,1,no,,,,,0,yes,"pt was alert throughout BOLD scan, no visible movement, no movement in images per LH."
+PM23008,2,2,no,,,,,0,yes,"pt appeared alert throughout scan, no visible mvmt."
+PM23008,2,3,no,,,,,0,yes,pt appeared alert throughout scan
+PM23008,2,4,no,,,,,0,yes,"pt appeared alert throughout scan, no visible mvmt."
+PM23008,2,5,no,,,,,0,yes,"pt appeared alert throughout scan, no visible mvmt"
+PM23008,2,6,no,,,,,0,yes,"no visible mvmt, pt was alert throughout scan."
+PM23008,3,1,no,,,,,0,yes,
+PM23008,3,2,no,,,,,0,yes,
+PM23008,3,3,no,,,,,0,yes,
+PM23008,3,4,no,,,,,0,yes,
+PM23008,3,5,no,,,,,0,yes,
+PM23008,4,1,no,,,,,0,yes,
+PM23008,4,2,no,,,,,0,yes,
+PM23008,4,3,no,,,,,0,yes,
+PM23008,4,4,no,,,,,0,yes,
+PM23008,4,5,no,,,,,0,yes,
+PM23008,4,6,no,,,,,0,yes,
+PM23009,1,1,no,,,,,0,yes,
+PM23009,1,2,no,,,,,0,yes,
+PM23009,1,3,no,,,,,0,yes,pt stated she feels like she is getting sleepy
+PM23009,1,4,no,,,,,0,yes,
+PM23009,2,1,no,,,,,0,yes,pt stated she felt like she was getting sleepy when asked b/w BOLD 1 and 2 - no visible sleepiness during BOLD 1.
+PM23009,2,2,no,,,,,0,yes,"more frequent blinking than in BOLD 1, did not appear to doze off."
+PM23009,2,3,no,,,,,0,yes,pt yawned b/w scans 2 and 3. large movement around 115. pt blinking frequently.
+PM23009,2,4,no,,,,,0,yes,pt blinking frequently but appears awake.
+PM23009,2,5,no,,,,,0,yes,pt blinking frequently.
+PM23009,3,1,no,,,,,0,yes,no movement visible in imaging per Linda
+PM23009,3,2,no,,,,,0,yes,
+PM23009,3,3,no,,,,,0,yes,
+PM23009,3,4,no,,,,,0,yes,
+PM23009,3,5,no,,,,,0,yes,
+PM23009,3,6,no,,,,,0,yes,
+PM23009,4,1,no,,,,,0,yes,
+PM23009,4,2,no,,,,,0,yes,
+PM23009,4,3,no,,,,,0,yes,
+PM23009,4,4,no,,,,,0,yes,
+PM23009,4,5,no,,,,,0,yes,
+PM23009,4,6,no,,,,,0,yes,
+PM23010,1,1,no,,,,,0,yes,no visible signs of sleepiness. motion visible on FIRMM.
+PM23010,1,2,no,,,,,0,yes,motion visible on FIRMM. pt stated she is feeling a little sleepy.
+PM23010,1,3,questionable,,,,,0,yes,"sleepy around 290-300, 355-370, | sleepiness noted as questionable due to less than 10% of frames noted for potential sleep. pt reports being awake"
+PM23010,1,4,questionable,,,,,0,questionable,"frequent blinking 140-170, sleepy around 180, sleepy around 225-245, 270, sleepy 336-343, 345-361. overall pt looked less alert than previous BOLDs but was awake. | questionable due to greater than 10% of frames noted for potential sleep. pt reports being awake"
+PM23010,2,1,no,,,,,0,yes,big movement based on FIRMM around frames 215 and 320. pt awake during entirety of scan.
+PM23010,2,2,no,,,,,0,yes,pt awake for entirety of scan.
+PM23010,2,3,no,,,,,0,yes,legs moved at frame 126. pt awake during entirety of scan. | leg movement noted at frame 126
+PM23010,2,4,no,,,,,0,yes,"big movement on FIRMM at frames 28, 238. pt awake for entirety of scan. | some short periods of movement noted"
+PM23010,2,5,no,,,,,0,yes,"big movement on FIRMM around frames 70, 114. pt awake during entirety of scan. | short period of movement noted"
+PM23010,2,6,no,,,,,0,yes,"big movement on FIRMM at frames 134, 314, 377 | brief movement noted"
+PM23010,3,1,no,,,,,0,yes,"pt appeared alert throughout scan, no visible movement."
+PM23010,3,2,no,,,,,0,yes,large movement based on FIRMM around 280. MRI tech said images look good.
+PM23010,3,3,no,,,,,0,yes,
+PM23010,3,4,no,,,,,0,yes,large movements visible on FIRMM around 290-295 | some short periods of movement noted
+PM23010,3,5,no,,,,,0,yes,minor movement visible on FIRMM around 135 | short period of movement noted
+PM23010,3,6,no,,,,,0,yes,movement visible on FIRMM around 174 | brief movement noted
+PM23010,4,1,no,,,,,0,yes,
+PM23010,4,2,no,,,,,0,yes,
+PM23010,4,3,no,,,,,0,yes,
+PM23010,4,4,no,,,,,0,yes,
+PM23011,1,1,no,,,,,0,yes,pt awake for entirety of scan
+PM23011,1,2,no,,,,,0,yes,pt awake during entirety of scan
+PM23011,1,3,no,,,,,0,yes,pt awake during entirety of scan
+PM23011,1,4,no,,,,,0,no,pt awake for duration of scan. issue with scanner during BOLD 4 w/ reconstruction - had to stop scan after BOLD 4. BOLD was completed but not usable per Rich.
+PM23011,2,1,no,,,,,0,yes,
+PM23011,2,2,questionable,,,,,0,yes,Eyes closed from 370-395; participant stated he started feeling drowsy during the end of this scan | questionable due to sleepiness observed
+PM23011,2,3,no,,,,,0,yes,Pt. looked more awake during this scan
+PM23011,2,4,no,,,,,0,yes,Pt. was awake and alert during this scan
+PM23011,2,5,no,,,,,0,yes,"Long blink around 220 and again around 245 | some long blinks noted, but pt reports being awake"
+PM23011,2,6,no,,,,,0,yes,
+PM23011,3,1,no,,,,,0,yes,no visible sleepiness or mvmt
+PM23011,3,2,questionable,,,,,0,yes,"404-414 sleepy. after scan, pt said he was feeling OK still. | questionable due to brief sleepiness observed"
+PM23011,3,3,questionable,,,,,0,yes,"pt appeared tired but awake from 280-300. | some notes of potential tiredness. less than 10% of frames, pt reports being awake"
+PM23011,3,4,no,,,,,0,yes,no visible sleepiness/movement
+PM23011,3,5,questionable,,,,,0,questionable,"sleep 298-316, 358-363, 371-2, 395-end of scan. pt said he thought he dozed off a little bit when asked after the scan. | questionable due to sleepiness noted towards the end of the scan. pt reports being awake, but starting to doze at the end of the scan"
+PM23011,3,6,no,,,,,0,yes,
+PM23011,4,1,no,,,,,0,yes,
+PM23011,4,2,no,,,,,0,yes,
+PM23011,4,3,no,,,,,0,yes,
+PM23011,4,4,no,,,,,0,yes,
+PM23011,4,5,no,,,,,0,yes,
+PM23011,4,6,no,,,,,0,yes,
+PM23012,1,1,no,,,,,0,yes,pt. held very still with eyes fixed on cross
+PM23012,1,2,no,,,,,0,yes,
+PM23012,1,3,no,,,,,0,yes,long blink with eyes closed for approximately 2 seconds starting at 08:55:45 | 2 seconds of eye closure noted
+PM23012,1,4,no,,,,,0,yes,
+PM23012,2,1,no,,,,,0,yes,long blink at frame 188
+PM23012,2,2,no,,,,,0,yes,"pt awake with no visible movement for entirety of scan.    pt had itch unable to scratch while in scanner, so pt was taken out of scanner. Once back in scanner, localizer and field map sequences rerun before continuing to next BOLD scan."
+PM23012,2,3,no,,,,,0,yes,pt awake with no visible movement for entirety of scan
+PM23012,2,4,no,,,,,0,yes,pt awake with no visible movement for entirety of scan
+PM23012,2,5,no,,,,,0,yes,pt awake with no visual movement for entirety of scan
+PM23012,3,1,no,,,,,0,yes,pt appeared alert
+PM23012,3,2,no,,,,,0,yes,"184 long blink, 237-249 eyes closed."
+PM23012,3,3,questionable,,,,,0,yes,"long blink 194, 272-283 eyes closed, 309-316, 372 long blink. | questionable sleep due to long blinks/periods of eyes closed noted by examiner - noted in less than 10% of frames. Pt reports being awake."
+PM23012,3,4,questionable,,,,,0,yes,"237 long blink, 276-283 eyes closed. When asked after scan, pt said she felt OK to continue. | questionable sleep due to long blinks/periods of eyes closed noted by examiner - noted in less than 10% of frames. Pt reports being awake."
+PM23012,3,5,questionable,,,,,0,yes,"RIch instructed pt to take a few deep breaths before scan. 161 long blink, 191 long blink, 220 long blink | questionable sleep due to periods of frames with long blinks noted by exampiner (less than 10% of frames). Pt reports being awake"
+PM23012,3,6,questionable,,,,,0,yes,"RIch instructed pt to take a few deep breaths before scan. long blink 313, 373 | questionable sleep due to periods of frames with long blinks noted by exampiner (less than 10% of frames). Pt reports being awake"
+PM23012,3,7,no,,,,,0,yes,163 long blink
+PM23012,4,1,no,,,,,0,yes,pt appeared alert throughout scan
+PM23012,4,2,no,,,,,0,yes,141 long blink
+PM23012,4,3,questionable,,,,,0,yes,"long blink 165, 180-185, 268, 386 | questionable sleep due to long blinks/periods of eyes closed noted by examiner - noted in less than 10% of frames. Pt reports being awake."
+PM23012,4,4,no,,,,,0,yes,"long blink 153, appeared alert throughout scan"
+PM23012,4,5,no,,,,,0,yes,
+PM23013,1,1,no,,,,,0,yes,
+PM23013,1,2,no,,,,,0,yes,
+PM23013,1,3,no,,,,,0,yes,
+PM23013,1,4,no,,,,,0,yes,
+PM23013,2,1,no,,,,,0,yes,
+PM23013,2,2,no,,,,,0,yes,
+PM23013,2,3,no,,,,,0,yes,
+PM23013,2,4,questionable,,,,,0,yes,"eyes closed 272-280, long blink 317, slow blink 346. pt appears less alert than previous scans but still awake. eyes closed/asleep 396-end of scan. | questionable sleep due to frames noted to potentially contain sleep. Less than 10% of frames noted. Pt reported being awake"
+PM23013,2,5,questionable,,,,,0,yes,"197 long blink. sleepy blinks 303, asleep 340-358, 395, 408. less alert than previous scans. After BOLD 5, pt stated that she kept catching herself drifting off/closing her eyes. | less than 10% of frames noted for potential sleepiness. pt reports being awake, but noticing almost drifting off"
+PM23013,2,6,questionable,,,,,0,questionable,"after BOLD 5, pt stated she felt sleepy but OK to do one more. Pt looked alert for first half of scan, less alert for second half. eyes closed 215-30, 241-265, 320-332, 347-355, 382-88, 399-405, | questionable due to sleepiness starting at frame 215. pt reports being awake, but feeling sleepy"
+PM23013,3,1,no,,,,,0,yes,
+PM23013,3,2,questionable,,,,,0,yes,"long blink at frames 94, 168, and 415 | questionable sleep due to noted frames with potential sleepiness (less than 10% of frames). Pt reported being awake"
+PM23013,3,3,questionable,,,,,0,yes,"long blinks in frames 207, 248, 307, 361, and 390 | questionable sleep due to frames notes to contain potenital sleep. Less than 10% of frames noted. Pt reports being awake"
+PM23013,3,4,no,,,,,0,yes,"long blinks in frames 299, 320, and 412 | long blinks noted"
+PM23013,3,5,yes,,,,,0,no,"long blinks at frames 175, 247, eyes closed frame 275 until the end | unusable due to eyes closed for almost half of sequence (starting at frame 275)"
+PM23013,4,1,no,,,,,0,yes,minimal to no visible sleepiness
+PM23013,4,2,no,,,,,0,yes,minimal to no visible sleepiness
+PM23013,4,3,questionable,,,,,0,questionable,"eyes closed 120-146, 167-194, 228-233, 262-271, 299-314, 354-359, 396-end of scan. When asked how she felt after BOLD, pt said she felt like her eyes were ""straining"" or ""straying"" (hard to understand which one she said), and when asked whether she felt sleepy, she said ""I always feel sleepy!"" Pt agreed to attempt 1 more BOLD. | questionable usability due to about 20% of frames noted to contain potential sleep. Pt reports being awake"
+PM23013,4,4,questionable,,,,,0,yes,"eyes closed 301-304, 334-344, 369-end | questionable sleep due to frames noted to potentially contain sleep. Less than 10% of frames noted. Pt reported being awake"
+PM23013,5,1,no,,,,,0,yes,
+PM23013,5,2,no,,,,,0,yes,
+PM23013,5,3,questionable,,,,,0,yes,"long blinks at frames 220, 328, and 363 | questionable sleep due to frames notes to contain potenital sleep. Less than 10% of frames noted. Pt reports being awake"
+PM23013,5,4,no,,,,,0,yes,"long blinks at frames 176, 248, 287, 309, 344, and 377 | long blinks noted"
+PM23013,5,5,no,,,,,0,yes,
+PM23013,5,6,questionable,,,,,0,questionable,"long blinks at frames 182, 263, 345, and 366-415 | questionable due to eyes closed for about 15% of the scan (starting at frame 366)"
+PM23014,1,1,no,,,,,0,yes,
+PM23014,1,2,questionable,,,,,0,questionable,"eyes closed at 8:35:40 and open at 08:37:17 | eyes closed for about 1.5min (a little more than 25% of the scan), however pt reports being awake"
+PM23014,1,3,questionable,,,,,0,questionable,"eyes closed in frames 115-140, 262-292 | about 12% of frames noted for sleepiness, pt reports being awake"
+PM23014,1,4,no,,,,,0,yes,
+PM23014,2,1,,,,,,0,no,"LH forgot to run FIRMM, realized <30"" into BOLD1, stopped BOLD1 so that we could run FIRMM, then resumed."
+PM23014,2,2,questionable,,,,,0,yes,"Eyes closed 155-172, LH provided prompt to please keep eyes open around 180-185. Heavy blinking 360, 395-405. When asked after this scan, pt said she was seeing double when looking at plus sign, LH instructed pt OK to look away from plus sign as long as eyes open. | eyes closed for less than 10% of scan, pt reports being awake"
+PM23014,2,3,questionable,,,,,0,questionable,"heavy blinking 151-155, 199-201, 229-232, 238. eyes closed 239-276, 319-339, 373, 395, 393-407. Asked pt after scan if she wanted to continue, pt stated she wanted to try staying awake for another BOLD. | sleepiness noted in about 20% of scan, pt reports being awake"
+PM23014,2,4,questionable,,,,,0,questionable,"eyes closed143-156, 213-216, 221-230, 297-318, 374, 381-412. When asked after this scan, pt stated she would like to do one more BOLD. | sleepiness noted in about 15% of frames, pt reports being awake"
+PM23014,2,5,questionable,,,,,0,questionable,"heavy blinking 118, 162, 189-201, 248-252, 292-303, 347-361, 401-end. | sleepiness noted in about 15% of frames, pt reports being awake"
+PM23014,3,1,questionable,,,,,0,questionable,"eyes closed 180-88, 233-260. At 260-264 Linda reminded pt to open eyes. pt looked sleepy 379-401, Linda prompted to stay awake. Scan probably not very usable d/t sleepiness. Linda asked pt how she was doing, pt said she wanted to keep going. | sleepiness noted in a little over 10% of frames. pt reported being awake"
+PM23014,3,2,questionable,,,,,0,questionable,"long blinked 209, eyes closed 330-377, appeared awake for rest of scan after 377. | eyes closed for just over 10% of scan, pt reports beinf awake"
+PM23014,3,3,questionable,,,,,0,questionable,"long blink at 75. Looked sleepy but awake around 205-220. Eyes closed 278-290, long blink 321. Eyes closed 327-end. Last half of scan probably not usable d/t sleepiness. | sleepiness noted in about 0% of scan, pt reports being awake"
+PM23014,3,4,questionable,,,,,0,yes,"eyes closed 112-116, 187-209, at 214 Linda prompted pt to open eyes. Eyes closed 329. Eyes closed 378-389. | sleepiness noted in about 10% of frames, pt reports being awake"
+PM23014,4,1,no,2,,2,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating: 2
+PM23014,4,2,no,4,,4,pt,0,yes,eyes closed frames 358-370. awake with eyes open for the rest of scan duration | eye closer foe about 5 % of frames; pt sleepiness rating: 4
+PM23014,4,3,no,4,,4,pt,0,yes,"potential sleepiness (eyes closed) frames 305-325, 395-402. awake with eyes open for rest of duration of scan. | sleepiness noted in about 5% of frames, pt sleepiness rating: 4"
+PM23014,4,4,questionable,4,,4,pt,0,yes,"eyes closed frames 351-363, 405-416 | sleepiness noted in about 5% of frames, pt sleepiness rating: 4"
+PM23014,4,5,no,3,,3,pt,0,yes,"eyes closed frames 405-416. besides that, awake with eyes open for duration of scan. | pt sleepiness rating: 3"
+PM23014,4,6,questionable,3,,3,pt,0,yes,"eyes closed frames 155-165, 216-235, 285-288 | a little less than 10% of frames noted for sleepiness, pt sleepiness rating: 3"
+PM23014,5,1,,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating: 1; observer sleepiness rating: 1
+PM23014,5,2,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating:3; observer sleepiness rating: 2
+PM23014,5,3,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating:3; observer sleepiness rating: 2
+PM23014,5,4,no,4,3,4,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating:4; observer sleepiness rating: 3
+PM23014,5,5,no,5,,5,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating:5; observer sleepiness rating:
+PM23015,1,1,no,,,,,0,yes,pt. held very still and did not doze off
+PM23015,1,2,questionable,,,,,0,questionable,"frame 190 eyes closed through frame 225 then opened; frame 281 eyes closed through end of scan, eyebrows raised with eyes closed at frame 400 | questionable due to sleepiness noted in greater than 30% of frames. pt reports being awake"
+PM23015,1,3,questionable,,,,,0,questionable,"pt. stayed awake during scan, but struggled to keep eyes open | notes indicate trouble with keeping eyes open, but do not indicate how much they were closed. pt reports being awake"
+PM23015,1,4,questionable,,,,,0,questionable,"frame 223 eyes closed through frame 254 then opened; frame 286 eyes closed through frame 394 then opened through end | questionable due to about 30% of frames with eyes closed, but pt reports being awake"
+PM23015,2,1,no,,,,,0,yes,"long blink around frames 136, 220, 290, 333 | some long blinks noted"
+PM23015,2,2,questionable,,,,,0,questionable,"long blink around frames 98, 147, 280, 378. eyes closed for much of this scan. pt states they were awake. | questionable due to note stating eyes were closed for much of scan however pt reports they were awake"
+PM23015,2,3,questionable,,,,,0,yes,"long blinks around frames 145, 201, 236, 292, 362 | some long blinks noted. pt reports being awake"
+PM23015,2,4,questionable,,,,,0,yes,"long blinks around frames 60, 160, 239, 306 | some long blinks noted, pt reports being awake"
+PM23015,2,5,questionable,,,,,0,yes,"long blinks around frames 70, 125, 217, 330 | some long blinks noted, pt reports being awake"
+PM23015,3,1,no,,,,,0,yes,
+PM23015,3,2,no,,,,,0,yes,"long blink around frame 155 | one long blink noted, pt reports being awake"
+PM23015,3,3,questionable,,,,,0,questionable,long blink around frame 195. Eyes closed for majority of duration of scan after that. pt reports being sleepy. | questionable due to sleepiness observed and reported by pt
+PM23015,3,4,yes,,,,,0,no,"long blink around frame 290, and then eyes closed for the rest of the scan. | unusable due to sleep observed and reported by pt starting at frame 290"
+PM23015,4,1,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23015,4,2,questionable,,,,,0,yes,long blink around frame 321 until around frame 338. | questionable sleep due to eyes closed for a little less than 10% of frames. pt reports being awake
+PM23015,4,3,no,,,,,0,yes,"some bigger movements noted on FIRMM, but not seen."
+PM23015,4,4,no,,,,,0,yes,pt awake with eyes open for duration of scan.
+PM23015,4,5,no,,,,,0,yes,pt awake with eyes open for duration of scan.
+PM23015,4,6,questionable,,,,,0,yes,long blink around frame 270 until around frame 306. | questionable sleep due to eyes closed for less than 10% of frames. pt reports being awake
+PM23015,4,7,questionable,,,,,0,questionable,long blink from frame 283 to 306 and from frame 332 until the end | questionable due to sleepiness/eyes closed in a little about 25% of frames. pt reports being awake
+PM23016,1,1,no,,,,,0,yes,held very still and wide awake
+PM23016,1,2,no,,,,,0,yes,held very still and wide awake
+PM23016,1,3,no,,,,,0,yes,held very still and wide awake
+PM23016,1,4,no,,,,,0,yes,held very still and wide awake
+PM23016,1,5,no,,,,,0,yes,held very still and wide awake
+PM23016,2,1,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23016,2,2,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23016,2,3,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23016,2,4,no,,,,,0,yes,long blink around frame 338
+PM23016,2,5,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23016,3,1,no,1,,1,pt,0,yes,"FIRMM was not running for first 2 min of this BOLD, started FIRMM but no FIRMM data for BOLD1. No visible sleepiness on eye tracker, no visible head/body movement | pt sleepiness rating:1"
+PM23016,3,2,no,1,,1,pt,0,yes,Mvmt visible on FIRMM around 95. No visible sleepiness on eye tracker. | pt sleepiness rating:1
+PM23016,3,3,no,1,,1,pt,0,yes,No sleepiness noted on eye tracker. | pt sleepiness rating: 1
+PM23016,3,4,no,1,,1,pt,0,yes,"Large movement visible on FIRMM at 240, 363. No sleepiness visible on eye tracker. | pt sleepiness rating:1"
+PM23016,3,5,no,2,,2,pt,0,yes,Eyes closed briefly 250. Pt said she lost focus a few times but wasn't sure if it was sleepiness or just trouble focusing. | pt sleepiness rating:2
+PM23016,3,6,no,2,,2,pt,0,yes,"Long blink 201, 315-317. Big movement on FIRMM around 400. | pt sleepines rating: 2"
+PM23016,3,7,no,2,,2,pt,0,yes,pt sleepiness rating: 2
+PM23016,4,1,no,1,,1,pt,0,yes,no sleepiness based on eye tracker observations | pt sleepiness rating:1
+PM23016,4,2,no,1,,1,pt,0,yes,no sleepiness based on eye tracker observations | pt sleepiness rating:1
+PM23016,4,3,no,1,,1,pt,0,yes,"Pt overall did appear slightly less alert/more tired but still awake throughout entire BOLD. Pt said she still felt like her sleepiness was a 1 but noted that her eyes were feeling dry, took a short break to blink/rest eyes before next BOLD. | pt sleepiness rating: 1"
+PM23016,4,4,no,1,,1,pt,0,yes,No sleepiness | pt sleepiness rating:1
+PM23016,4,5,no,1,,1,pt,0,yes,no sleepiness | pt sleepiness rating: 1
+PM23016,4,6,no,1,,1,pt,0,yes,"No sleepiness. After this BOLD pt stated she wanted to continue with scan, feeling OK. | pt sleepiness rating: 1"
+PM23016,4,7,no,1,,1,pt,0,yes,no visible sleepiness. pt stated she wanted to do 1 more BOLD then end scan. | pt sleepiness rating: 1
+PM23016,4,8,no,1,,1,pt,0,yes,no visible sleepiness | pt sleepiness rating: 1
+PM23017,1,1,no,,,,,0,yes,"100%, 5 min;  81%, 4 min"
+PM23017,1,2,no,,,,,0,yes,"99%, 5 min; 76%, 4 min"
+PM23017,1,3,no,,,,,0,yes,"99%, 5 min; 74%, 4 min"
+PM23017,1,4,no,,,,,0,yes,"98%, 5 min; 74%, 4 min"
+PM23017,1,5,no,,,,,0,yes,"100%, 5 min; 75%, 4 min"
+PM23017,1,6,no,,,,,0,yes,"99%, 5 min; 70%, 3 min"
+PM23017,2,1,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23017,2,2,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23017,2,3,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23017,2,4,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23017,2,5,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23017,2,6,no,,,,,0,yes,pt awake with eyes open for duration of scan
+PM23017,3,1,no,1,,1,pt,0,yes,No visible sleepiness. | pt sleepiness rating: 1
+PM23017,3,2,no,1,,1,pt,0,yes,No visible sleepiness | pt sleepiness rating: 1
+PM23017,3,3,no,2,,2,pt,0,yes,No visible sleepiness | pt sleepiness rating: 2
+PM23017,3,4,no,2,,2,pt,0,yes,"No visible sleepiness but pt overall appeared more tired than previous BOLDs. Asked pt how she was feeling, said she was OK to continue with the scan. | pt sleepiness rating: 2"
+PM23017,3,5,no,2,,2,pt,0,yes,No visible sleepiness but did appear tired. | pt sleepiness rating: 2
+PM23017,3,6,no,2,,2,pt,0,yes,No visible sleepiness | pt sleepiness rating: 2
+PM23017,3,7,no,2,,2,pt,0,yes,pt sleepiness rating: 2
+PM23017,4,1,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating: 1
+PM23017,4,2,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating: 1
+PM23017,4,3,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating:1
+PM23017,4,4,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating: 1
+PM23017,4,5,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating: 1
+PM23017,4,6,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan | pt sleepiness rating: 1
+PM24018,1,1,no,,,,,0,yes,pt appeared alert. filtered FIRMM 100% 5:32.
+PM24018,1,2,no,,,,,0,yes,pt appeared alert. filtered FIRMM 100% 5:32. FIRMM unfiltered 93% 5:07.
+PM24018,1,3,no,,,,,0,yes,"filtered FIRMM 100% 5:32. FIRMM unfiltered 90% 4:57,"
+PM24018,1,4,no,,,,,0,yes,filtered FIRMM 100% 5:32. FIRMM unfiltered 89% 4:56.
+PM24018,1,5,no,,,,,0,yes,alert throughout scan. filtered FIRMM 100% 5:32. FIRMM unfiltered 84% 4:40.
+PM24018,2,1,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan. plus sign not visible on screen to participant.
+PM24018,2,2,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,2,3,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,2,4,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,2,5,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,2,6,no,1,,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,3,1,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,3,2,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,3,3,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,3,4,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,3,5,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,3,6,no,1,2,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,3,7,no,1,2,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,4,1,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,4,2,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,4,3,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,4,4,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,4,5,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,4,6,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24018,4,7,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24019,1,1,questionable,,,,,0,questionable,"Eyes closed frames 08-16, 183-213, 388-399 | questionable due to about 12% of frames noted for potential sleepiness"
+PM24019,1,2,questionable,,,,,0,yes,"long blink frames 237-247, 281-288, | less than 10% of frames noted for potential sleep"
+PM24019,1,3,no,,,,,0,yes,
+PM24019,1,4,no,,,,,0,yes,
+PM24019,2,1,yes,,,,,0,no,"Long blink 35, 51. Eyes closed 63-82. looks tired 100-140. 140-148, 160-175, 205-210. Eyes closed 230-240, 245-263, 272-326. Opened eyes at 326, but eyes closed again around 335-361. Eyes closed again 365-end. Probably not usable. When asked pt how she was feeling after scan, rated sleepiness ""5 or 6,"" said she felt she could stay awake and wanted to try another scan. | unusable due to sleepiness reported by pt"
+PM24019,2,2,yes,,,,,0,no,Stopped scan d/t sleepiness in BOLD (pt immediately falling asleep after starting scan).
+PM24019,3,1,yes,5,7,5,pt,0,no,"Pt looked like she was fighting sleep from the very beginning of this BOLD. Would briefly close eyes for a few seconds, appearing to almost fall asleep at beginning. Pt fell asleep around 219-224, 280-302, 355-370, 383-405. NOT LIKELY USABLE. Pt wanted to try another one, said she was awake for this scan. | unusable due to sleepiness reported by pt and observed"
+PM24019,3,2,yes,4,6,4,pt,0,no,"Slightly less sleepy than BOLD 1 but still fighting sleep throughout, not usable most likely. | unusable due to sleepiness noted by observed"
+PM24019,3,3,questionable,4,6,4,pt,0,questionable,questionable due to sleep noted by observer
+PM24019,3,4,yes,7,5,7,pt,0,no,unusable due to sleep observed
+PM24019,4,1,questionable,5,5,5,pt,0,questionable,intermittent heavy blinks starting around frame 225. | questionable due to sleepiness noted
+PM24019,4,2,questionable,4,5,4,pt,0,questionable,intermittent long blinks beginning around frame 85 | questionable due to sleepiness noted
+PM24019,4,3,yes,5,6,5,pt,0,no,longer blinks with eyes closed for multiple frames at a time beginning around frame 90. | unusable due to sleepiness noted
+PM24019,4,4,yes,6,6,6,pt,0,no,long heavy blinks with eyes closed for multiple frames at a time throughout scan. | unusable due to sleep observed
+PM24020,1,1,no,,,,,0,yes,"No significant mvmt visible during BOLD, pt appeared alert. FIRMM 100% 5:32 filtered, 57% 3:10 unfiltered."
+PM24020,1,2,no,,,,,0,yes,"no visible mvmt/sleepiness. FIRMM unfiltered 48% 2:39, filtered 100% 5:32."
+PM24020,1,3,no,,,,,0,yes,"FIRMM filtered 100% 5:32, unfiltered 52% 2:53."
+PM24020,1,4,no,,,,,0,yes,"no visible mvmt/sleepiness. FIRMM filtered 5:32 100%, unfiltered 52% 2:52."
+PM24020,1,5,no,,,,,0,yes,"FIRMM filtered 5:32 100%, unfiltered 53% 2:56."
+PM24020,2,1,no,3,5,3,pt,0,yes,"Pt was squinting to look at plus sign (she has poor vision, usually wears glasses). Pt did not appear sleepy based on eye tracker, but pt said she was having a hard time focusing. Rich told pt she does not need to squint, just rest her eyes in the general area of the plus sign."
+PM24020,2,2,no,2,3,2,pt,0,no,Pt stated she felt like her tremor was worse for this scan (not really noticeable for first scan) | foot tremor noted
+PM24020,2,3,no,2,4,2,pt,0,no,Pt had foot/leg tremor visible during this scan (throughout entire scan). | foot tremor observed
+PM24020,2,4,no,2,4,2,pt,0,yes,No visible leg/foot tremor during this scan.
+PM24020,2,5,no,2,3,2,pt,0,yes,No visible leg/foot tremor during this scan.
+PM24020,2,6,no,2,4,2,pt,0,yes,No visible leg/foot tremor during this scan.
+PM24020,2,7,no,4,4,4,pt,0,yes,
+PM24020,3,1,no,1,1,1,pt,0,yes,
+PM24020,3,2,no,1,1,1,pt,0,yes,
+PM24020,3,3,no,1,1,1,pt,0,yes,
+PM24020,3,4,no,2,2,2,pt,0,yes,
+PM24020,3,5,no,2,2,2,pt,0,yes,
+PM24020,3,6,no,3,3,3,pt,0,yes,
+PM24020,3,7,no,4,4,4,pt,0,yes,awake but looks tired.
+PM24020,4,1,no,1,2,1,pt,0,no,"Visible L foot tremor throughout most of scan, no tremor for second half of scan. | unusable due to body movement observed"
+PM24020,4,2,no,1,2,1,pt,0,no,Very very slight foot tremor throughout this BOLD. | unusable due to continued tremor observed
+PM24020,4,3,no,2,2,2,pt,0,yes,No visible foot tremor during this scan.
+PM24020,4,4,no,2,3,2,pt,0,yes,No visible foot tremor during this scan.
+PM24020,4,5,no,3,4,3,pt,0,yes,
+PM24020,4,6,no,3,4,3,pt,0,yes,no visible movement/tremor
+PM24020,4,7,no,3,3,3,pt,0,yes,
+PM24021,1,1,no,,,,,0,yes,
+PM24021,1,2,questionable,,,,,0,yes,"eyes closed long blink 136-141, 224-230, 234, 261-27, 292-296, 326-330, 376, 388-393. pt said he felt sleepy when asked after the scan how he felt. | questionable sleep due to less than 10% of frames noted for potential sleepiness"
+PM24021,1,3,questionable,,,,,0,yes,"heavy blink 158-160, 206-213, 255-6. Looked sleepy (eyes closed/frequent slow blinking) 279, 298-301, 318-26. | questionable sleep due to less than 10% of frames noted for potential sleepiness"
+PM24021,1,4,questionable,,,,,0,questionable,"heavy blink 75. eyes closed 93-102, 183, 120-129, 183-201, 208-212, 254-57, 289-91, 306, 315-322, 339, 360-67, 393, 406-end. | questionable due to about 20% of frames noted for potential sleepiness"
+PM24021,2,1,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24021,2,2,no,5,3,5,pt,0,yes,"heavy blinks throughout scan, no lasting periods with eyes closed"
+PM24021,2,3,questionable,5,4,5,pt,0,yes,"eyes closed frames 166-180, 260-268, 308-315, 338-365 | questionable sleep due to about 10% of frames noted for potential sleepiness"
+PM24021,2,4,questionable,5,4,5,pt,0,questionable,"eyes closed frames 134-141, 185-201, 254-275, 313-338, 405-416 | questionable due to about 20% of frames noted for potential sleepiness"
+PM24021,3,1,no,2,4,2,pt,0,yes,Pt appeared awake but tired (eyes not as open as at beginning of scans/Field Map). Pt appeared less alert throughout the scan but still awake (probably closer to a 5 on SSS for last last 50 frames).
+PM24021,3,2,questionable,3,5,3,pt,0,yes,"Pt fell asleep briefly around 300 and again around 333. At end of scan, pt asked how many more, asked if he felt like he could stay awake for 2 more, pt agreed. | questionable sleep due to observer sleepiness rating"
+PM24021,3,3,questionable,4,5,4,pt,0,questionable,"146-160, 210-223, 281-5, 318-325 pt fighting sleep/almost asleep. Long blink 200 | questionable sleep due to sleepiness noted by observer (less than 10% of frames noted)"
+PM24021,3,4,questionable,5,5,5,pt,0,yes,questionable sleep due to sleepiness ratings
+PM24021,3,5,,4,5,4,pt,0,yes,
+PM24021,4,1,no,2,3,2,pt,0,yes,
+PM24021,4,2,no,2,3,2,pt,0,yes,"eyes closed frames 108-110, 156-164. foot twitching observed a about 4 times throughout scan - each time quick, occurring within about about 1-2 frames."
+PM24021,4,3,yes,3,6,6,obs,1,no,eyes closed frames 250-350 | unusable due to sleepiness notede
+PM24021,4,4,yes,4,6,4,pt,0,no,pt eyes closed for majority of frames (about 60% of the time) | unusable due to sleepiness noted
+PM24021,5,1,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan. FIRMM not connected during this scan.
+PM24021,5,2,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24021,5,3,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan.
+PM24021,5,4,no,3,4,3,pt,0,yes,"long blinks beginning around frame 250, eyes closed in about 40-50 frames total."
+PM24021,5,5,no,5,4,5,pt,0,yes,some long blinks. eyes closed for about 20 - 30 frames total.
+PM24021,5,6,no,5,3,5,pt,0,yes,a few long blinks. eyes closed for about 20 - 30 frames total.
+PM24022,1,1,no,1,,1,pt,0,yes,pt appeared alert on eye tracker
+PM24022,1,2,no,2,,2,pt,0,yes,pt appeared alert on eye tracker
+PM24022,1,3,no,3,,3,pt,0,yes,pt appeared alert on eye tracker
+PM24022,1,4,no,3,,3,pt,0,yes,pt appeared alert on eye tracker
+PM24022,1,5,no,4,,4,pt,0,yes,pt appeared alert on eye tracker
+PM24022,2,1,no,2,1,2,pt,0,yes,pt awake with eyes open for duration of scan. FIRMM not connected during this scan
+PM24022,2,2,no,2,1,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,2,3,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,2,4,no,2,1,2,pt,0,yes,pt awake with eyes open for duration of scan.
+PM24022,2,5,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,2,6,no,3,3,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,2,7,no,3,3,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,3,1,no,1,1,1,pt,0,yes,"pt awake with eyes open for duration of scan. pt reports sneezing once during scan, motion caught by FIRMM."
+PM24022,3,2,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan.
+PM24022,3,3,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,3,4,no,2,1,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,3,5,no,2,1,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,3,6,no,2,1,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,4,1,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,4,2,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,4,3,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,4,4,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,4,5,no,3,1,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,4,6,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24022,4,7,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24023,1,1,no,1,,1,pt,0,yes,
+PM24023,1,2,no,2,,2,pt,0,yes,"Long blink 355. Pt said she was counting during this scan to keep track of time, reminded pt to please try not to do that."
+PM24023,1,3,no,4,,4,pt,0,yes,"Frequent blinking 294, 350, large movement visible on FIRMM 298. Asked pt if she wanted to continue, pt wanted to try another BOLD."
+PM24023,1,4,yes,6,,6,pt,0,no,"Sleepy blink 156, 185-202 sleepy blinks, 219, eyes closed 225-229, 270-276, 280, 285-288, 321-345, 364-391, 409-end. looked very tired throughout scan. Large movement around 300. | unusable due to sleep reported by pt"
+PM24023,2,1,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24023,2,2,no,1,2,1,pt,0,yes,"pt reported being a little bit uncomfortable after this scan, but willing to try another to see how she feels"
+PM24023,2,3,no,1,2,1,pt,0,yes,pt reports feeling a little bit better and wants to try another.
+PM24023,2,4,no,1,2,1,pt,0,yes,
+PM24023,3,1,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24023,3,2,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24023,3,3,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24023,3,4,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24023,3,5,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24023,3,6,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24023,4,1,no,2,4,2,pt,0,yes,"Head was at a weird angle d/t pillows, hard to tell if sleepy vs just looking at the plus sign."
+PM24023,4,2,questionable,5,5,5,pt,0,questionable,Pt looked like she was falling asleep at the end of the scan. Pt took some deep breaths to try to wake up after this BOLD. Pt was stretching her feet/moving around a bit when she was trying to wake herself up after the BOLD. | questionable usability due to sleepiness ratings
+PM24023,4,3,no,,,,,0,no,"Stopped this BOLD because pt was moving around a lot (wiggling feet, moving head) after like 30 seconds. Checked in with pt, she said she was moving to try to stay awake. Gently reminded her we need her to also hold still, took a break before next BOLD so she could wiggle her feet/try to wake up before resuming. | run stopped early - unusable"
+PM24023,4,4,yes,7,7,7,pt,0,no,Pt was very sleepy/fell asleep at the end. | unusable due to sleepiness ratings
+PM24023,5,1,no,1,1,1,pt,0,yes,no sleepiness or movement
+PM24023,5,2,no,1,1,1,pt,0,yes,
+PM24023,5,3,no,1,1,1,pt,0,yes,
+PM24023,5,4,no,2,3,2,pt,0,yes,pt appeared more tired during this scan but still awake. Looked sleepy during last 10 seconds.
+PM24023,5,5,questionable,4,5,4,pt,0,yes,"Pt definitely appeared more tired during this BOLD, fighting sleep intermittently by the end of the BOLD. Eyes closed 320-340. Pt appeared asleep around 350-360. Decided not to do another BOLD d/t sleepiness."
+PM24024,1,1,no,3,2,3,pt,0,yes,
+PM24024,1,2,no,4,3,4,pt,0,yes,
+PM24024,1,3,questionable,5,3,5,pt,0,yes,questionable due to sleepiness reported by pt
+PM24024,1,4,questionable,5,4,5,pt,0,yes,"long unfocused blinks frame 234-55, 280-315, 340-356, 390-401 | questionable sleepiness due to sleepiness reported by pt"
+PM24024,1,5,questionable,6,5,6,pt,0,no,questionable due to reported and observed sleepiness
+PM24024,2,1,questionable,3,5,3,pt,0,yes,"Pt appeared b/w 4-5 on sleepiness, but stated he only rated himself a 3 and that his eyes felt dry, so may not have actually been as sleepy as he looked. Declined to rest his eyes/take deep breaths before BOLD2. | questionable sleepiness due to observed potential drowsiness"
+PM24024,2,2,questionable,3,5,3,pt,0,yes,"Pt appeared b/w 4-5 on sleepiness, but stated he only rated himself a 3 and that his eyes felt dry, so may not have actually been as sleepy as he looked. Declined to rest his eyes/take deep breaths before BOLD2. | questionable sleep due to observer notes"
+PM24024,2,3,questionable,5,4,5,pt,0,yes,"b/w 4 and 5 observer rating, hard to tell if sleepy vs dry eyes. pt rated himself b/w a 4 and a 5 for this scan. pt took some deep breaths and closed his eyes to rest them before BOLD3. | questionable due to sleepiness reported by pt"
+PM24024,2,4,questionable,5,5,5,pt,0,yes,"b/w 5 and 6, hard to tell if fighting sleep or just dry eyes/frequent blinking. pt rated himself a 5, asked how many more BOLDs, agreed to attempt 1 more, declined to take a brief break to take deep breaths/close eyes. | questionable sleepiness due to sleepiness reported and observed"
+PM24024,2,5,questionable,5,5,5,pt,0,yes,"appeared tired but awake for first half (4), appeared sleepy/fighting sleep intermittently for second half (6), rated pt a 5. pt rated himself a 5. asked pt if OK redoing MPRAGE after this BOLD, pt agreed. | questionable sleepiness due to sleepiness reported and observed"
+PM24024,3,1,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan.
+PM24024,3,2,no,3,3,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24024,3,3,no,4,3,4,pt,0,yes,pt awake with eyes open for duration of scan
+PM24024,3,4,questionable,5,4,5,pt,0,yes,"pt awake with eyes open for duration of scan. reports being a little more sleepy, but willing to try for one more. | questionable sleepiness due to sleepiness reported by pt"
+PM24024,3,5,questionable,5,4,5,pt,0,yes,questionable sleepiness due to sleepiness reported
+PM24024,4,1,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24024,4,2,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24024,4,3,no,3,3,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24024,4,4,no,3,3,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24024,4,5,no,4,3,4,pt,0,yes,pt awake with eyes open for duration of scan. does appear a little drowsy
+PM24024,4,6,questionable,5,4,5,pt,0,yes,pt awake with eyes open for duration of scan. pt appears more drowsy. | questionable sleepiness due to sleepiness reported
+PM24025,1,1,no,1,2,1,pt,0,yes,"FIRMM didn't automatically start, missing FIRMM scores for BOLD1. no visible sleepiness/movement."
+PM24025,1,2,no,1,3,1,pt,0,yes,
+PM24025,1,3,no,1,3,1,pt,0,yes,
+PM24025,1,4,no,1,3,1,pt,0,yes,
+PM24025,2,1,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24025,2,2,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24025,2,3,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24025,2,4,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24025,2,5,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24025,3,1,no,1,1,1,pt,0,yes,pt declined break to rest eyes after bold1
+PM24025,3,2,no,1,1,1,pt,0,yes,
+PM24025,3,3,no,1,1,1,pt,0,yes,
+PM24025,3,4,no,1,1,1,pt,0,yes,"pt asked how many more BOLDs left, told her we can stop whenever, she said 1-2 more would be OK."
+PM24025,3,5,no,1,1,1,pt,0,yes,"offered to stop scan after this bold, pt wanted to do 1 more bold then stop."
+PM24025,3,6,no,1,1,1,pt,0,yes,
+PM24025,4,1,no,1,1,1,pt,0,yes,
+PM24025,4,2,no,1,2,1,pt,0,yes,
+PM24025,4,3,no,1,1,1,pt,0,yes,
+PM24025,4,4,no,2,1,2,pt,0,yes,
+PM24025,4,5,no,3,1,3,pt,0,yes,
+PM24025,4,6,no,1,4,4,obs,1,yes,
+PM24026,1,1,questionable,3,5,3,pt,0,questionable,Started to look a little sleeping around 315. Still awake but tired. Fighting sleep around 370. Couldn't see pt's tremor but could hear his hand tremor through the microphone when asked him how he was feeling after scan - assume pt still has arm tremor. | questionable due to sleep noted and potential resting tremor
+PM24026,1,2,questionable,3,6,6,obs,1,no,"assume that pt still has hand/arm tremor (couldn't see movement). Very long blink 251, appears tired throughout scan. very sleepy around 270-290, asleep 299 briefly, continuing to fight sleep, appeared to wake up around 348 a bit. 362-end fighting sleep. Pt took deep breaths to try to wake up a bit before doing BOLD 3. | questionable due to sleepiness noted and potential resting tremor throughout"
+PM24026,1,3,questionable,3,6,6,obs,1,no,"Assume rest tremor arms/hands. Pt appeared more alert in beginning but very sleepy starting around 235. Very tired looking, fighting sleep 300-350, appeared tired but awake 350-end. | questionable due to sleeliness noted and potential tremor throughout"
+PM24026,1,4,questionable,3,5,3,pt,0,questionable,"Assume rest tremor hands/arms (can hear through microphone when we talk to pt). Pt appears alert until around 276. Very tired from 298-300, asleep 350-390. Definitely more wake than in other BOLDs. Pt wanted to do one more BOLD. | questionable due to sleepiness noted and potential tremor throughout"
+PM24026,1,5,questionable,3,5,3,pt,0,questionable,"Assume arm/hand rest tremor. Very sleepy around 140-160. Very tired 180-196,  Very tired/sleepy from 250-300, asleep 300-325, 335-379. Alert 380-end. | questionable due to sleepiness noted and potential tremor throughout"
+PM24026,2,1,no,2,4,2,pt,0,yes,use field map 1. very long blink around 325
+PM24026,2,2,questionable,3,4,3,pt,0,yes,"use field map 1. looked very sleepy around 150-160 and 210-220 and 320-330, probably closer to 5 on sleepiness scale from 180-end of scan. pt stated he would rate his sleepiness ""between a 2 and a 3"" | questionable sleep due to frames noted for potential sleepiness"
+PM24026,2,3,no,3,3,3,pt,0,yes,"use field map 1. pt appeared to be b/w 2-3 on sleepiness scale until around 200, probably b/w 3-4 on sleepiness scale from 200-end of scan. pt rated himself as 2-3. Computer froze after finishing BOLD3 with error saying ""Exam paused (not responding)."" Linda had to restart scanner, took from 09:38-09:56 to restart scanner. Pt got out and used b/r in meantime. Reran field map d/t pt getting out of scanner/technical issues."
+PM24026,2,4,no,2,2,2,pt,0,yes,use field map 2 (this was after technical issues/pt got out of scanner). FIRMM wasn't running for this BOLD.
+PM24026,2,5,no,2,2,2,pt,0,yes,"use field map 2. FIRMM wasn't running for this BOLD, missing."
+PM24026,2,6,no,2,2,2,pt,0,yes,Use Field map 2. FIRMM wasn't running for this BOLD.
+PM24026,2,7,no,3,3,3,pt,0,yes,"use field map 2. Linda started FIRMM during BOLD 6 but still not working for BOLD 7, missing FIRMM data for this BOLD too."
+PM24026,2,8,no,3,4,3,pt,0,yes,use field map 2. pt looked very sleepy from 270-286.
+PM24026,2,9,questionable,3,5,3,pt,0,yes,use field map 2. | questionable sleep due to observer sleepiness rating
+PM24026,3,1,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24026,3,2,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan.
+PM24026,3,3,no,3,2,3,pt,0,yes,pt awake with eyes open for duration of scan
+PM24026,3,4,no,3,3,3,pt,0,yes,pt awake with eyes open for duration of scan. a few longer blinks.
+PM24026,3,5,no,3,3,3,pt,0,yes,pt awake with eyes open for duration of scan. a few longer blinks.
+PM24026,3,6,no,2,3,2,pt,0,yes,pt awake with eyes open for duration of scan. a few longer blinks.
+PM24026,3,7,no,3,3,3,pt,0,yes,pt awake with eyes open for duration of scan. a few longer blinks.
+PM24026,3,8,no,3,3,3,pt,0,yes,"pt awake with eyes open for duration of scan. a few longer blinks. pt requested to take a break after this sequence to sit up, stretch, and move around a little before continuing."
+PM24026,3,9,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan. a few long blinks. second field map acquired prior to running this BOLD sequence
+PM24027,1,1,no,1,1,1,pt,0,yes,
+PM24027,1,2,no,1,2,1,pt,0,yes,
+PM24027,1,3,no,1,2,1,pt,0,yes,
+PM24027,1,4,no,1,2,1,pt,0,yes,
+PM24027,1,5,no,1,2,1,pt,0,yes,
+PM24027,2,1,no,1,2,1,pt,0,yes,
+PM24027,2,2,no,1,2,1,pt,0,yes,
+PM24027,2,3,no,1,2,1,pt,0,yes,
+PM24027,2,4,no,1,3,1,pt,0,yes,
+PM24027,2,5,no,2,1,2,pt,0,yes,Observer - thought pt looked more awake but pt rated himself as slightly more sleepy (2 instead of 1). Pt wanted to continue with 1-2 add'l BOLDs.
+PM24027,2,6,no,2,3,2,pt,0,yes,
+PM24027,2,7,no,2,3,2,pt,0,yes,
+PM24027,3,1,no,1,3,1,pt,0,yes,
+PM24027,3,2,no,1,3,1,pt,0,yes,
+PM24027,3,3,no,2,3,2,pt,0,yes,
+PM24027,3,4,no,2,4,2,pt,0,yes,
+PM24027,3,5,no,2,4,2,pt,0,yes,
+PM24027,3,6,no,2,4,2,pt,0,yes,
+PM24027,3,7,questionable,1,5,5,obs,1,yes,"a few points where pt is blinking frequently, almost like he is fighting sleep, but appeared awake throughout entire scan just tired. pt rated himself a 1 on SSS."
+PM24027,4,1,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24027,4,2,no,1,1,1,pt,0,yes,pt awake with eyes open for duration of scan
+PM24027,4,3,no,2,1,2,pt,0,yes,pt awake with eyes open for duration of scan.
+PM24027,4,4,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24027,4,5,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan.
+PM24027,4,6,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan.
+PM24027,4,7,no,2,2,2,pt,0,yes,pt awake with eyes open for duration of scan
+PM24028,1,1,no,3,2,3,pt,0,yes,"pt said she was feeling thirsty, said she was OK doing another scan without pausing to get a drink."
+PM24028,1,2,no,4,3,4,pt,0,yes,"Linda helped pt sit up to get drink of water after BOLD2 from 9:04-9:08. Pt stated that her eyes felt watery and uncomfortable during this BOLD. Reran localizer from 9:09-9:10, ran a second Fieldmap from 9:10-9:11."
+PM24028,1,3,questionable,4,4,4,pt,0,yes,"use second field map for this bold. observer rating b/w 3-4 sleepiness scale. pt said she was having hard time keeping her eyes open. encouraged pt to take some deep breaths to try to wake up a bit, pt decided to continue with next BOLD. | questionable sleep due to participant and observer ratings"
+PM24028,1,4,questionable,5,4,5,pt,0,yes,use second fieldmap for this BOLD | questionable sleep due to participant rating
+PM24028,2,1,questionable,5,1,1,obs,1,yes,"Pt appeared wide awake on eye tracker, but she rated herself a ""5 or 6"" and asked how many more BOLDs left, OK to continue for 4 BOLDs. pt asked to move legs b/w scans. | questionable sleep due to participant rating"
+PM24028,2,2,no,3,2,3,pt,0,yes,pt said she felt more awake for this one. pt asked to move legs b/w scans.
+PM24028,2,3,no,2,2,2,pt,0,yes,pt said she wanted to do 1 more BOLD then stop.
+PM24028,2,4,no,2,2,2,pt,0,yes,
+PM24028,3,1,questionable,5,1,1,obs,1,yes,pt reported sleepiness as a 5.5. observed to be awake with eyes open for duration of scan. | questionable sleep due to participant rating
+PM24028,3,2,questionable,4,2,4,pt,0,yes,"pt reported sleepiness as ""4 to 5"". observed to be awake with eyes open for duration of scan, some slower blinks. | questionable sleep due to patient rating"
+PM24028,3,3,questionable,5,3,5,pt,0,yes,"pt eyes open for duration of scan, a few longer blinks throughout | questionable sleep due to participant ratings"
+PM24028,3,4,questionable,6,3,3,obs,1,questionable,"pt reported eyes feeling watery. observed to be awake with eye open for duration of scan, some longer blinks throughout. | questionable due to participant rating"
+PM24028,3,5,questionable,6,4,6,pt,0,no,"pt eyes open for duration of scan, a few longer blinks throughout | questionable usability due patient sleepiness rating"
+PM24028,4,1,questionable,5,4,5,pt,0,questionable,questionable due to participant sleep
+PM24028,4,2,questionable,6,5,6,pt,0,no,pt sat up to take drink of water. reran field map after BOLD 2. | questionable due to patient sleep rating
+PM24028,4,3,questionable,5,5,5,pt,0,questionable,use field map 2. | questionable due participant sleepiness
+PM24028,4,4,questionable,5,5,5,pt,0,questionable,questionable due to participant sleepiness
+PM24029,1,1,no,3,1,3,pt,0,yes,
+PM24029,1,2,no,4,1,1,obs,1,yes,
+PM24029,1,3,no,4,2,4,pt,0,yes,"pt said she was seeing double from staring at plus sign, let pt know it was OK to look away/not stare intensely at the plus sign as long as she is staying awake/eyes open"
+PM24029,1,4,no,3,2,3,pt,0,yes,"pt stated she felt more alert, agreed to 1 more bold"
+PM24029,1,5,no,2,1,2,pt,0,yes,"pt stated she felt more alert/better from not staring at the plus sign so intensely, not seeing double anymore"
+PM24029,2,1,no,3,1,3,pt,0,yes,
+PM24029,2,2,no,3,1,3,pt,0,yes,
+PM24029,2,3,no,3,2,3,pt,0,yes,
+PM24029,2,4,no,4,2,4,pt,0,yes,
+PM24029,2,5,no,4,2,4,pt,0,yes,
+PM24029,3,1,no,1,1,1,pt,0,yes,
+PM24029,3,2,no,1,1,1,pt,0,yes,
+PM24029,3,3,no,1,1,1,pt,0,yes,
+PM24029,3,4,no,1,1,1,pt,0,yes,
+PM24029,3,5,no,2,1,2,pt,0,yes,
+PM24029,3,6,no,2,1,2,pt,0,yes,
+PM24029,3,7,no,2,2,2,pt,0,yes,
+PM24029,3,8,no,2,2,2,pt,0,yes,
+PM24029,4,1,no,1,1,1,pt,0,yes,
+PM24029,4,2,no,1,1,1,pt,0,yes,
+PM24029,4,3,no,2,1,2,pt,0,yes,
+PM24029,4,4,no,2,2,2,pt,0,yes,
+PM24029,4,5,no,2,2,2,pt,0,yes,
+PM24030,1,1,no,4,1,1,obs,1,yes,
+PM24030,1,2,no,4,1,1,obs,1,yes,"pt's eyes are wide open, making her appear awake, but possible that she is trying to fight her sleepiness by opening eyes extra wide given her high self-rated sleepiness."
+PM24030,1,3,questionable,5,1,1,obs,1,yes,questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,1,4,no,4,2,4,pt,0,yes,
+PM24030,1,5,questionable,5,3,5,pt,0,yes,questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,1,6,questionable,5,4,5,pt,0,questionable,questionable usability due to sleepiness reported and observed
+PM24030,2,1,questionable,5,1,1,obs,1,yes,pt awake with eyes open for duration of scan | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,2,2,questionable,5,1,1,obs,1,yes,pt awake with eyes open for duration of scan | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,2,3,questionable,6,2,2,obs,1,questionable,"pt awake with eyes open for duration of scan, a few heavier blinks | questionable usability due to participant sleepiness rating"
+PM24030,2,4,questionable,5,2,2,obs,1,yes,"pt awake with eyes open for duration of scan, a few heavier blinks | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan"
+PM24030,2,5,questionable,5,2,2,obs,1,yes,"pt awake with eyes open for duration of scan, a few heavier blinks | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan"
+PM24030,2,6,questionable,5,2,2,obs,1,yes,"pt awake with eyes open for duration of scan, a few heavier blinks | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan"
+PM24030,3,1,no,3,1,3,pt,0,yes,No visible head or body movement and pt appeared awake during the whole scan
+PM24030,3,2,no,4,1,1,obs,1,yes,Pt appeared awake throughout the scan with no movement
+PM24030,3,3,no,4,1,1,obs,1,yes,Pt appeared awake with no movement throughout scan
+PM24030,3,4,questionable,5,3,5,pt,0,yes,Pt appeared awake but slightly less so with more frequent blinking throughout scan | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,3,5,questionable,5,3,5,pt,0,yes,Pt was blinking more frequently but still appeared awake and aware throughout scan. Was offered the chance to take deep breaths before BOLD6 but declined saying she felt okay to keep going without | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,3,6,questionable,5,3,5,pt,0,yes,Pt appeared awake through out scan. Asked to move knee around due to discomfort before starting BOLD7 | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,3,7,questionable,5,2,2,obs,1,yes,Pt appeared awake throughout scan | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,3,8,questionable,6,3,3,obs,1,yes,Pt appeared awake throughout scan but seemed a little more restless with frequently looking around | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan
+PM24030,4,1,no,4,2,4,pt,0,yes,Pt appeared awake throughout scan with no noticeable movements
+PM24030,4,2,no,4,2,4,pt,0,yes,Pt appeared awake with no movement throughout scan
+PM24030,4,3,no,4,2,4,pt,0,yes,Pt appeared awake through out scan with no body movement
+PM24030,4,4,questionable,5,2,2,obs,1,yes,"Pt moved knees before beginning BOLD5, Pt appeared awake and aware throughout scan with no movement | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan"
+PM24030,4,5,questionable,5,3,5,pt,0,yes,"Pt appeared awake throughout scans but slightly less aware then on previous scans, Had lots of eye movement during scan, Moved feet around before BOLD6 | questionable sleep due to participant sleepiness rating despite observed eyes open for duration of scan"
+PM24030,4,6,no,4,4,4,pt,0,yes,Pt appeared awake throughout scan with no body movement. Blinking seemed to relax but seemed aware and alert still. Adjusted blanket before BOLD7
+PM24030,4,7,questionable,5,4,5,pt,0,yes,Pt appeared awake through out scan with no body movement. | questionable usability due to sleepiness reported and observed
+PM24031,1,1,questionable,3,6,6,obs,1,no,"eyes closed 140-168, a 168-175 Linda asked pt to open eyes. eyes closed 250-296, 335-257. Would not recommend using this BOLD d/t sleepiness and interruption. Pt stated he felt ""semi-alert"" when asked if he was awake or asleep, only rated himself a ""2 or 3"" on sleepiness scale. Pt wanted to try another BOLD. | questionable usability due to sleep observed"
+PM24031,1,2,questionable,3,5,3,pt,0,questionable,"Pt was more alert for this scan but still fighting sleep intermittently and appeared progressively more tired/sleepy throughout BOLD scan. Eyes closed 300-312, 340-370, 400-end. Pt stated when asked if awake : ""My eyes were open about 70% of the time."" Rated himself a 3 on sleepiness scale. | questionable usability due to observed sleepiness"
+PM24031,2,1,,,,,,0,no,"Pt reminded to try not to think about anything in particular, Pt had eyes closed early on for an extended period of time during BOLD1 so scan was ended early and patient reminded and stay awake and looking at the plus sign"
+PM24031,2,2,,,,,,0,no,"Eye closed 112-150, 170-184; BOLD2 ended early do to sleepiness. Pt was offered to get out of scanned to try and walk around to wake up"
+PM24031,2,3,questionable,2,5,5,obs,1,questionable,"Eyes closed 110-117, 212-225 , 315-323, 393-400 Pt mentioned feeling awake when spoken to but was blinking frequently and had eyes closed for extend periods of time | questionable usability due to sleepiness observed"
+PM24031,2,4,questionable,4,6,4,pt,0,questionable,"Reduced fan speed to see if that would help with blinking. Eye closed 110-120, 227-246, 263-286, 335-375. Frequent blinking throughout scan. Pt mentioned feeling awake about 70% of the time | questionable usability due to sleepiness observed"
+PM24031,3,1,no,3,3,3,pt,0,yes,use field map 1
+PM24031,3,2,questionable,4,5,4,pt,0,yes,"use field map 1. 1-300 observer rating of sleepiness 4/7, 300-end observer rater of sleepiness 5/7 (pt was fighting sleep intermittently). Pt said he was starting to fall asleep at points but ""caught himself"" before actually falling asleep. He needed to scratch his eye after BOLD2, Linda pulled scanner bed out so pt could itch his eye. | questionable sleepiness due to pt reporting starting to fall asleep"
+PM24031,3,3,questionable,4,5,4,pt,0,yes,use field map 2. eyes closed 356-362. | questionable sleepiness due to less than 10% of frames noted with eyes closed
+PM24031,3,4,questionable,4,6,4,pt,0,questionable,use fieldmap2. pt wanted to end MRI after this BOLD d/t discomfort in the scanner. | questionable usability due to sleepiness observed
+PM24031,4,1,questionable,3,5,3,pt,0,yes,eyes closed for 380-407. | questionable sleepiness due to observer rating
+PM24031,4,2,questionable,3,6,6,obs,1,no,"190-200, 240-265,asleep 320-398  eyes closed. | questionable usability due to observed sleepiness"
+PM24031,4,3,yes,4,6,4,pt,0,no,"eyes closed 2-49, 86-98. Looks very sleepy 105-134, eyes closed 134-146, 183-199, 215-250, 260-294, 309-326, 349-361, 366-399. pt stated he felt like he was daydreaming or slipping into sleep. | unusable due to sleepiness notes and behavioral report from pt"
+PM24031,4,4,yes,,6,6,obs,0,no,"fighting sleep throughout entire scan. 230-255, 273-286, 298-380, 399-eyes closed. | unusable due to sleepiness noted by observer"
+PM24032,1,1,no,3,3,3,pt,0,yes,
+PM24032,1,2,questionable,4,5,4,pt,0,yes,"Pt appeared awake but relaxed for entire BOLD except last 30 seconds (would have rated her a 3/7) - she suddenly closed eyes from around 370-end, she said she may have fallen asleep for last 30"". Pt rated herself a 4/7. | questionable sleepiness due to sleepiness observed during last 30 seconds of scan"
+PM24032,1,3,questionable,3,5,3,pt,0,yes,"pt began to intermittently fight sleep for last ~1 min of scan around 350-end, otherwise was close to 4/7 on sleepiness scale for 1-350. Pt rated herself a ""2 or 3"", said she felt like she ""did better this time."" | questionable sleepiness due to sleepiness observed during last 30 seconds of scan"
+PM24032,1,4,no,1,4,4,obs,1,yes,"pt said she was ""mostly at a 1 but felt like she might doze off a few times"""
+PM24032,2,1,no,3,3,3,pt,0,yes,"pt awake with eyes open for duration of scan, some longer blinks towards the end."
+PM24032,2,2,no,3,5,3,pt,0,yes,"pt awake with eyes open for duration of scan, some slow blinks."
+PM24032,2,3,no,5,3,5,pt,0,yes,"pt awake with eyes open for duration of scan, some slow blinks."
+PM24032,2,4,no,5,3,5,pt,0,yes,"pt awake with eyes open for duration of scan, some slow blinks."
+PM24032,2,5,questionable,6,3,3,obs,1,yes,"pt awake with eyes open for duration of scan, some slower blinks. | questionable sleepiness due to pt rating while observed to be mostly awake"
+PM24032,2,6,questionable,6,4,6,pt,0,no,"pt awake with eyes open for duration of scan, some longer blinks. | questionable sleepiness due to pt rating while observed to be mostly awake"
+PM24032,3,1,no,3,2,3,pt,0,yes,Pt awake with eyes open with some slower blinks
+PM24032,3,2,no,3,2,3,pt,0,yes,Had some slower blinks but appeared awake throughout scan
+PM24032,3,3,no,4,3,4,pt,0,yes,Awake but had several long blinks. Took some deep breaths before next scan to wake up
+PM24032,3,4,no,5,3,5,pt,0,yes,Appeared awake during scan but had several long blinks or squinting during the scan. Eyes may have been watery
+PM24032,3,5,questionable,5,4,5,pt,0,yes,Had some longer blinks and squinting. Did deep breaths between BOLDs to help wake up | questionable sleepiness due to observed and reported sleepiness
+PM24032,3,6,no,3,4,3,pt,0,yes,Pt appeared awake but beginning to look tired with longer blinks but no squinting. Did deep breaths between scan to help stay awake
+PM24032,3,7,no,4,3,4,pt,0,yes,Pt appeared awake throughout scan
+PM24032,4,1,no,1,1,1,pt,0,yes,No visible movement during scan and pt appeared awake and alert throughout scan
+PM24032,4,2,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout the scan and didn't have any visible movement
+PM24032,4,3,no,1,1,1,pt,0,yes,Pt appeared awake and alert throughout scan session with no visible body movement
+PM24032,4,4,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout scan with no visible body movement
+PM24032,4,5,no,2,2,2,pt,0,yes,Pt appeared awake and aware throughout scan and had no visible movement
+PM24032,4,6,no,2,3,2,pt,0,yes,Patient appeared less awake then on previous scans but still aware and alert. No visible body movement
+PM24032,4,7,no,3,2,3,pt,0,yes,pt appeared awake and alert throughout scan with no visible body movement
+PM24033,1,1,no,1,1,1,pt,0,yes,no visible foot tremor during BOLD.
+PM24033,1,2,no,2,2,2,pt,0,questionable,"foot tremor visible during parts of this BOLD. Foot tremor returned b/w BOLDs 2 and 3 (more prominent) then went away again when BOLD 3 started,"
+PM24033,1,3,no,2,3,2,pt,0,yes,no visible foot tremor
+PM24033,1,4,no,4,4,4,pt,0,yes,
+PM24033,1,5,questionable,5,4,5,pt,0,questionable,questionable usability due to sleepiness and tremor noted
+PM24033,2,1,no,1,1,1,pt,0,yes,Pt seemed awake and aware throughout the scan with no visible movements
+PM24033,2,2,no,2,1,2,pt,0,yes,Pt seemed very awake and aware throughout the scan
+PM24033,2,3,no,2,1,2,pt,0,yes,Had some slight toe curling but seemed awake and aware throughout scan. Pt mentioned feeling like the cross from moving away from her but it seems to have been more one eye focusing on it while the other didn't
+PM24033,2,4,no,2,2,2,pt,0,yes,Pt had some toe curling through scan. Pt appeared awake throughout scan
+PM24033,2,5,no,2,2,2,pt,0,yes,Pt appeared awake throughout scan with no visible movement
+PM24033,3,1,no,2,1,2,pt,0,yes,
+PM24033,3,2,no,2,2,2,pt,0,yes,
+PM24033,3,3,no,3,3,3,pt,0,yes,
+PM24033,3,4,no,3,3,3,pt,0,yes,
+PM24033,3,5,no,3,3,3,pt,0,yes,
+PM24033,3,6,no,3,4,3,pt,0,yes,around 340-end pt appeared sleepier but still awake
+PM24033,3,7,no,4,3,4,pt,0,yes,
+PM24033,4,1,no,2,1,2,pt,0,yes,
+PM24033,4,2,no,2,2,2,pt,0,yes,
+PM24033,4,3,no,2,2,2,pt,0,yes,
+PM24033,4,4,no,2,2,2,pt,0,yes,
+PM24033,4,5,no,2,2,2,pt,0,yes,
+PM24033,4,6,no,2,2,2,pt,0,yes,
+PM24034,1,1,no,2,2,2,pt,0,yes,
+PM24034,1,2,no,2,2,2,pt,0,yes,
+PM24034,1,3,no,2,2,2,pt,0,yes,
+PM24034,1,4,no,2,3,2,pt,0,yes,
+PM24034,1,5,no,2,2,2,pt,0,yes,
+PM24034,2,1,,,,,,0,no,
+PM24034,2,2,no,1,1,1,pt,0,yes,
+PM24034,2,3,no,1,2,1,pt,0,yes,
+PM24034,2,4,no,1,1,1,pt,0,yes,
+PM24034,2,5,no,1,1,1,pt,0,yes,
+PM24034,2,6,no,1,1,1,pt,0,yes,
+PM24034,2,7,no,1,1,1,pt,0,yes,
+PM24034,3,1,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout the scan with no visible movements.
+PM24034,3,2,no,1,1,1,pt,0,yes,Pt appeared very awake and aware with no visible movement
+PM24034,3,3,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout the scan with no visible movements.
+PM24034,3,4,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout the scan with no visible movements.
+PM24034,3,5,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout the scan with no visible movements.
+PM24034,3,6,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout the scan with no visible movements.
+PM24034,3,7,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout the scan with no visible movements.
+PM24034,3,8,no,1,1,1,pt,0,yes,Pt appeared awake and aware throughout the scan with no visible movements.
+PM24034,4,1,no,1,1,1,pt,0,yes,Pt appeared very awake and had no visible movement
+PM24034,4,2,no,1,1,1,pt,0,yes,Pt appeared very awake and had no visible movement
+PM24034,4,3,no,1,1,1,pt,0,yes,Pt appeared very awake and had no visible movement
+PM24034,4,4,no,1,1,1,pt,0,yes,Pt appeared very awake and had no visible movement
+PM24034,4,5,no,1,1,1,pt,0,yes,Pt appeared very awake and had no visible movement
+PM24034,4,6,no,1,1,1,pt,0,yes,Pt appeared very awake and had no visible movement
+PM25035,1,1,no,1,1,1,pt,0,yes,
+PM25035,1,2,no,1,1,1,pt,0,yes,
+PM25035,1,3,no,1,2,1,pt,0,yes,long blink 367
+PM25035,1,4,no,1,2,1,pt,0,yes,one very long blink
+PM25035,2,1,no,1,1,1,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25035,2,2,no,1,1,1,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25035,2,3,no,1,1,1,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25035,2,4,no,1,1,1,pt,0,yes,Pt got up and walked around between BOLD4 and BOLD5. Fieldmap run before BOLD5
+PM25035,2,5,no,1,1,1,pt,0,yes,Pt had no visible sleepiness or movement throughout scan
+PM25035,2,6,no,1,1,1,pt,0,yes,Pt had a few jerks during the 300-340. Otherwise no movements and no sleepiness
+PM25035,2,7,no,1,1,1,pt,0,yes,Pt had no visible movements during scan and no sleepiness
+PM25035,2,8,no,1,2,1,pt,0,yes,"Pt appeared awake through less alert then previous BOLDs throughout scan Had some movement throughout scan, like wiggling or shifting"
+PM25035,2,9,no,1,2,1,pt,0,yes,Pt had some shifting throughout scan Appeared awake but less alert
+PM25035,3,1,no,2,1,2,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25035,3,2,no,2,2,2,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25035,3,3,no,1,2,1,pt,0,yes,Pt had no visible movement or sleepiness throughout scan;Pt asked to wiggle around a little before starting BOLD4
+PM25035,3,4,no,2,2,2,pt,0,yes,No visible movement or sleepiness. Pt said he was feeling a little shaky and wiggled around a little before BOLD5. Coordinator was not able to see any visible tremor or movements during the scan.
+PM25035,3,5,no,1,3,1,pt,0,yes,Pt had no visible movement. Had a couple longer blinks throughout the scan but still seemed alert
+PM25035,3,6,no,1,2,1,pt,0,yes,Pt had no visible sleepiness but did seem a little more twitchy throughout scan. No visible tremor. Pt asked to get out of scanner for a few minutes before continuing on to BOLD7. Field map rerun (9:08) before BOLD7
+PM25035,3,7,no,1,1,1,pt,0,yes,Pt had no visible sleepiness throughout scan. Had some movement in feet in the early 200s of the BOLD
+PM25035,3,8,no,1,1,1,pt,0,yes,Pt had a few long blinks but still seemed alert and awake throughout scan. No visible movements throughout the scan
+PM25035,3,9,no,1,1,1,pt,0,yes,
+PM25036,1,1,no,1,1,1,pt,0,yes,
+PM25036,1,2,no,1,1,1,pt,0,yes,
+PM25036,1,3,no,1,1,1,pt,0,yes,
+PM25036,1,4,no,1,1,1,pt,0,yes,
+PM25036,1,5,no,1,1,1,pt,0,yes,
+PM25036,2,1,no,1,1,1,pt,0,yes,
+PM25036,2,2,no,1,1,1,pt,0,yes,
+PM25036,2,3,no,1,1,1,pt,0,yes,
+PM25036,2,4,no,1,2,1,pt,0,yes,
+PM25036,2,5,no,1,2,1,pt,0,yes,
+PM25036,2,6,no,1,1,1,pt,0,yes,
+PM25036,3,1,no,1,1,1,pt,0,yes,
+PM25036,3,2,no,1,1,1,pt,0,yes,
+PM25036,3,3,no,1,1,1,pt,0,yes,
+PM25036,3,4,no,1,1,1,pt,0,yes,
+PM25036,3,5,no,1,1,1,pt,0,yes,
+PM25036,3,6,no,1,2,1,pt,0,yes,
+PM25036,3,7,no,1,2,1,pt,0,yes,
+PM25036,3,8,no,1,2,1,pt,0,yes,
+PM25036,4,1,no,1,3,1,pt,0,yes,FIIRM not working. No visible movement or sleepiness throughout scan
+PM25036,4,2,no,1,3,1,pt,0,yes,FIIRM not working. No visible movement or sleepiness throughout scan
+PM25036,4,3,no,1,3,1,pt,0,yes,FIIRM not working. No visible movement or sleepiness throughout scan
+PM25036,4,4,no,1,3,1,pt,0,yes,FIIRM not working. No visible movement or sleepiness throughout scan
+PM25036,4,5,no,1,3,1,pt,0,yes,FIIRM not working. No visible movement or sleepiness throughout scan
+PM25036,4,6,no,1,3,1,pt,0,yes,FIIRM not working. No visible movement or sleepiness throughout scan
+PM25036,4,7,no,1,3,1,pt,0,yes,FIIRM not working. No visible movement or sleepiness throughout scan
+PM25036,4,8,no,1,3,1,pt,0,yes,FIIRM not working. No visible movement or sleepiness throughout scan
+PM25036,4,9,no,1,3,1,pt,0,yes,FIRM not working. No visible movement or sleepiness throughout scan
+PM25037,1,1,,,,,,0,yes,
+PM25037,1,2,,3,,3,pt,0,yes,
+PM25037,1,3,,3,,3,pt,0,yes,
+PM25037,1,4,,4,,4,pt,0,yes,
+PM25037,1,5,,4,,4,pt,0,yes,
+PM25037,1,6,,4,,4,pt,0,yes,
+PM25037,1,7,,,,,,0,n/a,
+PM25037,1,8,,,,,,0,n/a,
+PM25037,2,1,,,,,,0,yes,
+PM25037,2,2,,2,,2,pt,0,yes,
+PM25037,2,3,,2,,2,pt,0,yes,No visible sleepiness or movement  FIIRM not working
+PM25037,2,4,,3,,3,pt,0,yes,No visible sleepiness or movement  FIIRM not working
+PM25037,2,5,,3,,3,pt,0,yes,No visible sleepiness or movement  FIIRM not working
+PM25037,2,6,,,,,,0,n/a,
+PM25037,2,7,,,,,,0,n/a,
+PM25037,2,8,,,,,,0,n/a,
+PM25037,3,1,,,,,,0,yes,
+PM25037,3,2,,2,,2,pt,0,yes,
+PM25037,3,3,,2,,2,pt,0,yes,
+PM25037,3,4,,3,,3,pt,0,yes,
+PM25037,3,5,,3,,3,pt,0,yes,
+PM25037,3,6,,3,,3,pt,0,yes,pt wanted to attempt 1 more BOLD scan after BOLD6 then end MRI.
+PM25037,3,7,,3,,3,pt,0,yes,
+PM25037,3,8,,,,,,0,n/a,
+PM25037,4,1,,,,,,0,yes,No sleepiness or movement but pt mentioned coughing in the last minute of the scan  FIIRM not working
+PM25037,4,2,,1,,1,pt,0,yes,
+PM25037,4,3,,1,,1,pt,0,yes,No visible sleepiness or movement  FIIRM not working
+PM25037,4,4,,1,,1,pt,0,yes,Pt had some rapid blinking but didn't seem sleepy. No visible movement other then a few coughs  FIIRM not working
+PM25037,4,5,,2,,2,pt,0,yes,No visible movement and no sleepiness  FIIRM not working
+PM25037,4,6,,2,,2,pt,0,yes,No visible movement or sleepiness  FIIRM not working
+PM25037,4,7,,2,,2,pt,0,yes,No visible movement or sleepiness  FIIRM not working
+PM25037,4,8,,,,,,0,n/a,
+PM25038,1,1,yes,3,5,3,pt,0,yes,
+PM25038,1,2,yes,5,5,5,pt,0,yes,"eyes closed 180-189, 197-223,  331-342, 362-376, 391-402,"
+PM25038,1,3,yes,7,5,7,pt,0,no,"fighting sleep 188-213, eyes closed 213-233, eyes closed 269-end"
+PM25038,1,4,,,,,,0,no,
+PM25038,1,5,,,,,,0,no,
+PM25038,2,1,yes,3,5,3,pt,0,yes,"Appeared alert 1-110, 172-335, 395-end. Looked sleepy 125-159, eyes closed 159-171, long blink 335, eyes closed 340-394."
+PM25038,2,2,yes,5,3,5,pt,0,yes,"eyes closed 175-219, 300-361, 367-391. pt denied falling asleep, said he was awake for entire scan."
+PM25038,2,3,yes,7,4,4,obs,1,yes,"eyes closing 75-84, eyes closed 84-93, 190-223, 233-351, 353-369, 383-393, 400-end. when asked if he was awake pt stated ""mostly yeah"" and rated himself 4/7"
+PM25038,2,4,,,,,,0,no,
+PM25038,2,5,,,,,,0,no,
+PM25038,3,1,yes,3,3,3,pt,0,yes,"Long blink at frame 350, FIRMM not working.   R foot tremor has stopped."
+PM25038,3,2,yes,4,4,4,pt,0,yes,"Long blinks frames 377-395.  Frame 402 started to look sleepy, eyes 1/2 shut until end.  FIRMM not working."
+PM25038,3,3,yes,4,4,4,pt,0,yes,"Sleepiness at frames 262-273, became awake again with wide eyes. Occasional R foot tremor. FIRMM not working."
+PM25038,3,4,yes,4,5,4,pt,0,yes,"Sleepiness, eyes closed frames 325- 349, 397 until end.  FIRMM not working."
+PM25038,3,5,yes,5,5,5,pt,0,yes,"Eyes closed frames 246-259, 358-380.  FIRMM not working."
+PM25038,4,1,yes,3,5,3,pt,0,yes,"Eyes closed 200-219, 235-249, 275-285, 323-363,   No visible movement"
+PM25038,4,2,yes,7,4,4,obs,1,yes,"Slight tremor in R ft started but stopped after frame 40  Eyes closed: 130-150, 196-370. Pt appeared asleep for a large portion of the scan but claimed to be awake"
+PM25038,4,3,yes,4,4,4,pt,0,yes,"Pt had a slight tremor in R ft at the beginning of the BOLD but stopped in the early 100s  Eyes closed 240-250, 278-300, 389-410,"
+PM25038,4,4,yes,6,4,6,pt,0,no,"Eyes closed: 116-131, 143-150, 190-278, 337-347, 353-404"
+PM25038,4,5,yes,4,4,4,pt,0,yes,"Eyes Closed: 233-264, 414-end  No visible movement"
+PM25038,4,6,,4,4,4,pt,0,yes,Eyes Closed: 400-411  No visible movement
+PM25038,4,7,,6,5,6,pt,0,no,"Eyes Closed: 145-154, 208-218, 274-298, 343-416  Pt had a slight tremor in R ft 1-66"
+PM25038,5,1,yes,3,4,3,pt,0,yes,
+PM25038,5,2,yes,4,3,4,pt,0,yes,Tremor in R ft 40-73 235-306. No visible sleepiness | 0.21319444444444444
+PM25038,5,3,yes,4,4,4,pt,0,yes,"Tremor in R ft 13-48, 152-178. No visible sleepiness"
+PM25038,5,4,yes,5,4,5,pt,0,yes,Eyes closed 376-398. Pt appears to have dozed off. No visible movement
+PM25038,5,5,yes,2,3,2,pt,0,yes,Tremor in R ft 24-192. No visible sleepiness
+PM25038,5,6,,2,2,2,pt,0,yes,Tremor in R ft 211-253. No visible sleepiness
+PM25038,5,7,,2,3,2,pt,0,yes,Tremor R ft- 58-195 348-369. No visible sleepiness
+PM25039,1,1,,6,,6,pt,0,no,"Use fieldmap1. L foot tremor throughout this BOLD. After BOLD1, pt said he was too warm and felt that this was possibly contributing to his difficulty in supressing his tremor. Linda removed a blanket before BOLD2, asked how he was feelign. Pt then asked to get out to use the restroom; afterwards, pt said he was feeling more comfortable and wanted to attempt another BOLD. Reran fieldmap before BOLD2."
+PM25039,1,2,,,,,,0,yes,"Use field map2; pt paused scan to go to restroom b/w bold1 and bold2. no visible foot tremor. Pt appeared progressively more tired throughout this scan (observer rating of pt sleepiness around a 1 for first half, closer to a 3 for second half). Pt rated himself a ""5 or 6"" for sleepiness. He wanted to try one more BOLD."
+PM25039,1,3,,4,,4,pt,0,yes,use fieldmap2. pt appeared very tired but still awake throughout this bold. fighting sleep 400-410.
+PM25039,1,4,,,,,,0,n/a,
+PM25039,1,5,,,,,,0,n/a,
+PM25039,1,6,,,,,,0,yes,N/A
+PM25039,2,1,,3,,3,pt,0,yes,No visible movement or sleepiness during scan  FIIRM not working
+PM25039,2,2,,,,,,0,yes,No visible movement or sleepiness during scan  FIIRM not working
+PM25039,2,3,,4,,4,pt,0,yes,No visible movement or sleepiness during scan  FIIRM not working
+PM25039,2,4,,4,,4,pt,0,yes,No visible movement or sleepiness during scan  FIIRM not working
+PM25039,2,5,,5,,5,pt,0,yes,No visible movement. Pt started to appear more drowsy but still awake.  FIIRM not working
+PM25039,2,6,,,,,,0,yes,N/A
+PM25039,3,1,,5,,5,pt,0,yes,"FIRMM not working, use field map 1."
+PM25039,3,2,,,,,,0,yes,"FIRMM not working, use field map 1.  Participant needed to use restroom, did not ask sleepiness level."
+PM25039,3,3,,5,,5,pt,0,yes,"Frame 213 pt is looking sleepy, appears to be fighting sleep frame 254 -276, 329-340.  FIRMM not working.  Use field map 2."
+PM25039,3,4,,6,,6,pt,0,no,"Fighting sleepiness frame 139-180, FIRMM not working, use field map 2."
+PM25039,3,5,,5,,5,pt,0,yes,"Fighting sleepiness frames 239, 257, 296-307, 365-370. FIRMM not working, use field map 2."
+PM25039,3,6,,,,,,0,yes,N/A
+PM25039,4,1,,3,,3,pt,0,yes,Curling in R toes during BOLD1. No visible sleepiness. Pt reported a 2 or a 3 for sleepiness. FIRMM not working
+PM25039,4,2,,3,,3,pt,0,yes,No visible sleepiness or movement. FIRMM not working
+PM25039,4,3,,3,,3,pt,0,yes,Pt reported a 3 to 4. No visible sleepiness or movement. FIRMM not working
+PM25039,4,4,,3,,3,pt,0,yes,No visible sleepiness or movement. Pt said 3 to 4 for sleepiness. FIRMM not working
+PM25039,4,5,,4,,4,pt,0,yes,No visible movement or sleepiness. FIRMM not working
+PM25040,1,1,,,,,,0,yes,
+PM25040,1,2,,,,,,0,yes,
+PM25040,1,6,,,,,,0,no,
+PM25040,2,1,,5,,5,pt,0,yes,"Eyes closed in 180-190
+Pt had his eyes squinted most of the scan but did not appear to be asleep. May not be useable
+Eyes closed in 180-190
+Pt had his eyes squinted most of the scan but did not appear to be asleep. May not be useable
+No visible movement"
+PM25040,2,2,,4,,4,pt,0,yes,"Pt had some longer blinks/eyes half closed in the 200s 340-360
+Pt had twitching in feet during scan"
+PM25040,2,3,,3,,3,pt,0,yes,Pt had some toe twitching. No visible sleepiness
+PM25040,2,4,,3,,3,pt,0,yes,
+PM25040,2,5,,2,,2,pt,0,yes,Pt had some toe twitching throughout scan. No visible sleepiness
+PM25040,2,6,,,,,,0,no,
+PM25040,3,1,,1,,1,pt,0,yes,FIRMM not working
+PM25040,3,2,,1,,1,pt,0,yes,"FIRMM not working, participant stated he saw two plus signs during part of the scan."
+PM25040,3,3,,1,,1,pt,0,yes,FIRMM not working
+PM25040,3,4,,2,,2,pt,0,yes,
+PM25040,3,5,,2,,2,pt,0,yes,FIRMM not working
+PM25040,3,6,,,,,,0,no,
+PM25040,4,1,,1,,1,pt,0,yes,No visible movement or sleepiness
+PM25040,4,2,,1,,1,pt,0,yes,No visible movement or sleepiness
+PM25040,4,3,,2,,2,pt,0,yes,No visible movement or sleepiness
+PM25040,4,4,,2,,2,pt,0,yes,
+PM25040,4,5,,3,,3,pt,0,yes,No visible movement or sleepiness
+PM25040,4,6,,4,,4,pt,0,yes,No visible movement or sleepiness
+PM25041,1,1,,1,2,1,pt,0,yes,
+PM25041,1,2,,1,2,1,pt,0,yes,No visible movement or sleepiness
+PM25041,1,3,,2,3,2,pt,0,yes,No visible movement or sleepiness. Pt blinked more but said her eyes were watering and she wasn't feeling sleepy
+PM25041,1,4,,2,3,2,pt,0,yes,Pt mentioned feeling like her eyes were watering so there was more blinking due to that throughout this scan but no visible sleepiness or movement
+PM25041,2,1,,2,3,2,pt,0,yes,FIRMM not working
+PM25041,2,2,,2,3,2,pt,0,yes,FIRMM not working
+PM25041,2,3,,2,4,2,pt,0,yes,FIRMM not working
+PM25041,2,4,,3,4,3,pt,0,yes,"Long blink 330-336, 397-401, no sleepiness, long blinks because eyes are tired.  FIRMM not working.  Pt got up and used restroom after BOLD 4.  Field Map repeated before BOLD 5."
+PM25041,2,5,,2,3,2,pt,0,yes,FIRMM not working
+PM25041,2,6,,3,3,3,pt,0,yes,FIRMM not working
+PM25041,2,7,,3,3,3,pt,0,yes,FIRMM not working
+PM25041,2,8,no,4,3,4,pt,0,yes,FIRMM not working
+PM25041,3,1,,2,2,2,pt,0,yes,FIRMM not working.  Field map 1
+PM25041,3,2,,3,2,3,pt,0,yes,FIRMM not working.  Field map 1
+PM25041,3,3,,3,3,3,pt,0,yes,FIRMM not working.  Field map 1
+PM25041,3,4,,3,3,3,pt,0,yes,FIRMM not working.  Field map 1
+PM25041,3,5,,4,4,4,pt,0,yes,FIRMM not working.  Field map 1
+PM25041,3,6,,3,3,3,pt,0,yes,FIRMM not working.  Field map 2
+PM25041,3,7,,3,3,3,pt,0,yes,FIRMM not working. Field map 2
+PM25041,3,8,no,4,4,4,pt,0,yes,FIRMM not working.  Field map 2
+PM25041,3,9,no,4,4,4,pt,0,yes,FIRMM not working. Field map 2
+PM25042,1,1,no,2,1,2,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25042,1,2,no,2,2,2,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25042,1,3,no,3,2,3,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25042,1,4,no,3,2,3,pt,0,yes,Pt had no visible movement or sleepiness throughout scan
+PM25042,2,1,no,3,2,3,pt,0,yes,No visible movement or sleepiness
+PM25042,2,2,no,3,4,3,pt,0,yes,
+PM25042,2,3,no,,3,3,obs,0,yes,No visible movement or sleepiness
+PM25042,2,4,no,3,3,3,pt,0,yes,Pt had a very slight tremor in r foot starting around frame 100-250 approximately. No visible sleepiness
+PM25042,2,5,no,3,3,3,pt,0,yes,
+PM25042,3,1,no,3,2,3,pt,0,yes,No visible movement or sleepiness. FIIRM not working
+PM25042,3,2,no,3,4,3,pt,0,yes,
+PM25042,3,3,no,,4,4,obs,0,yes,Pt appeared slightly more tired with eyes squinting more but still awake. No visible movement
+PM25042,3,4,no,4,4,4,pt,0,yes,Pt mentioned meeting a little more tired and was instructed to take a few deep breaths before beginning BOLD5 to help wake up. No visible movement
+PM25042,3,5,no,5,4,5,pt,0,yes,Pt had some longer blinks in the 300 frames but appeared to still be awake. No visible movement. FIIRM not working
+PM25042,3,6,no,5,4,5,pt,0,yes,Pt was more squinty during scan but appeared awake. Tremor is R foot starting in 360s
+PM25042,3,7,no,4,5,4,pt,0,yes,Pt appeared more awake during this scan and no visible movement
+PM25042,4,1,no,4,3,4,pt,0,yes,
+PM25042,4,2,no,,,,,0,yes,
+PM25042,4,3,no,,3,3,obs,0,yes,
+PM25042,4,4,no,4,5,4,pt,0,yes,
+PM25042,4,5,no,3,4,3,pt,0,yes,
+PM25042,4,6,no,3,4,3,pt,0,yes,
+PM25042,4,7,no,2,4,2,pt,0,yes,
+PM25042,4,8,no,,2,2,obs,0,yes,
+PM25043,1,1,,2,2,2,pt,0,yes,FIIRM not working  Pt had no visible movement or sleepiness throughout scan
+PM25043,1,2,,3,2,3,pt,0,yes,No visible movements and pt appeared awake throughout scan  FIIRM not working
+PM25043,1,3,,3,3,3,pt,0,yes,FIIRM not working.  No visible movements or sleepiness throughout scan
+PM25043,1,4,,3,4,3,pt,0,yes,Pt was seemed slightly less focused but still awake throughout scan with no visible movement. | no FIIRM
+PM25043,1,5,,5,4,5,pt,0,yes,Pt appeared a little more unfocused but still awake. No visible movement throughout scan. | no FIIRM
+PM25043,2,1,,5,5,5,pt,0,yes,"Pt had some long blinks. No visible movement, FIIRM not working  Eyes closed 285-324"
+PM25043,2,2,,4,3,4,pt,0,yes,No visible movement or sleepiness. FIIRM not working
+PM25043,2,3,,4,4,4,pt,0,yes,Pt had some rapid blinking throughout scan. No visible movement. FIIRM not working  Eyes closed 370-390
+PM25043,2,4,,4,4,4,pt,0,yes,"No visible movement, no visible sleepiness  FIIRM not working"
+PM25043,2,5,,4,4,4,pt,0,yes,Pt had some rapid blinking. no visible movement. FIIRM not working
+PM25043,3,1,,2,1,2,pt,0,yes,
+PM25043,3,2,,3,1,3,pt,0,yes,
+PM25043,3,3,,3,2,3,pt,0,yes,
+PM25043,3,4,,4,2,4,pt,0,yes,"pt rated himself ""3 or 4"". offered pt a break to get out of scanner/use bathroom, pt declined."
+PM25043,3,5,,4,3,4,pt,0,yes,"pt rated himself a ""4 or 5"" said he caught himself nodding off at one point but didn't fall asleep. pt declined getting out of scanner to stretch/walk around/use bathroom, wanted to continue with another bold."
+PM25043,3,6,,3,3,3,pt,0,yes,"pt rated himself a 3/7 sleepiness, wanted to continue w/ scan, declined break/ending scan."
+PM25043,3,7,,4,2,4,pt,0,yes,"pt rated himself a ""3 or a 4"", wanted to do 1 more bOLD then end scan"
+PM25043,3,8,,3,2,3,pt,0,yes,
+PM25043,4,1,,2,1,2,pt,0,yes,FIRMM not working. Field Map 1
+PM25043,4,2,,3,2,3,pt,0,yes,FIRMM not working. Field Map 1
+PM25043,4,3,,3,2,3,pt,0,yes,FIRMM not working. Field Map 1
+PM25043,4,4,,4,3,4,pt,0,yes,FIRMM not working. Field Map 1
+PM25043,4,5,,5,4,5,pt,0,yes,FIRMM not working. Field Map 1
+PM25043,4,6,,5,4,5,pt,0,yes,FIRMM not working. Field Map 1
+PM25043,4,7,,3,3,3,pt,0,yes,FIRMM not working. Field Map 2
+PM25043,4,8,,3,3,3,pt,0,yes,FIRMM not working. Field Map 2
+PM25043,4,9,,4,3,4,pt,0,yes,FIRMM not working. Field Map 2
+PM25044,1,1,yes,2,4,2,pt,0,yes,No visible movement or sleepiness. Moved L hand between BOLD 1 and BOLD 2 due to it going numb
+PM25044,1,2,,3,3,3,pt,0,yes,No visible sleepiness. Pt moved feet in the 360s. Moved L hand before BOLD3
+PM25044,1,3,,3,3,3,pt,0,yes,No visible movement or sleepiness. moved L hand before starting BOLD4
+PM25044,1,4,yes,4,3,4,pt,0,yes,No visible movement or sleepiness. Moved both hands before BOLD5
+PM25044,1,5,yes,3,3,3,pt,0,yes,
+PM25044,1,6,,,,,,0,no,
+PM25044,2,1,yes,2,2,2,pt,0,yes,"Eyes closed frames 280-303, 383-390.  Awake, but said he needed to rest his eyes.  FIRMM not working."
+PM25044,2,2,,2,2,2,pt,0,yes,FIRMM not working.
+PM25044,2,3,,3,2,3,pt,0,yes,
+PM25044,2,4,yes,3,3,3,pt,0,yes,"Eyes closed frames: 180-194, 332-339. FIRMM not working."
+PM25044,2,5,yes,4,4,4,pt,0,yes,"Eyes closed frames: 146-160, 227-243, 349-390."
+PM25044,2,6,,,,,,0,no,
+PM25044,3,1,,2,2,2,pt,0,yes,Eyes closed frames 261-293.
+PM25044,3,2,,2,2,2,pt,0,yes,
+PM25044,3,3,,2,2,2,pt,0,yes,
+PM25044,3,4,yes,3,3,3,pt,0,yes,
+PM25044,3,5,yes,2,3,2,pt,0,yes,Eyes closed frames 302-314.
+PM25044,3,6,,,,,,0,no,
+PM25044,4,1,yes,1,1,1,pt,0,yes,
+PM25044,4,2,,1,1,1,pt,0,yes,
+PM25044,4,3,,3,1,3,pt,0,yes,
+PM25044,4,4,yes,4,2,4,pt,0,yes,
+PM25044,4,5,yes,5,4,5,pt,0,yes,"Eyes closed frame 260-267, 365-386."
+PM25044,4,6,,,,,,0,no,
+PM25044,5,1,yes,1,1,1,pt,0,yes,Rapid blinking at a few points during the scan. No visible movement
+PM25044,5,2,,1,1,1,pt,0,yes,Rapid blinking. Pt had consistent movement on FIIRM but it seems like it may be due to chest breathing based on what Linda and I could see. No active movement was visible through eye tracker or window. Pt said his eyes were dry which is why he was blinking so much. No visible sleepiness
+PM25044,5,3,,2,2,2,pt,0,yes,Pt blinked frequently throughout scan. No other visible sleepiness
+PM25044,5,4,yes,2,2,2,pt,0,yes,Pt had rapid blinking throughout scan. Pt crossed legs around 230 and un crossed around 250. Flexed feet at 330. Pt given instruction to not move feet before BOLD5
+PM25044,5,5,yes,4,2,4,pt,0,yes,No visible movement or sleepiness
+PM25044,5,6,,3,3,3,pt,0,yes,
+PM25044,5,7,yes,3,3,3,pt,0,yes,Pt had some rapid blinking throughout scan. Pt appeared a little more drowsy during BOLD6 but still appeared awake throughout scan.
+PM25044,5,8,no,3,3,3,pt,0,yes,Pt had rapid blinking throughout. No visible movement
+PM25045,1,1,no,1,4,4,obs,1,yes,
+PM25045,1,2,,2,4,2,pt,0,yes,
+PM25045,1,3,,2,4,2,pt,0,yes,
+PM25045,1,4,,3,4,3,pt,0,yes,
+PM25045,2,1,no,2,1,2,pt,0,yes,Pt had a tremor that started on in her trunk during this scan. No visible sleepiness
+PM25045,2,2,no,2,3,2,pt,0,yes,Tremor seemed to calm down for this BOLD. No visible sleepiness. Pt moved around arms and legs before BOLD3
+PM25045,2,3,no,2,3,2,pt,0,yes,No visible movement or sleepiness. Pt was beginning to feel uncomfortable and wished to end scan after BOLD3
+PM25045,3,1,no,5,1,1,obs,1,yes,No visible movement or sleepiness. FIIRM not working
+PM25045,3,2,no,2,5,5,obs,1,yes,Pt mentioned having a tremor but it was not visible through the window or eye tracker. No visible sleepiness. Pt mentioned having dry eyes and fan was adjusted. FIIRM not working
+PM25045,3,3,no,2,5,5,obs,1,yes,No visible movement or sleepiness. FIIRM not working. Mentioned tremor seemed to have calmed down. FIIRM not working
+PM25045,3,4,,2,6,6,obs,1,no,Little bit of tremor visible in eye tracker but not much. No visible sleepiness. FIIRM not working
+PM25045,4,1,no,3,2,3,pt,0,yes,No visible movement or sleepiness
+PM25045,4,2,no,2,3,2,pt,0,yes,No visible movement or sleepiness
+PM25045,4,3,no,2,5,5,obs,1,yes,No visible movement or sleepiness
+PM25045,4,4,,3,4,3,pt,0,yes,No visible movement or sleepiness
+PM25045,4,5,no,3,4,3,pt,0,yes,"Adjusted headphones before beginning BOLD 6 due to discomfort for the pt, Redid Field map before BOLD 6. No visible movement or sleepiness"
+PM25045,4,6,no,3,5,3,pt,0,yes,No visible movement or sleepiness
+PM25045,4,7,,3,5,3,pt,0,yes,No visible movement or sleepiness
+PM25046,1,1,,1,2,1,pt,0,yes,No visible movement or sleepiness. FIIRM not working
+PM25046,1,2,,1,2,1,pt,0,yes,Scratched eye before next BOLD. No visible movement or sleepiness. FIIRM not working
+PM25046,1,3,no,2,1,2,pt,0,yes,No sleepiness or movement. FIIRM not working
+PM25046,1,4,,1,1,1,pt,0,yes,No visible movement or sleepiness. FIIRM not working
+PM25046,2,1,yes,1,1,1,pt,0,yes,FIRMM not working.
+PM25046,2,2,,1,2,1,pt,0,yes,Crossed feet frame 315. FIRMM not working.
+PM25046,2,3,no,1,2,1,pt,0,yes,Crossed feet frames 311 and 383. FIRMM not working.
+PM25046,3,1,yes,1,1,1,pt,0,yes,Pt moved legs at a few points during scan. No visible sleepiness
+PM25046,3,2,,1,1,1,pt,0,yes,Pt moved legs at a few points during scan. No visible sleepiness
+PM25046,3,3,no,2,1,2,pt,0,yes,Pt had some leg movements throughout the scan (not tremor). No visible sleepiness
+PM25046,3,4,,1,1,1,pt,0,yes,Pt had some leg movements throughout. No visible sleepiness
+PM25046,3,5,,1,1,1,pt,0,yes,Pt had some leg movements throughout. No visible sleepiness
+PM25046,3,6,yes,1,1,1,pt,0,yes,Pt had some leg movements throughout. No visible sleepiness
+PM25046,4,1,yes,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25046,4,2,,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25046,4,3,no,3,2,3,pt,0,yes,No visible movement or sleepiness
+PM25046,4,4,,1,1,1,pt,0,yes,Pt crossed legs around 170 and left crossed through the end of the scan. Pt was reminded before next BOLD to not move legs during scan. No visible sleepiness
+PM25046,4,5,,2,2,2,pt,0,yes,Pt crossed legs around 170 and left crossed through the end of the scan. Pt was reminded before next BOLD to not move legs during scan. No visible sleepiness
+PM25046,4,6,yes,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25046,4,7,,3,,3,pt,0,yes,No visible movement or sleepiness
+PM25047,1,1,no,6,4,6,pt,0,no,Pt had some longer blinks but appeared awake throughout scan. No visible movement. Pt moved legs before next scan to try and wake up
+PM25047,1,2,yes,6,5,6,pt,0,no,Pt had some dozing off in the last 30 seconds but appeared more awake for the for part of the scan. No visible movement. Pt moved legs before next scan to try and wake up
+PM25047,1,3,no,6,5,6,pt,0,no,Pt had some very long blinks starting in the 300s. No visible movement.
+PM25047,2,1,no,4,3,4,pt,0,yes,Pt had no visible movement or sleepiness.
+PM25047,2,2,no,5,3,5,pt,0,yes,Pt had no visible movement or sleepiness
+PM25047,2,3,no,5,5,5,pt,0,questionable,Eyes closed for a few short periods but otherwise appeared awake. No visible movement. Pt was given instructions to move legs and take deep breaths before next BOLD
+PM25047,2,4,no,5,4,5,pt,0,yes,No visible movement. Pt appeared more awake during this BOLD. Pt was given instructions to move legs and take deep breaths before next BOLD
+PM25047,2,5,yes,5,5,5,pt,0,questionable,Eyes closed 180-190 and some slower blinks throughout but otherwise appeared awake. No visible movement. Pt was given instructions to move legs and take deep breaths before next BOLD
+PM25047,2,6,yes,5,5,5,pt,0,questionable,"Pt appeared awake until the 300s and then had some more issues with drowsiness. Eyes closed  307-317, 350-358, 376-388. No visible movement"
+PM25047,3,1,no,2,2,2,pt,0,yes,
+PM25047,3,2,no,3,4,3,pt,0,yes,
+PM25047,3,3,yes,3,4,3,pt,0,yes,"Eyes closed frame: 233- 252, 307-312, 404-410."
+PM25047,3,4,yes,4,5,4,pt,0,questionable,"Eyes closed frame: 213-258, 295-313, 332-339, 358-363, 384-290, 406-410.  Long blinks, frame 222-233"
+PM25047,3,5,no,4,5,4,pt,0,questionable,"Eyes closed frame: 189-192, 257-266, 296-305, 390-408."
+PM25047,3,6,yes,3,4,3,pt,0,yes,Eyes closed frame: 302-306.
+PM25048,1,1,no,4,2,4,pt,0,yes,
+PM25048,1,2,no,4,4,4,pt,0,yes,Long blink frame 264-266
+PM25048,1,3,no,5,4,5,pt,0,yes,
+PM25048,1,4,no,5,4,5,pt,0,yes,
+PM25048,1,5,no,5,5,5,pt,0,yes,
+PM25048,2,1,,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25048,2,2,no,3,4,3,pt,0,yes,No visible movement or sleepiness
+PM25048,2,3,no,4,4,4,pt,0,yes,No visible movement. Pt had some rapid blinking during scan. Eyes closed 280-306
+PM25048,2,4,no,5,5,5,pt,0,questionable,"eyes closed 175-211, 309-323. No visible movement. Pt appeared to be getting drowsy but was still awake"
+PM25048,2,5,no,4,4,4,pt,0,yes,Pt had a couple long blinks but appeared awake throughout scan
+PM25048,3,1,,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25048,3,2,no,1,3,1,pt,0,yes,No visible movement or sleepiness
+PM25048,3,3,no,3,2,3,pt,0,yes,Pt appeared a little more twitchy during this BOLD with more shifting visible through eye tracker but it did not appear to be a tremor. No visible sleepiness
+PM25048,3,4,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM25048,3,5,no,5,3,5,pt,0,yes,No visible movement or sleepiness
+PM25048,3,6,no,5,3,5,pt,0,yes,Pt appeared to be shifting a little bit more during the scan but no specific movements or tremor. No visible sleepiness
+PM25048,3,7,no,5,3,5,pt,0,yes,No visible movement or sleepiness
+PM25048,4,1,,3,1,3,pt,0,yes,
+PM25048,4,2,no,2,4,2,pt,0,yes,
+PM25048,4,3,no,4,3,4,pt,0,yes,
+PM25048,4,4,no,5,3,5,pt,0,yes,
+PM25048,4,5,no,5,5,5,pt,0,yes,Eyes closed frames: 293 - 337.
+PM25048,4,6,no,5,3,5,pt,0,yes,
+PM25048,4,7,no,5,3,5,pt,0,yes,
+PM25049,1,1,no,4,3,4,pt,0,yes,
+PM25049,1,2,no,4,4,4,pt,0,yes,
+PM25049,1,3,no,5,4,5,pt,0,yes,Eyes closed frames 302-311
+PM25049,1,4,no,5,5,5,pt,0,yes,Eyes closed frames 260-268
+PM25049,1,5,no,5,5,5,pt,0,yes,
+PM25049,2,1,no,2,4,2,pt,0,yes,No visible sleepiness or movement
+PM25049,2,2,no,4,3,4,pt,0,yes,No visible movement or sleepiness. Appears more relaxed then in first BOLD
+PM25049,2,3,no,5,4,5,pt,0,yes,No visible movement. Had a few longer blinks but appeared awake throughout scan.
+PM25049,2,4,no,5,4,5,pt,0,yes,Pt had a few longer blinks but appeared awake throughout scan. No visible movement
+PM25049,2,5,no,5,5,5,pt,0,questionable,"Eyes closed 107-161, 268-294, 330-346. Pt said he was still awake but definitely appeared more drowsy then previous BOLDs
+No visible movement"
+PM25049,3,1,no,1,3,1,pt,0,yes,
+PM25049,3,2,no,3,2,3,pt,0,yes,
+PM25049,3,3,no,4,3,4,pt,0,yes,
+PM25049,3,4,no,4,2,4,pt,0,yes,
+PM25049,3,5,yes,4,4,4,pt,0,no,
+PM25049,3,6,no,5,4,5,pt,0,yes,
+PM25049,4,1,no,1,2,1,pt,0,yes,No visible sleepiness or movement
+PM25049,4,2,no,3,1,3,pt,0,yes,No visible movement or sleepiness
+PM25049,4,3,no,3,3,3,pt,0,yes,No visible movement or sleepiness.
+PM25049,4,4,no,4,4,4,pt,0,yes,Pt appeared more tired but still awake. No visible movement
+PM25049,4,5,no,4,4,4,pt,0,yes,Longer blinks during this BOLD but still appeared awake. No visible sleepiness
+PM25049,4,6,no,4,5,4,pt,0,yes,Pt had several long blinks but appeared awake. No visible movement
+PM25050,1,1,no,3,2,3,pt,0,yes,
+PM25050,1,2,no,3,3,3,pt,0,yes,Long blink frames 301-304 and 331-336
+PM25050,1,3,no,5,4,5,pt,0,questionable,"Long blinks frames 158-164, 207-210, 234-241, 260-286, 373-385"
+PM25050,1,4,no,3,5,3,pt,0,questionable,"Eyes closed frames 265-278, 293-298, 238-348, 265-280"
+PM25050,1,5,no,3,5,3,pt,0,questionable,"Eyes closed frames 190-216, 237-269, 302-320, 358-367,379-393, 404-410"
+PM25050,2,1,no,3,2,3,pt,0,yes,
+PM25050,2,2,no,3,3,3,pt,0,yes,"Eyes closed frames 340-349, 380-412."
+PM25050,2,3,no,3,3,3,pt,0,yes,
+PM25050,2,4,no,3,3,3,pt,0,yes,
+PM25050,2,5,no,3,3,3,pt,0,yes,
+PM25050,3,1,no,2,1,2,pt,0,yes,
+PM25050,3,2,no,1,1,1,pt,0,yes,
+PM25050,3,3,no,2,1,2,pt,0,yes,
+PM25050,3,4,no,2,1,2,pt,0,yes,
+PM25050,3,5,no,2,1,2,pt,0,yes,
+PM25050,3,6,no,2,2,2,pt,0,yes,
+PM25050,3,7,no,2,2,2,pt,0,yes,
+PM25050,4,1,no,1,3,1,pt,0,yes,
+PM25050,4,2,no,2,5,5,obs,1,questionable,"Eyes closed: 188-193, 213-218, 262-296,   Pt had longer blinks throughout scan. and was reminded to try and keep eyes open before BOLD3"
+PM25050,4,3,no,2,4,2,pt,0,yes,Pt's eyes were squinty throughout scan
+PM25050,4,4,no,2,3,2,pt,0,yes,No visible movement or sleepiness
+PM25050,4,5,no,2,5,5,obs,1,questionable,Pt blinked pretty frequently throughout the scan. Seemed drowsy but not asleep during the scan. No visible movement
+PM25050,4,6,no,2,3,2,pt,0,yes,Pt appeared more awake with no visible movement
+PM25050,4,7,no,2,3,2,pt,0,yes,No visible movement or sleepiness
+PM25050,4,8,no,2,3,2,pt,0,yes,No visible movement or sleepiness
+PM25051,1,1,no,1,1,1,pt,0,yes,
+PM25051,1,2,no,1,1,1,pt,0,yes,
+PM25051,1,3,no,1,1,1,pt,0,yes,
+PM25051,1,4,no,1,1,1,pt,0,yes,"Intentional R foot movement frames 246, 280, 296."
+PM25051,1,5,no,1,1,1,pt,0,yes,
+PM25051,2,1,no,1,1,1,pt,0,yes,
+PM25051,2,2,no,1,1,1,pt,0,yes,
+PM25051,2,3,no,2,1,2,pt,0,yes,
+PM25051,2,4,no,2,1,2,pt,0,yes,
+PM25051,2,5,no,2,1,2,pt,0,yes,
+PM25051,3,1,no,1,1,1,pt,0,yes,
+PM25051,3,2,no,1,1,1,pt,0,yes,
+PM25051,3,3,no,2,1,2,pt,0,yes,
+PM25051,3,4,no,2,1,2,pt,0,yes,
+PM25051,3,5,no,3,1,3,pt,0,yes,
+PM25051,3,6,no,3,2,3,pt,0,yes,
+PM25051,4,1,no,1,1,1,pt,0,yes,
+PM25051,4,2,no,2,1,2,pt,0,yes,
+PM25051,4,3,no,2,1,2,pt,0,yes,
+PM25051,4,4,no,2,1,2,pt,0,yes,
+PM25051,4,5,no,3,2,3,pt,0,yes,
+PM25051,4,6,no,4,2,4,pt,0,yes,
+PM25052,1,1,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25052,1,2,no,2,2,2,pt,0,yes,No visible movement or sleepiness. Pt mentioned back was starting to hurt but wanted to try for another BOLD
+PM25052,1,3,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25052,1,4,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25052,3,1,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25052,3,2,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25052,3,3,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25052,3,4,no,3,3,3,pt,0,yes,Pt seemed to shift a little more throughout the BOLD (likely due to clearing throat). No visible sleepiness
+PM25052,3,5,no,3,3,3,pt,0,yes,Pt seemed to shift a little more throughout the BOLD (likely due to clearing throat). No visible sleepiness
+PM25052,3,6,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25052,4,1,no,3,1,3,pt,0,yes,
+PM25052,4,2,no,4,1,1,obs,1,yes,
+PM25052,4,3,no,4,2,4,pt,0,yes,
+PM25052,4,4,no,4,2,4,pt,0,yes,
+PM25052,4,5,no,4,2,4,pt,0,yes,
+PM25052,5,1,no,4,2,4,pt,0,yes,
+PM25052,5,2,no,5,2,2,obs,1,yes,
+PM25052,5,3,no,5,2,2,obs,1,yes,
+PM25052,5,4,no,5,2,2,obs,1,yes,
+PM25053,1,1,no,2,1,2,pt,0,yes,
+PM25053,1,2,no,2,1,2,pt,0,yes,
+PM25053,1,3,no,4,2,4,pt,0,yes,
+PM25053,1,4,no,3,2,3,pt,0,yes,
+PM25053,1,5,no,3,3,3,pt,0,yes,
+PM25053,2,1,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25053,2,2,no,3,2,3,pt,0,yes,No visible movement or sleepiness. Pt asked to move legs around before next BOLD
+PM25053,2,3,no,3,2,3,pt,0,yes,No visible movement or sleepiness
+PM25053,2,4,no,3,3,3,pt,0,yes,No visible movement or sleepiness. Pt asked to move legs around before the next BOLD
+PM25053,2,5,no,4,4,4,pt,0,yes,Pt had some more rapid blinking during portions of the BOLD. No visible movement or sleepiness
+PM25053,3,1,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25053,3,2,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25053,3,3,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25053,3,4,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25053,3,5,no,3,3,3,pt,0,yes,No visible movement ot sleepiness. Pt requested to end scan after BOLD5 due to needing to use the restroom
+PM25053,4,1,no,2,3,2,pt,0,yes,No visible movement or sleepiness
+PM25053,4,2,no,2,3,2,pt,0,yes,Pt had some rapid blinking but did not appear drowsy. No visible movement
+PM25053,4,3,no,2,4,2,pt,0,yes,Pt had a couple longer blinks at 280 and 310. Appeared a little more tired but not asleep. No visible movement
+PM25053,4,4,no,2,3,2,pt,0,yes,No visible movement or sleepiness
+PM25053,4,5,no,2,4,2,pt,0,yes,Pt had a few longer blinks throughout scan that seemed to move his head just a little bit
+PM25053,4,6,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25053,4,7,no,3,3,3,pt,0,yes,Pt had a couple longer blinks but no other signs of sleepiness. No visible movement
+PM25053,4,8,no,3,3,3,pt,0,yes,Pt had a few longer blinks but no visible sleepiness otherwise.
+PM25054,1,1,no,2,3,2,pt,0,yes,No visible movement or sleepiness
+PM25054,1,2,no,2,2,2,pt,0,yes,
+PM25054,1,3,no,2,3,2,pt,0,yes,No sleepiness. Pt had some jerkiness in his head during the scan
+PM25054,1,4,no,2,3,2,pt,0,yes,
+PM25054,2,1,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,2,2,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,2,3,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,2,4,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,2,5,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,3,1,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,3,2,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,3,3,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25054,3,4,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25054,3,5,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25054,3,6,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25054,3,7,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,3,8,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25054,4,1,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,4,2,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,4,3,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,4,4,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,4,5,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25054,4,6,no,1,2,1,pt,0,yes,No visible movement or sleepiness
+PM25054,4,7,no,1,2,1,pt,0,yes,No visible movement or sleepiness
+PM25055,1,1,no,,,,,0,yes,"Started closing eyes longer at 63, 83-96, 145, 220, 226, 235, 249, 348-352. Reported feeling alert and awake but did appear to be struggling during these frames."
+PM25055,1,2,no,,,,,0,yes,"Longer blinks at 141, 187, 195-202, 212-220, 275-277. 287, 295-296, 310-312, 385, 398-400, 410"
+PM25055,1,3,no,,,,,0,questionable,"Longer blinks at 25, 58, 113, 115, 124, 129, 136, 140, 146-156, 197-210, 217-240, 244-257, 301-306, 312-317, 321-355, 371-388, 413. Had significant trouble staying awake."
+PM25055,1,4,no,,,,,0,yes,"Longer blinks at 105-107, 265. Said that she didn't feel as awake for this scan as previous ones but did appeared less drowsy."
+PM25055,1,5,no,,,,,0,yes,"Longer eye blinks at 193, 281, 401-408, jump in images at 291-295"
+PM25055,1,6,no,,,,,0,yes,Longer eye blink at 398-399. Best bold of them all
+PM25055,2,1,no,4,2,4,pt,0,yes,No visible movement or sleepiness
+PM25055,2,2,no,4,2,4,pt,0,yes,No visible movement or sleepiness
+PM25055,2,3,no,4,2,4,pt,0,yes,No visible movement or sleepiness
+PM25055,2,4,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM25055,2,5,no,4,2,4,pt,0,yes,No visible movement or sleepiness
+PM25055,3,1,no,5,2,2,obs,1,yes,No visible movement or sleepiness. Pt moved legs around a little to help wake up before starting BOLD2
+PM25055,3,2,no,6,5,6,pt,0,no,"Pt had a couple long blinks in the 200s. Eyes closed: 348-375, 382-408"
+PM25055,3,3,no,5,4,5,pt,0,yes,Pt had some longer blinds after frame 250 but still appeared awake throughout the scan. No visible movement
+PM25055,3,4,no,5,4,5,pt,0,yes,No visible movement. Pt had some longer blinks throughout scan
+PM25055,3,5,no,5,3,5,pt,0,yes,No visible movement or sleepiness
+PM25055,3,6,yes,6,5,6,pt,0,no,Pt dozed off around 330
+PM25055,4,1,no,2,1,2,pt,0,yes,
+PM25055,4,2,no,2,1,2,pt,0,yes,
+PM25055,4,3,no,2,2,2,pt,0,yes,
+PM25055,4,4,no,3,1,3,pt,0,yes,
+PM25055,4,5,no,2,2,2,pt,0,yes,
+PM25055,4,6,no,2,2,2,pt,0,yes,
+PM25055,4,7,no,2,2,2,pt,0,yes,
+PM25056,1,1,no,1,1,1,pt,0,yes,
+PM25056,1,2,no,1,1,1,pt,0,yes,
+PM25056,1,3,no,1,1,1,pt,0,yes,
+PM25056,1,4,no,1,1,1,pt,0,yes,
+PM25056,1,5,no,1,1,1,pt,0,yes,
+PM25056,2,1,no,1,1,1,pt,0,yes,
+PM25056,2,2,no,1,1,1,pt,0,yes,
+PM25056,2,3,no,1,1,1,pt,0,yes,
+PM25056,2,4,no,1,1,1,pt,0,yes,
+PM25056,2,5,no,1,1,1,pt,0,yes,
+PM25056,2,6,no,1,1,1,pt,0,yes,
+PM25056,3,1,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25056,3,2,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25056,3,3,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25056,3,4,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25056,3,5,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25056,3,6,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25056,3,7,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25056,3,8,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25056,4,1,,1,1,1,pt,0,yes,
+PM25056,4,2,no,1,1,1,pt,0,yes,
+PM25056,4,3,no,1,1,1,pt,0,yes,
+PM25056,4,4,no,1,1,1,pt,0,yes,
+PM25056,4,5,no,2,1,2,pt,0,yes,
+PM25056,4,6,no,3,1,3,pt,0,yes,
+PM25056,4,7,no,2,1,2,pt,0,yes,
+PM25057,1,1,no,2,1,2,pt,0,yes,
+PM25057,1,2,no,2,1,2,pt,0,yes,
+PM25057,1,3,no,2,2,2,pt,0,yes,
+PM25057,1,4,no,2,2,2,pt,0,yes,
+PM25057,1,5,no,2,2,2,pt,0,yes,
+PM25057,2,1,no,1,1,1,pt,0,yes,
+PM25057,2,2,no,1,1,1,pt,0,yes,
+PM25057,2,3,no,1,2,1,pt,0,yes,
+PM25057,2,4,no,1,2,1,pt,0,yes,
+PM25057,2,5,no,1,2,1,pt,0,yes,
+PM25057,2,6,no,1,2,1,pt,0,yes,
+PM25057,2,7,no,1,2,1,pt,0,yes,
+PM25057,3,1,no,1,1,1,pt,0,yes,
+PM25057,3,2,no,1,1,1,pt,0,yes,
+PM25057,3,3,no,1,1,1,pt,0,yes,
+PM25057,3,4,no,1,1,1,pt,0,yes,
+PM25057,3,5,no,2,1,2,pt,0,yes,
+PM25057,3,6,no,2,2,2,pt,0,yes,
+PM25057,4,1,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25057,4,2,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25057,4,3,no,1,1,1,pt,0,yes,0.20277777777777778
+PM25057,4,4,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25057,4,5,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM25057,4,6,no,1,2,1,pt,0,yes,No visible movement or sleepiness
+PM25057,4,7,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25057,4,8,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM25058,1,1,no,3,2,3,pt,0,yes,No visible movement or sleepiness
+PM25058,1,2,no,4,2,4,pt,0,yes,No visible movement or sleepiness
+PM25058,1,3,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25058,1,4,no,4,4,4,pt,0,yes,No visible movement or sleepiness. Pt had a few slow blinks in the late 200s but still appeared awake
+PM25058,1,5,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM25058,2,1,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM25058,2,2,no,3,1,3,pt,0,yes,No visible movement or sleepiness
+PM25058,2,3,no,3,1,3,pt,0,yes,No visible movement or sleepiness
+PM25058,2,4,no,4,1,1,obs,1,yes,No visible movement or sleepiness
+PM25058,2,5,no,3,1,3,pt,0,yes,No visible movement or sleepiness
+PM25058,2,6,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM25058,2,7,no,3,2,3,pt,0,yes,No visible movement or sleepiness
+PM25058,2,8,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM25058,2,9,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM25059,1,1,no,4,2,4,pt,0,yes,Eyes closed frames 387-401.
+PM25059,1,2,no,4,2,4,pt,0,yes,Eyes closed frames 390-404.
+PM25059,1,3,no,4,3,4,pt,0,yes,"Eyes closed frames: 331-344, 413-415"
+PM25059,1,4,no,5,4,5,pt,0,questionable,"Eyes closed frames: 141-153, 286-292, 350-384"
+PM25059,1,5,,2,5,5,obs,1,questionable,"Eyes closed frames: 229-239, 259-275, 294-312, 332-347, 280-405"
+PM25059,2,1,no,3,1,3,pt,0,yes,
+PM25059,2,2,no,3,1,3,pt,0,yes,
+PM25059,2,3,no,4,2,4,pt,0,yes,
+PM25059,2,4,no,4,2,4,pt,0,yes,
+PM25059,2,5,yes,3,3,3,pt,0,questionable,"Eyes closed frame 316-363, 375-389, 390-"
+PM25059,2,6,,4,2,4,pt,0,yes,
+PM25059,3,1,no,2,1,2,pt,0,yes,
+PM25059,3,2,no,3,1,3,pt,0,yes,
+PM25059,3,3,no,3,2,3,pt,0,yes,
+PM25059,3,4,no,4,2,4,pt,0,yes,
+PM25059,3,5,,4,2,4,pt,0,yes,
+PM25059,3,6,,4,2,4,pt,0,yes,
+PM25059,4,1,no,2,1,2,pt,0,yes,
+PM25059,4,2,no,2,1,2,pt,0,yes,
+PM25059,4,3,no,2,1,2,pt,0,yes,
+PM25059,4,4,no,3,1,3,pt,0,yes,
+PM25059,4,5,,3,2,3,pt,0,yes,
+PM25059,4,6,,3,2,3,pt,0,yes,
+PM25059,4,7,,3,2,3,pt,0,yes,
+PM25060,1,1,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM25060,1,2,no,4,4,4,pt,0,yes,No visible movement or sleepiness
+PM25060,1,3,no,5,4,5,pt,0,yes,No visible movement or sleepiness
+PM25060,1,4,no,5,4,5,pt,0,yes,No visible movement or sleepiness
+PM25060,1,5,no,6,4,6,pt,0,no,Pt had a few slower blinks. no visible movement
+PM25060,2,1,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM25060,2,2,no,3,4,3,pt,0,yes,Pt had some rapid blinking but appeared awake. no visible movement
+PM25060,2,3,no,3,4,3,pt,0,yes,Pt had some rapid blinking but did not appear sleepy. No visible movement
+PM25060,2,4,no,3,4,3,pt,0,yes,No visible movement or sleepiness
+PM25060,2,5,no,4,4,4,pt,0,yes,No visible movement or sleepiness
+PM25060,3,1,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM25060,3,2,no,4,3,4,pt,0,yes,No visible movement. Pt had a few longer blinks but did not seem to be fighting sleep
+PM25060,3,3,no,4,4,4,pt,0,yes,No visible movement or sleepiness
+PM25060,3,4,no,5,4,5,pt,0,yes,No visible movement. Pt had one longer blink but may have been from tiredness looking at the plus sign based on conversation
+PM25060,3,5,no,5,4,5,pt,0,yes,No visible movement. Pt had some longer blinks but appeared awake
+PM25060,3,6,no,5,4,5,pt,0,yes,No visible movement. Pt had some long blinks but appeared awake
+PM25060,3,7,no,4,4,4,pt,0,yes,No visible movement or sleepiness
+PM25060,3,8,no,5,3,5,pt,0,yes,No visible movement or sleepiness
+PM25060,4,1,no,4,3,4,pt,0,yes,
+PM25060,4,2,no,4,3,4,pt,0,yes,
+PM25060,4,3,no,4,3,4,pt,0,yes,
+PM25060,4,4,no,4,3,4,pt,0,yes,
+PM25060,4,5,no,5,3,5,pt,0,yes,
+PM25060,4,6,no,5,3,5,pt,0,yes,
+PM25060,4,7,no,4,3,4,pt,0,yes,
+PM25060,4,8,no,5,3,5,pt,0,yes,
+PM26061,1,1,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM26061,1,2,,3,1,3,pt,0,yes,No visible movement or sleepiness
+PM26061,1,3,no,4,2,4,pt,0,yes,No visible movement or sleepiness
+PM26061,1,4,no,5,2,2,obs,1,yes,No visible movement or sleepiness. Wished to end due to discomfort
+PM26061,2,1,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM26061,2,2,,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM26061,2,3,no,5,3,5,pt,0,yes,No visible movement. Pt appeared tired but not fighting sleep
+PM26061,2,4,no,5,4,5,pt,0,yes,Pt appeared tired but did not have eyes closed for an extended period of time or appear to be fighting sleep
+PM26061,2,5,no,5,4,5,pt,0,yes,Pt appeared tired but did not have eyes closed for an extended period of time or appear to be fighting sleep
+PM26061,3,1,no,3,2,3,pt,0,yes,
+PM26061,3,2,no,4,2,4,pt,0,yes,
+PM26061,3,3,no,5,3,5,pt,0,yes,
+PM26061,3,4,no,5,3,5,pt,0,yes,
+PM26061,3,5,no,6,4,6,pt,0,no,
+PM26061,3,6,no,7,4,4,obs,1,yes,
+PM26061,4,1,no,3,2,3,pt,0,yes,No visible movement or sleepiness
+PM26061,4,2,no,4,3,4,pt,0,yes,No visible movement or sleepiness
+PM26061,4,3,no,5,3,5,pt,0,yes,No visible movement or sleepiness
+PM26061,4,4,no,6,4,6,pt,0,no,Pt had a few slower blinks in the last 100 frames but still appeared awake. No visible movement
+PM26061,4,5,no,6,4,6,pt,0,no,Pt has a few slow blinks but appeared awake throughout scan. no visible movement
+PM26062,1,1,no,5,1,1,obs,1,yes,
+PM26062,1,2,no,5,1,1,obs,1,yes,
+PM26062,1,3,no,3,2,3,pt,0,yes,
+PM26062,1,4,no,4,2,4,pt,0,yes,
+PM26062,1,5,no,5,2,2,obs,1,yes,FIRMM filter was set incorrectly
+PM26062,2,1,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM26062,2,2,no,1,1,1,pt,0,yes,No visible movement or sleepiness
+PM26062,2,3,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM26062,2,4,no,2,2,2,pt,0,yes,No visible movement or sleepiness
+PM26062,3,1,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM26062,3,2,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM26062,3,3,no,2,1,2,pt,0,yes,No visible movement or sleepiness
+PM26062,3,4,no,3,2,3,pt,0,yes,No visible movement or sleepiness
+PM26062,3,5,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM26062,3,6,no,3,3,3,pt,0,yes,No visible movement or sleepiness
+PM26062,3,7,no,3,3,3,pt,0,yes,
+PM26062,4,1,no,2,2,2,pt,0,yes,
+PM26062,4,2,no,2,2,2,pt,0,yes,
+PM26062,4,3,no,2,2,2,pt,0,yes,
+PM26062,4,4,no,2,2,2,pt,0,yes,
+PM26062,4,5,no,2,2,2,pt,0,yes,
+PM26062,4,6,no,2,2,2,pt,0,yes,
+PM26063,1,1,no,4,1,1,obs,1,yes,
+PM26063,1,2,no,4,1,1,obs,1,yes,
+PM26063,1,3,no,5,2,2,obs,1,yes,
+PM26063,1,4,no,5,2,2,obs,1,yes,
+PM26063,1,5,no,4,3,4,pt,0,yes,
+PM26063,2,1,no,5,4,5,pt,0,yes,
+PM26063,2,2,no,5,4,5,pt,0,yes,
+PM26063,2,3,no,5,4,5,pt,0,yes,
+PM26063,2,4,no,5,4,5,pt,0,yes,
+PM26063,2,5,no,5,4,5,pt,0,yes,
+PM26063,3,1,no,4,2,4,pt,0,yes,
+PM26063,3,2,no,4,2,4,pt,0,yes,
+PM26063,3,3,no,4,2,4,pt,0,yes,
+PM26063,3,4,no,5,2,2,obs,1,yes,Pt said she is starting to get tired
+PM26063,3,5,no,5,2,2,obs,1,yes,
+PM26063,3,6,no,5,3,5,pt,0,yes,
+PM26063,4,1,no,3,2,3,pt,0,yes,
+PM26063,4,2,no,3,2,3,pt,0,yes,
+PM26063,4,3,no,4,3,4,pt,0,yes,
+PM26063,4,4,no,4,3,4,pt,0,yes,
+PM26063,4,5,no,5,4,5,pt,0,yes,Pt moved around and took some deep breaths  before the next scan
+PM26063,4,6,no,5,3,5,pt,0,yes,
+PM26063,4,7,no,6,4,6,pt,0,no,
+PM26064,1,1,no,5,4,5,pt,0,yes,Pt appeared a little drowsy but still awake during scan. No visible movement
+PM26064,1,2,no,4,4,4,pt,0,yes,Pt appeared tired but awake. No visible movement
+PM26064,1,3,no,5,4,5,pt,0,yes,Pt appeared tired but awake. No visible movement
+PM26064,1,4,no,4,4,4,pt,0,yes,Pt appeared tired but awake. No visible movement
+PM26064,2,1,no,5,5,5,pt,0,yes,"Pt had some slow blinks throughout scan. Eyes closed: 265-274, 319-336,"
+PM26064,2,2,no,3,4,3,pt,0,yes,Pt had slower blinks throughout scan
+PM26064,2,3,no,4,4,4,pt,0,yes,Eyes closed 198-214
+PM26064,2,4,no,4,4,4,pt,0,yes,Eyes closed: 241-260
+PM26064,3,1,no,3,3,3,pt,0,yes,Pt crossed ft before BOLD2
+PM26064,3,2,no,2,3,2,pt,0,yes,
+PM26064,3,3,no,3,3,3,pt,0,yes,
+PM26064,3,4,no,4,4,4,pt,0,yes,
+PM26064,3,5,yes,5,5,5,pt,0,yes,Pt had some longer blinks after frame 200. Eyes closed 264-274
+PM26064,3,6,no,5,5,5,pt,0,yes,Pt had some longer blinks but still appeared awake
+PM26064,3,7,no,4,4,4,pt,0,yes,Pt had some longer blinks throughout the scan
+PM26064,4,1,no,2,1,2,pt,0,yes,Pt had some slight shifting of his head throughout the scan but it did not show up on FIIRM
+PM26064,4,2,no,2,1,2,pt,0,yes,No visible sleepiness or movement
+PM26064,4,3,no,2,3,2,pt,0,yes,No visible sleepiness or movement
+PM26064,4,4,no,3,3,3,pt,0,yes,Pt crossed feet around 132. pt moved again around 260. No visible sleepiness
+PM26064,4,5,no,3,4,3,pt,0,yes,No visible sleepiness or movement
+PM26064,4,6,no,3,4,3,pt,0,yes,No visible sleepiness or movement
+PM26064,4,7,no,3,5,3,pt,0,yes,Pt had some slower blinks throughout the scan. No visible movement
+PM26064,4,8,no,4,5,4,pt,0,yes,Pt had some slower blinks throughout session. No visible movement
