@@ -15,11 +15,26 @@ function run_ooda_between_pd_conditions(varargin)
 %   run_ooda_between_pd_conditions( ...
 %       'getConfigPath', '/path/to/get_config.m')
 
+%{ 
+run_ooda_between_pd_conditions('sleepTable','${INPUT}/sleep_table_adjudicated.csv',
+'groupTable','${INPUT}/PM_DemogClinInfo_Deidentified_06022026.csv',
+'outRoot','${OUTPUT}',
+'getConfigPath','${REPO}/get_config.m',
+'treeFunctionsFile','${CODE}/utilities/Tree Functions.R',
+'runR',false,
+'numPerms',1000,
+'minFrames',375,
+'sleepyGroupMinutes',10,
+'capFrames',0,
+'useFisherZ',true,
+'excludeSubjects',{'PM25040','PM24031','PM25050','PM25060'});"
+%} 
+
 opts = parse_inputs(varargin{:});
 
-script_dir  = fileparts(mfilename('fullpath'));
-utilities_dir = fullfile(script_dir, 'utilities');
-arousal_dir = fileparts(fileparts(script_dir));
+script_dir  = fileparts(mfilename('fullpath')); % full path of the curr script
+utilities_dir = fullfile(script_dir, 'utilities'); % toolbox
+arousal_dir = fileparts(fileparts(script_dir)); 
 default_sleep_table = fullfile(arousal_dir, 'QC', 'sleep_table_adjudicated.csv');
 default_group_table = fullfile('/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/QC', ...
     'PM_DemogClinInfo_Deidentified_06022026.csv');
@@ -28,6 +43,7 @@ if isempty(opts.sleepTable),   opts.sleepTable  = cluster_path(default_sleep_tab
 if isempty(opts.groupTable),   opts.groupTable  = cluster_path(default_group_table); end
 if isempty(opts.outRoot),      opts.outRoot     = cluster_path(script_dir);          end
 if isempty(opts.treeFunctionsFile)
+    %Switch to my path
     opts.treeFunctionsFile = '/projects/illinois/las/psych/cgratton/Scripts/Scripts_general/OODA/Tree Functions.R';
 end
 opts.sleepTable        = cluster_path(opts.sleepTable);

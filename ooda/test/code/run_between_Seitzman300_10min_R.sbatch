@@ -8,8 +8,8 @@
 #SBATCH --time=08:00:00
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=16G
-#SBATCH --output=\\smb.researchdata.illinois.edu\illinois-las-psych-gratton\member_directories\praisek2\Arousal-Project\ooda\test\logs\prep_%j.out
-#SBATCH --error=\\smb.researchdata.illinois.edu\illinois-las-psych-gratton\member_directories\praisek2\Arousal-Project\ooda\test\logs\prep_%j.out
+#SBATCH --output=/projects/illinois/las/psych/cgratton/member_directories/praisek2/Arousal-Project/ooda/test/logs/prep_%j.out
+#SBATCH --error=/projects/illinois/las/psych/cgratton/member_directories/praisek2/Arousal-Project/ooda/test/logs/prep_%j.err
 
 set -euo pipefail
 
