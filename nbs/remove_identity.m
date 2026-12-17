@@ -2,8 +2,10 @@
 % Copilot states that including the identity distorts the NBS.
 
 main_root = "C:\Users\tempu\Arousal-Project";
-matrices_all = load(fullfile(main_root, "nbs", "larger_sample_nbs", "within_matrices.mat"));
-matrices_all = matrices_all.matrices_all;
+matrices_all = load(fullfile(main_root, "nbs", "larger_sample_nbs", "within_matrices_all_runs.mat"));
+fieldnames = fieldnames(matrices_all);
+fieldname = fieldnames{1};
+matrices_all = matrices_all.(fieldname);
 
 [r, c, n] = size(matrices_all);
 matrices_all_v2 = zeros(r, c, n, 'like', matrices_all);
@@ -30,7 +32,7 @@ for i = 1:n
     matrices_all_v2(:, :, i) = mat;
 end
 
-save_file = fullfile(main_root, 'nbs', 'larger_sample_nbs', 'within_matrices_id-rm.mat');
+save_file = fullfile(main_root, 'nbs', 'larger_sample_nbs', 'within_matrices_all_runs_id-rm.mat');
 save(save_file, 'matrices_all_v2');
 
 %% Proceed to build_3d_matrix.m to split matrices_all_v2 into between and within
