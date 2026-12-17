@@ -6,13 +6,13 @@
 #SBATCH --time=00:45:00
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=12G
-#SBATCH --output=/projects/illinois/las/psych/cgratton/member_directories/yif/Arousal/logs/plot_%j.out
-#SBATCH --error=/projects/illinois/las/psych/cgratton/member_directories/yif/Arousal/logs/plot_%j.err
+#SBATCH --output=/projects/illinois/las/psych/cgratton/member_directories/praisek2/Arousal-Project/ooda/test/logs/prep_%j.out
+#SBATCH --error=/projects/illinois/las/psych/cgratton/member_directories/praisek2/Arousal-Project/ooda/test/logs/prep_%j.err
 
 set -euo pipefail
 module load matlab
 
-ROOT=/projects/illinois/las/psych/cgratton/member_directories/yif/Arousal
+ROOT=/projects/illinois/las/psych/gratton/member_directories/praisek2/Arousal-Project/ooda/
 CODE=${ROOT}/code
 OUT=${ROOT}/analysis_fisher_z/between_PD_sleepy_vs_alert_methods
 FC=/projects/illinois/las/psych/cgratton/member_directories/jchernicky/ana_pipeline/GrattonLab-General-Repo/FCProcess

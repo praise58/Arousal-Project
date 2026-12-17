@@ -23,7 +23,7 @@ sub_group = extractAfter(data.subject_condition,',');
 % Load ROI information file
 atlas_params = load(fullfile(main_root, 'member_directories/praisek2/Arousal-Project/brain_masks/atlas_params_v3.mat'));
 
-
+%% START CHECKING FROM HERE
 % Load data for each subject
 for s = 1:length(sub_fname)
     %clear sub_data

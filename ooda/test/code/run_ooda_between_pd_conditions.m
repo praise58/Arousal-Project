@@ -30,13 +30,11 @@ run_ooda_between_pd_conditions('sleepTable','${INPUT}/sleep_table_adjudicated.cs
 'excludeSubjects',{'PM25040','PM24031','PM25050','PM25060'});"
 %} 
 
-opts = parse_inputs(varargin{:});
-
 script_dir  = fileparts(mfilename('fullpath')); % full path of the curr script
 utilities_dir = fullfile(script_dir, 'utilities'); % toolbox
 arousal_dir = fileparts(fileparts(script_dir)); 
-default_sleep_table = fullfile(arousal_dir, 'QC', 'sleep_table_adjudicated.csv');
-default_group_table = fullfile('/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/QC', ...
+default_sleep_table = fullfile(arousal_dir, 'input', 'sleep_table_adjudicated.csv');
+default_group_table = fullfile(arousal_dir, 'input', ...
     'PM_DemogClinInfo_Deidentified_06022026.csv');
 
 if isempty(opts.sleepTable),   opts.sleepTable  = cluster_path(default_sleep_table); end
