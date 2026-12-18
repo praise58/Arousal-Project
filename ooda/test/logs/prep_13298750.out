@@ -1,0 +1,94 @@
+starting matlab
+[Warning: sorting by network first, then structure] 
+[> In atlas_parameters_GrattonLab (line 117)
+In run_ooda_between_pd_conditions (line 66)] 
+TP1 filter: kept 1449/1449 rows and 64/64 subjects
+PD filter: kept 1060/1449 rows and 48/64 subjects
+Manual exclusion: removed 86 rows; kept 44/48 subjects. Excluded: PM25040, PM24031, PM25050, PM25060
+Sleep table: 974 rows across 44 PD subjects
+  Alert  group: PM20001 (9895 alert frames)
+  Sleepy group: PM20002 (7353 sleepy frames)
+  Sleepy group: PM21003 (2681 sleepy frames)
+  Sleepy group: PM22004 (816 sleepy frames)
+  Sleepy group: PM22005 (2033 sleepy frames)
+[Warning: load_run_timeseries: could not isolate run 4 in
+/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/FCProc_24/corrmats_Seitzman300/sub-PM22006/sub-PM22006_ses-1_task-rest_corrmat_Seitzman300.mat] 
+[> In load_run_timeseries (line 32)
+In run_ooda_between_pd_conditions>count_condition_frames (line 236)
+In run_ooda_between_pd_conditions (line 120)] 
+[Warning: load_run_timeseries: could not isolate run 5 in
+/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/FCProc_24/corrmats_Seitzman300/sub-PM22006/sub-PM22006_ses-1_task-rest_corrmat_Seitzman300.mat] 
+[> In load_run_timeseries (line 32)
+In run_ooda_between_pd_conditions>count_condition_frames (line 236)
+In run_ooda_between_pd_conditions (line 120)] 
+  Sleepy group: PM22006 (3956 sleepy frames)
+  Alert  group: PM22007 (8601 alert frames)
+  Alert  group: PM23010 (6446 alert frames)
+  Sleepy group: PM23012 (1862 sleepy frames)
+  Sleepy group: PM23013 (3478 sleepy frames)
+  Sleepy group: PM23014 (4335 sleepy frames)
+  Alert  group: PM23016 (9911 alert frames)
+  Alert  group: PM23017 (10221 alert frames)
+  Sleepy group: PM24019 (3250 sleepy frames)
+  Alert  group: PM24020 (9649 alert frames)
+  Sleepy group: PM24021 (3412 sleepy frames)
+  Sleepy group: PM24023 (895 sleepy frames)
+[Warning: load_run_timeseries: could not isolate run 5 in
+/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/FCProc_24/corrmats_Seitzman300/sub-PM24024/sub-PM24024_ses-2_task-rest_corrmat_Seitzman300.mat] 
+[> In load_run_timeseries (line 32)
+In run_ooda_between_pd_conditions>count_condition_frames (line 236)
+In run_ooda_between_pd_conditions (line 121)] 
+[Warning: load_run_timeseries: could not isolate run 5 in
+/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/FCProc_24/corrmats_Seitzman300/sub-PM24024/sub-PM24024_ses-2_task-rest_corrmat_Seitzman300.mat] 
+[> In load_run_timeseries (line 32)
+In run_ooda_between_pd_conditions>load_corrmat_capped (line 257)
+In run_ooda_between_pd_conditions (line 133)] 
+  Sleepy group: PM24024 (1987 sleepy frames)
+  Alert  group: PM24025 (7140 alert frames)
+  Sleepy group: PM24026 (817 sleepy frames)
+  Alert  group: PM24027 (9663 alert frames)
+  Sleepy group: PM24028 (2786 sleepy frames)
+  Alert  group: PM24029 (8158 alert frames)
+  Sleepy group: PM24030 (2839 sleepy frames)
+  Alert  group: PM24033 (8151 alert frames)
+  Alert  group: PM25035 (7842 alert frames)
+  Alert  group: PM25036 (11365 alert frames)
+  Sleepy group: PM25038 (2660 sleepy frames)
+  Sleepy group: PM25039 (2388 sleepy frames)
+  Alert  group: PM25041 (6937 alert frames)
+  Sleepy group: PM25042 (803 sleepy frames)
+  Sleepy group: PM25045 (1412 sleepy frames)
+  Alert  group: PM25046 (7531 alert frames)
+[Warning: load_run_timeseries: could not isolate run 6 in
+/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/FCProc_24/corrmats_Seitzman300/sub-PM25047/sub-PM25047_ses-2_task-rest_corrmat_Seitzman300.mat] 
+[> In load_run_timeseries (line 32)
+In run_ooda_between_pd_conditions>count_condition_frames (line 236)
+In run_ooda_between_pd_conditions (line 121)] 
+[Warning: load_run_timeseries: could not isolate run 6 in
+/projects/illinois/las/psych/cgratton/PD/Nifti/derivatives/FCProc_24/corrmats_Seitzman300/sub-PM25047/sub-PM25047_ses-2_task-rest_corrmat_Seitzman300.mat] 
+[> In load_run_timeseries (line 32)
+In run_ooda_between_pd_conditions>load_corrmat_capped (line 257)
+In run_ooda_between_pd_conditions (line 133)] 
+  Sleepy group: PM25047 (2804 sleepy frames)
+  Sleepy group: PM25048 (3801 sleepy frames)
+  Alert  group: PM25051 (8452 alert frames)
+  Alert  group: PM25052 (4989 alert frames)
+  Alert  group: PM25053 (8059 alert frames)
+  Alert  group: PM25054 (9587 alert frames)
+  Alert  group: PM25056 (10498 alert frames)
+  Alert  group: PM25057 (10577 alert frames)
+  Alert  group: PM25058 (3445 alert frames)
+  Alert  group: PM26062 (8420 alert frames)
+  Sleepy group: PM26064 (2021 sleepy frames)
+
+Between arousal groups: 22 alert, 22 sleepy subjects.
+[Warning: MATLAB has disabled some advanced graphics rendering features by
+switching to software OpenGL. For more information, click <a
+href="matlab:opengl('problems')">here</a>.] 
+Between arousal groups: running block permutation test (1000 perms)...
+Block permutation test done. Significant blocks (FDR p<0.000): 0 of 105
+[Warning: No OODA G* files found in
+/projects/illinois/las/psych/cgratton/member_directories/praisek2/Arousal-Project/ooda/test/analysis_fisher_z/between_PD_sleepy_vs_alert_methods] 
+[> In plot_ooda_gstar_matrices (line 10)
+In run_ooda_between_pd_conditions (line 223)] 
+Between arousal groups OODA written to: /projects/illinois/las/psych/cgratton/member_directories/praisek2/Arousal-Project/ooda/test/analysis_fisher_z/between_PD_sleepy_vs_alert_methods
