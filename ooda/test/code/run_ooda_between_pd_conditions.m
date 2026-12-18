@@ -33,8 +33,8 @@ run_ooda_between_pd_conditions('sleepTable','${INPUT}/sleep_table_adjudicated.cs
 script_dir  = fileparts(mfilename('fullpath')); % full path of the curr script
 utilities_dir = fullfile(script_dir, 'utilities'); % toolbox
 arousal_dir = fileparts(fileparts(script_dir)); 
-default_sleep_table = fullfile(arousal_dir, 'input', 'sleep_table_adjudicated.csv');
-default_group_table = fullfile(arousal_dir, 'input', ...
+default_sleep_table = fullfile(arousal_dir, 'ooda', 'test', 'inputs', 'sleep_table_adjudicated.csv');
+default_group_table = fullfile(arousal_dir, 'ooda', 'test', 'inputs', ...
     'PM_DemogClinInfo_Deidentified_06022026.csv');
 
 if isempty(opts.sleepTable),   opts.sleepTable  = cluster_path(default_sleep_table); end
@@ -44,6 +44,7 @@ if isempty(opts.treeFunctionsFile)
     %Switch to my path
     opts.treeFunctionsFile = '/projects/illinois/las/psych/cgratton/Scripts/Scripts_general/OODA/Tree Functions.R';
 end
+
 opts.sleepTable        = cluster_path(opts.sleepTable);
 opts.groupTable        = cluster_path(opts.groupTable);
 opts.outRoot           = cluster_path(opts.outRoot);
