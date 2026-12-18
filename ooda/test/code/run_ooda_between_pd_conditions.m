@@ -37,6 +37,7 @@ default_sleep_table = fullfile(arousal_dir, 'ooda', 'test', 'inputs', 'sleep_tab
 default_group_table = fullfile(arousal_dir, 'ooda', 'test', 'inputs', ...
     'PM_DemogClinInfo_Deidentified_06022026.csv');
 
+opts = parse_inputs(varargin{:});
 if isempty(opts.sleepTable),   opts.sleepTable  = cluster_path(default_sleep_table); end
 if isempty(opts.groupTable),   opts.groupTable  = cluster_path(default_group_table); end
 if isempty(opts.outRoot),      opts.outRoot     = cluster_path(script_dir);          end
